@@ -1,0 +1,128 @@
+name: KiCad CI
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "boards/**"
+      - "libraries/**"
+  push:
+    branches: [main]
+    paths:
+      - "boards/**"
+      - "libraries/**"
+
+jobs:
+  kicad-exports:
+    name: KiCad CI
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install KiCad 8
+        run: |
+          sudo add-apt-repository --yes ppa:kicad/kicad-8.0-releases
+          sudo apt-get update -q
+          sudo apt-get install -y --no-install-recommends kicad xvfb
+
+      - name: Export KiCad project outputs
+        run: |
+          set -euo pipefail
+
+          mkdir -p kicad-outputs
+
+          found=0
+          for pro_file in $(find boards -name "*.kicad_pro" 2>/dev/null | sort); do
+            found=1
+            project_dir=$(dirname "$pro_file")
+            project_name=$(basename "$pro_file" .kicad_pro)
+            out_dir="kicad-outputs/${project_name}"
+            mkdir -p "${out_dir}/gerbers"
+
+            sch_file="${project_dir}/${project_name}.kicad_sch"
+            pcb_file="${project_dir}/${project_name}.kicad_pcb"
+
+            echo "========================================"
+            echo "Processing: ${project_name}"
+            echo "========================================"
+
+            # --- Schematic exports ---
+            if [ -f "${sch_file}" ]; then
+              echo "--- Schematic PDF ---"
+              kicad-cli sch export pdf \
+                --output "${out_dir}/${project_name}-schematic.pdf" \
+                "${sch_file}" \
+                || echo "WARNING: schematic PDF export failed"
+
+              echo "--- BOM ---"
+              kicad-cli sch export bom \
+                --output "${out_dir}/${project_name}-bom.csv" \
+                "${sch_file}" \
+                || echo "WARNING: BOM export failed"
+
+              echo "--- ERC ---"
+              kicad-cli sch run-erc \
+                --output "${out_dir}/${project_name}-erc.rpt" \
+                "${sch_file}" \
+                || echo "WARNING: ERC violations found — review ${project_name}-erc.rpt"
+            else
+              echo "No schematic found for ${project_name}, skipping schematic exports."
+            fi
+
+            # --- PCB exports ---
+            if [ -f "${pcb_file}" ]; then
+              echo "--- PCB PDF ---"
+              kicad-cli pcb export pdf \
+                --output "${out_dir}/${project_name}-board.pdf" \
+                "${pcb_file}" \
+                || echo "WARNING: PCB PDF export failed"
+
+              echo "--- Gerbers ---"
+              kicad-cli pcb export gerbers \
+                --output "${out_dir}/gerbers/" \
+                "${pcb_file}" \
+                || echo "WARNING: Gerber export failed"
+
+              echo "--- Drill files ---"
+              kicad-cli pcb export drill \
+                --output "${out_dir}/gerbers/" \
+                "${pcb_file}" \
+                || echo "WARNING: Drill file export failed"
+
+              echo "--- Pick-and-place ---"
+              kicad-cli pcb export pos \
+                --output "${out_dir}/${project_name}-pos.csv" \
+                --format csv \
+                "${pcb_file}" \
+                || echo "WARNING: Pick-and-place export failed"
+
+              echo "--- 3D render ---"
+              xvfb-run --auto-servernum \
+                kicad-cli pcb render \
+                --output "${out_dir}/${project_name}-3d.png" \
+                "${pcb_file}" \
+                || echo "WARNING: 3D render failed"
+
+              echo "--- DRC ---"
+              kicad-cli pcb run-drc \
+                --output "${out_dir}/${project_name}-drc.rpt" \
+                "${pcb_file}" \
+                || echo "WARNING: DRC violations found — review ${project_name}-drc.rpt"
+            else
+              echo "No PCB file found for ${project_name}, skipping PCB exports."
+            fi
+          done
+
+          if [ "$found" -eq 0 ]; then
+            echo "No KiCad projects found in boards/. Nothing to export."
+          fi
+
+      - name: Upload KiCad outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: kicad-outputs
+          path: kicad-outputs/
+          if-no-files-found: ignore
+          retention-days: 90
