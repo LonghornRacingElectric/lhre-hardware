@@ -1,0 +1,20 @@
+# HV / safety-critical boards — require review from domain owners AND electronics leads
+/boards/HighVoltageController/   @LonghornRacingElectric/hvc-owners @LonghornRacingElectric/electronics-leads
+/boards/BatteryManagementBoard/  @LonghornRacingElectric/bms-owners @LonghornRacingElectric/electronics-leads
+/boards/DischargeBoard/          @LonghornRacingElectric/hv-owners  @LonghornRacingElectric/electronics-leads
+/boards/SenseBoard/              @LonghornRacingElectric/hv-owners  @LonghornRacingElectric/electronics-leads
+/boards/Inverter/                @LonghornRacingElectric/hv-owners  @LonghornRacingElectric/electronics-leads
+
+# Controls boards
+/boards/PowerDistributionUnit/   @LonghornRacingElectric/controls-owners
+/boards/VehicleControlUnit/      @LonghornRacingElectric/controls-owners
+/boards/BEVO/                    @LonghornRacingElectric/controls-owners
+
+# DAQ boards
+/boards/WheelSpeedBoard/         @LonghornRacingElectric/daq-owners
+
+# All board changes require electronics leads
+/boards/                         @LonghornRacingElectric/electronics-leads
+
+# Shared libraries require electronics leads approval
+/libraries/                      @LonghornRacingElectric/electronics-leads

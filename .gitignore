@@ -1,6 +1,31 @@
 # For PCBs designed using KiCad: https://www.kicad.org/
 # Format documentation: https://kicad.org/help/file-formats/
 
+# ------------------------------------------------------------------
+# LHRE: Generated fabrication and review outputs
+# These do not belong in the repository. They go in GitHub Releases.
+# ------------------------------------------------------------------
+/out/
+**/gerbers/
+**/drill/
+**/fab/
+**/manufacturing/
+**/*.gbr
+**/*.gko
+**/*.gm1
+**/*.drl
+**/*.pos
+**/*-bom.csv
+**/*-schematic.pdf
+**/*-pcb.pdf
+**/*-render.png
+**/*-3d.png
+**/*.zip
+
+# ------------------------------------------------------------------
+# KiCad temporary and backup files
+# ------------------------------------------------------------------
+
 # Temporary files
 *.000
 *.bak
@@ -29,15 +54,20 @@ fp-info-cache
 *.dsn
 *.ses
 
-# Exported BOM files
-*.xml
-*.csv
-
-# Archived Backups (KiCad 6.0)
+# Archived Backups (KiCad 6.0+)
 **/*-backups/*.zip
 
 # Local git-based history (KiCad 9.0+)
 .history
 
-# Local project settings
+# Local project settings (not shared between team members)
 *.kicad_prl
+
+# ------------------------------------------------------------------
+# OS and editor noise
+# ------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/settings.json
