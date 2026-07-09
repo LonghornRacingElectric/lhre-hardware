@@ -1,6 +1,20 @@
 # lhre-hardware
 
-KiCad hardware repository for [Longhorn Racing Electric (LHRE)](https://www.longhornracingelectric.com/), UT Austin's FSAE EV team.
+KiCad PCB hardware repository for [Longhorn Racing Electric (LHRE)](https://www.longhornracingelectric.com/), UT Austin's FSAE EV team.
+
+This is the central source of truth for LHRE PCB designs, shared KiCad libraries, design documentation, review records, and fabrication release history.
+
+---
+
+## Core rules
+
+| Rule | Why |
+|------|-----|
+| **No direct commits to `main`** | All changes go through a pull request and at least one review. |
+| **`main` = reviewed source, not necessarily fab-ready** | Reviewed and merged does not mean ordered. Only a tagged GitHub Release is the official fabrication output. |
+| **Only tagged GitHub Releases are official fabrication packages** | A tag freezes the exact commit. The Release holds the Gerbers, BOM, and assembly files. Never order from a local export or a random ZIP. |
+| **Do not commit generated outputs** | Gerbers, drill files, PDFs, BOMs, renders, and ZIPs do not belong in the repository. They go in the GitHub Release attached to a tag. |
+| **Use the central LHRE KiCad libraries** | Do not use personal or global KiCad libraries. All symbols, footprints, and 3D models shared between boards live under `libraries/`. |
 
 ---
 
@@ -8,208 +22,94 @@ KiCad hardware repository for [Longhorn Racing Electric (LHRE)](https://www.long
 
 ```
 lhre-hardware/
-├── boards/               # One sub-folder per board (e.g. boards/hvc/, boards/bmb/)
-│   └── <board-name>/
-│       ├── <name>.kicad_pro
-│       ├── <name>.kicad_sch
-│       ├── <name>.kicad_pcb
-│       └── README.md    # Board-level notes, interfaces, revision history
-├── libraries/            # Shared KiCad libraries
-│   ├── symbols/          # .kicad_sym files
-│   ├── footprints/       # .pretty directories
-│   └── 3dmodels/         # .step / .wrl files
+├── README.md
+├── CONTRIBUTING.md
+├── boards/                          # One subfolder per board (PascalCase)
+│   ├── README.md                    # Board index
+│   ├── HighVoltageController/
+│   ├── BatteryManagementBoard/
+│   ├── DischargeBoard/
+│   ├── SenseBoard/
+│   ├── PowerDistributionUnit/
+│   ├── VehicleControlUnit/
+│   ├── BEVO/
+│   ├── WheelSpeedBoard/
+│   └── Inverter/
+├── libraries/                       # Shared KiCad libraries
+│   ├── symbols/                     # .kicad_sym symbol libraries
+│   ├── footprints/                  # .pretty footprint libraries
+│   └── 3dmodels/                    # .step / .wrl 3D models
+├── docs/                            # Reference documentation
+│   ├── repository-guide.md
+│   ├── review-process.md
+│   ├── library-rules.md
+│   ├── release-process.md
+│   ├── kicad-onboarding.md
+│   └── common-mistakes.md
+├── templates/
+│   └── board-template/              # Copy this when creating a new board
 └── .github/
     ├── CODEOWNERS
-    ├── PULL_REQUEST_TEMPLATE.md
+    ├── pull_request_template.md
     ├── ISSUE_TEMPLATE/
     └── workflows/
         └── kicad-ci.yml
 ```
 
----
+### Board folder naming
 
-## The golden rule
+- Folder names use **PascalCase** (e.g., `HighVoltageController`).
+- Each board also has a short lowercase **board ID** used in branches, tags, labels, and documentation fields.
 
-> **No board gets ordered from a local unreviewed copy of KiCad.**
-> Fabrication must come from a **tagged GitHub release**.
-
----
-
-## Recommended workflow
-
-### 1. Open a GitHub Issue first
-
-Every new board, major revision, or bug fix starts as an issue. Use the provided issue templates. Include:
-
-- Purpose / requirements
-- Interfaces and connector pinout
-- Voltage domains and current limits
-- Rules impact
-- Known risks
-- Target revision / competition deadline
-- Test plan
-
-Apply the appropriate labels (see below).
+| Folder | Board ID |
+|--------|----------|
+| `HighVoltageController` | `hvc` |
+| `BatteryManagementBoard` | `bmb` |
+| `DischargeBoard` | `discharge` |
+| `SenseBoard` | `sense` |
+| `PowerDistributionUnit` | `pdu` |
+| `VehicleControlUnit` | `vcu` |
+| `BEVO` | `bevo` |
+| `WheelSpeedBoard` | `wheel-speed` |
+| `Inverter` | `inverter` |
 
 ---
 
-### 2. Branch naming
-
-Create a branch per board change:
+## Quick workflow summary
 
 ```
-hvc-r4
-bmb-open-wire-fix
-discharge-r2-layout
-sense-board-connector-update
+1. Open a GitHub Issue describing the change
+2. Create a branch  →  feature/hvc-rev-b-precharge
+3. Open a Draft PR immediately (so teammates can see the work)
+4. Schematic review approved
+5. Layout completed
+6. Layout / DFM review approved
+7. PR merged to main
+8. When ordering boards → create a release tag (e.g. hvc-rev-b-fab1)
+                          and attach the fabrication package to the GitHub Release
 ```
 
-Direct pushes to `main` are blocked. `main` always contains the latest reviewed, buildable hardware source.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for branch naming, PR workflow, and review requirements.
+See [docs/](docs/) for detailed guides on the review process, library rules, release process, and onboarding.
 
 ---
 
-### 3. Use draft PRs early
+## CI
 
-Open a **Draft PR** as soon as meaningful work begins so teammates can comment on architecture and catch mistakes before layout is sunk.
-
-```
-Issue opened
-   ↓
-Draft PR: requirements + preliminary schematic
-   ↓
-Schematic review approved
-   ↓
-Layout completed
-   ↓
-Layout / DFM review approved
-   ↓
-Release PR approved
-   ↓
-Fabrication package released and tagged
-```
+Every PR touching `boards/` or `libraries/` runs `.github/workflows/kicad-ci.yml`.
+When KiCad project files are present, the workflow runs ERC, DRC, and exports schematics, BOMs, PCB PDFs, Gerbers, PnP, and 3D renders as PR artifacts (retained 90 days) so reviewers never need to open KiCad locally.
 
 ---
 
-## Review gates
+## Branch protection
 
-### Schematic review
-
-Required before starting serious layout.
-
-| Check | Notes |
-|-------|-------|
-| Requirements met | |
-| Connector pinouts match harness docs | |
-| Voltage / current ratings correct | |
-| Protection: fusing, reverse polarity, TVS, isolation, pull states | |
-| Fault behavior is safe | |
-| Signal/power grounds are intentional | |
-| MCU pins, boot pins, debug, CAN termination, power sequencing | |
-| Test points exist | |
-| Components have approved part numbers and alternates | |
-| ERC clean or every exception documented | |
-
-**HV / safety-critical boards (HVC, discharge, charger, shutdown) require two reviewers:**
-1. Board / domain owner
-2. Independent reviewer (another lead or systems person)
-
----
-
-### Layout review
-
-Required before generating Gerbers.
-
-| Check | Notes |
-|-------|-------|
-| Footprints match manufacturer dimensions | |
-| Connector orientation and labeling correct | |
-| Mounting holes, enclosure clearances, harness bend clearance | |
-| Creepage/clearance appropriate for voltage domain | |
-| High-current trace widths, copper weight, vias, thermal paths justified | |
-| Sensitive analog, CAN, isoSPI, gate-drive, switching loops routed intentionally | |
-| Return paths clear | |
-| Silkscreen: board name, revision, connector labels, polarity, test points, warnings | |
-| DRC clean or exceptions documented | |
-| 3D view / mechanical fit reviewed | |
-
-For safety-critical boards, one reviewer must specifically review **physical implementation**.
-
----
-
-### Release review
-
-Required before ordering. The PR must include:
-
-- Final schematic PDF
-- PCB PDF or board screenshots
-- BOM with manufacturer part numbers
-- Assembly drawing
-- Pick-and-place file (if applicable)
-- Gerbers and drill files
-- Fabrication notes / stackup
-- DRC and ERC results
-- Revision notes
-- Test and bring-up plan
-- Link to the original issue and prior revision
-
-**Tag releases as:**
-
-```
-hvc-r4.0-fab1
-bmb-r3.1-fab1
-daq-r2.0-fab2
-```
-
-Attach the manufacturing ZIP, BOM, assembly PDF, and release notes to the GitHub Release. Do not rely only on CI artifacts — those have retention limits.
-
----
-
-## Labels
-
-Create the following labels in the repository settings:
-
-| Label | Color | Description |
-|-------|-------|-------------|
-| `board:hvc` | `#e11d48` | High-voltage controller |
-| `board:bmb` | `#dc2626` | Battery monitoring board |
-| `board:daq` | `#2563eb` | Data acquisition |
-| `board:discharge` | `#9333ea` | Discharge board |
-| `type:new-design` | `#16a34a` | New board design |
-| `type:revision` | `#ca8a04` | Revision to existing board |
-| `type:bug` | `#dc2626` | Bug fix |
-| `review:schematic` | `#0ea5e9` | Schematic review stage |
-| `review:layout` | `#8b5cf6` | Layout review stage |
-| `review:release` | `#f97316` | Release / fabrication review |
-| `priority:high` | `#ef4444` | High priority |
-
----
-
-## Branch protection (apply in repository Settings → Branches)
-
-Protect `main` with:
+Configure these settings in **Settings → Branches → main**:
 
 - Require pull request before merging
 - Require **1 approval** for normal boards
-- Require **2 approvals** for HV / safety-critical boards
-- Dismiss approvals when new commits are pushed
+- Require **2 approvals** for HV / safety-critical boards (HVC, Discharge, SenseBoard)
+- Dismiss stale approvals when new commits are pushed
 - Require conversation resolution before merging
 - Require status checks to pass (`KiCad CI`)
 - Block force pushes
 - Block direct pushes
-
----
-
-## CI / automation
-
-Every PR that touches `boards/` or `libraries/` automatically runs `.github/workflows/kicad-ci.yml`, which:
-
-1. Runs ERC on every schematic
-2. Exports schematic PDF
-3. Exports BOM CSV
-4. Runs DRC on every PCB
-5. Exports PCB PDF
-6. Exports Gerbers and drill files
-7. Exports pick-and-place CSV
-8. Renders a 3D PNG
-
-All outputs are uploaded as PR artifacts (retained 90 days) so reviewers do not need to open KiCad.
