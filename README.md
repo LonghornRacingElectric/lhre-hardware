@@ -33,7 +33,8 @@ lhre-hardware/
 │   ├── UprightSensorModule/
 │   ├── BEVO/
 │   ├── DriverUserInterface/
-│   └── VehicleControlUnit/
+│   ├── VehicleControlUnit/
+│   └── Inverter/
 ├── libraries/                       # Shared KiCad libraries
 │   ├── symbols/                     # .kicad_sym symbol libraries
 │   ├── footprints/                  # .pretty footprint libraries
@@ -70,6 +71,7 @@ lhre-hardware/
 | `BEVO` | `bevo` |
 | `DriverUserInterface` | `dui` |
 | `VehicleControlUnit` | `vcu` |
+| `Inverter` | `inverter` |
 
 ---
 
