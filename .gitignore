@@ -11,6 +11,7 @@
 **/fab/
 **/manufacturing/
 **/*.gbr
+**/*.gbrjob
 **/*.gko
 **/*.gm1
 **/*.drl
@@ -21,6 +22,9 @@
 **/*-render.png
 **/*-3d.png
 **/*.zip
+**/*.step
+**/*.stp
+**/*.wrl
 
 # ------------------------------------------------------------------
 # KiCad temporary and backup files
@@ -45,6 +49,7 @@ _autosave-*
 *-save.kicad_pcb
 fp-info-cache
 ~*.lck
+*.lck
 \#auto_saved_files#
 
 # Netlist files (exported from Eeschema)
@@ -62,6 +67,14 @@ fp-info-cache
 
 # Local project settings (not shared between team members)
 *.kicad_prl
+sym-lib-table.bak
+fp-lib-table.back
+
+# ------------------------------------------------------------------
+# Simulation output (ngspice / SPICE sim in KiCad)
+# ------------------------------------------------------------------
+*.raw
+*.cir
 
 # ------------------------------------------------------------------
 # OS and editor noise
