@@ -1,8 +1,8 @@
-# <Full Board Name>
+# Vehicle Control Unit
 
-**Board ID:** `<board-id>`
-**Subsystem:** `<subsystem>`
-**Folder:** `boards/<BoardFolderName>/`
+**Board ID:** `vcu`
+**Subsystem:** Controls
+**Folder:** `boards/VehicleControlUnit/`
 
 ---
 
