@@ -28,13 +28,12 @@ lhre-hardware/
 │   ├── README.md                    # Board index
 │   ├── HighVoltageController/
 │   ├── BatteryManagementBoard/
-│   ├── DischargeBoard/
-│   ├── SenseBoard/
 │   ├── PowerDistributionUnit/
-│   ├── VehicleControlUnit/
+│   ├── DischargeBoard/
+│   ├── UprightSensorModule/
 │   ├── BEVO/
-│   ├── WheelSpeedBoard/
-│   └── Inverter/
+│   ├── DriverUserInterface/
+│   └── VehicleControlUnit/
 ├── libraries/                       # Shared KiCad libraries
 │   ├── symbols/                     # .kicad_sym symbol libraries
 │   ├── footprints/                  # .pretty footprint libraries
@@ -65,13 +64,12 @@ lhre-hardware/
 |--------|----------|
 | `HighVoltageController` | `hvc` |
 | `BatteryManagementBoard` | `bmb` |
-| `DischargeBoard` | `discharge` |
-| `SenseBoard` | `sense` |
 | `PowerDistributionUnit` | `pdu` |
-| `VehicleControlUnit` | `vcu` |
+| `DischargeBoard` | `discharge` |
+| `UprightSensorModule` | `usm` |
 | `BEVO` | `bevo` |
-| `WheelSpeedBoard` | `wheel-speed` |
-| `Inverter` | `inverter` |
+| `DriverUserInterface` | `dui` |
+| `VehicleControlUnit` | `vcu` |
 
 ---
 
@@ -107,7 +105,7 @@ Configure these settings in **Settings → Branches → main**:
 
 - Require pull request before merging
 - Require **1 approval** for normal boards
-- Require **2 approvals** for HV / safety-critical boards (HVC, Discharge, SenseBoard)
+- Require **2 approvals** for HV / safety-critical boards (HVC, Discharge)
 - Dismiss stale approvals when new commits are pushed
 - Require conversation resolution before merging
 - Require status checks to pass (`KiCad CI`)
