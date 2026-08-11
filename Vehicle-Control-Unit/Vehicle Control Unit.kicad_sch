@@ -18,7 +18,7 @@
 		(uuid "bd533006-40eb-493f-9edd-4ecea39de3a6")
 	)
 	(sheet
-		(at 252.095 78.74)
+		(at 252.095 60.96)
 		(size 26.67 23.495)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -34,7 +34,7 @@
 		)
 		(uuid "1f1c4443-92ab-4619-ab7c-cb43a45e8b88")
 		(property "Sheetname" "Aero"
-			(at 252.095 78.0284 0)
+			(at 252.095 60.2484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45,7 +45,7 @@
 			)
 		)
 		(property "Sheetfile" "aero.kicad_sch"
-			(at 252.095 102.8196 0)
+			(at 252.095 85.0396 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64,8 +64,8 @@
 		)
 	)
 	(sheet
-		(at 150.495 78.74)
-		(size 31.115 24.13)
+		(at 123.825 59.69)
+		(size 19.685 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -80,7 +80,7 @@
 		)
 		(uuid "23c518da-43d1-4714-b74c-b8d023d32927")
 		(property "Sheetname" "APPS"
-			(at 150.495 78.0284 0)
+			(at 123.825 58.9784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -91,7 +91,7 @@
 			)
 		)
 		(property "Sheetfile" "apps.kicad_sch"
-			(at 150.495 103.4546 0)
+			(at 123.825 84.4046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -99,6 +99,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "APPS2_Raw" input
+			(at 123.825 62.865 180)
+			(uuid "b31c9684-bc2b-4860-9907-f8bcd4be97e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "APPS1_Raw" input
+			(at 123.825 66.675 180)
+			(uuid "8407606f-1faf-4a82-869a-234497a2e64d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "APPS2_Filtered" output
+			(at 123.825 73.025 180)
+			(uuid "fbba2c61-4c26-424d-a68e-add7fef90914")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "APPS1_Filtered" output
+			(at 123.825 76.835 180)
+			(uuid "4805cc08-7f12-4847-a326-54a0a5f472e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -110,8 +150,8 @@
 		)
 	)
 	(sheet
-		(at 29.21 123.825)
-		(size 56.515 38.735)
+		(at 114.935 95.885)
+		(size 57.15 93.98)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -126,7 +166,7 @@
 		)
 		(uuid "43800675-430f-4459-9e72-d83379aabc88")
 		(property "Sheetname" "Connector"
-			(at 29.21 123.1134 0)
+			(at 114.935 95.1734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -137,7 +177,7 @@
 			)
 		)
 		(property "Sheetfile" "connector.kicad_sch"
-			(at 29.21 163.1446 0)
+			(at 114.935 190.4496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -157,7 +197,7 @@
 	)
 	(sheet
 		(at 28.575 22.225)
-		(size 79.375 77.47)
+		(size 64.77 167.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -183,7 +223,7 @@
 			)
 		)
 		(property "Sheetfile" "microcontroller.kicad_sch"
-			(at 28.575 100.2796 0)
+			(at 28.575 190.4496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -202,8 +242,8 @@
 		)
 	)
 	(sheet
-		(at 101.6 123.825)
-		(size 70.485 70.485)
+		(at 202.565 95.885)
+		(size 70.485 64.135)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -217,8 +257,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "5d1949ed-9f61-4ff7-8d93-7770003b7616")
-		(property "Sheetname" "BSPD"
-			(at 101.6 123.1134 0)
+		(property "Sheetname" "Safety"
+			(at 202.565 95.1734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -229,7 +269,7 @@
 			)
 		)
 		(property "Sheetfile" "bspd.kicad_sch"
-			(at 101.6 194.8946 0)
+			(at 202.565 160.6046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -237,6 +277,156 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "linelock_out" output
+			(at 202.565 99.06 180)
+			(uuid "f4b4e723-79a0-4051-aea3-122601902095")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BSE1_Filtered" input
+			(at 273.05 99.06 0)
+			(uuid "4385d77f-a439-4d06-a337-7182f2937d02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B1_Overvoltage" output
+			(at 202.565 102.87 180)
+			(uuid "488ecd24-19bd-4a9c-9c89-80058a54583d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Hard_braking_mcu" output
+			(at 202.565 118.11 180)
+			(uuid "d840db90-0cd7-4ce6-b8a2-8e848f38541f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B1_Disconnect" output
+			(at 202.565 106.68 180)
+			(uuid "1327c360-4f9b-4614-967f-e61c82361495")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B2_Disconnect" output
+			(at 202.565 110.49 180)
+			(uuid "16b25517-e47d-4d62-ac8d-ce0374210ffa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B2_Overvoltage" output
+			(at 202.565 114.3 180)
+			(uuid "36af0b95-8ab9-4cab-ba5b-ec7af33fcd6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "combined_condition_mcu" output
+			(at 202.565 121.92 180)
+			(uuid "001a9c30-919a-4497-be90-3bd0223095d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "motor_power_raw" input
+			(at 273.05 104.14 0)
+			(uuid "e6dc1abd-e358-49b6-91d2-9ba3e4c70815")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "latch_state_mcu" output
+			(at 202.565 125.73 180)
+			(uuid "ec22edbe-6dc5-48c6-8da5-fa1978806a4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "fault_confirmed_mcu" output
+			(at 202.565 129.54 180)
+			(uuid "f60042e6-41be-4258-8493-dc65c102895e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Linelock_ctrl" input
+			(at 273.05 109.22 0)
+			(uuid "755cd0ca-43fe-4ae6-88c9-a7fffc5c527a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Shutdown_legIn" input
+			(at 273.05 114.3 0)
+			(uuid "12cc92b3-d759-4707-a27e-96c723402b10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Shutdown_legOut" input
+			(at 273.05 119.38 0)
+			(uuid "d0d2a65c-8ebb-4eea-9a15-e36068de28d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BSE2_Filtered" input
+			(at 273.05 124.46 0)
+			(uuid "c8277488-39e6-4105-8b5e-77b6a8c13c6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -248,8 +438,8 @@
 		)
 	)
 	(sheet
-		(at 219.71 78.74)
-		(size 29.21 23.495)
+		(at 210.185 62.865)
+		(size 22.225 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -264,7 +454,7 @@
 		)
 		(uuid "66b6b3d8-e533-4bc6-9bc3-92dca92d57f3")
 		(property "Sheetname" "Shutdown"
-			(at 219.71 78.0284 0)
+			(at 210.185 62.1534 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -275,7 +465,7 @@
 			)
 		)
 		(property "Sheetfile" "shutdown.kicad_sch"
-			(at 219.71 102.8196 0)
+			(at 210.185 83.7696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -283,6 +473,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "Shutdown_legOut" input
+			(at 210.185 66.675 180)
+			(uuid "824baf1b-9c97-4549-8fc1-0e5acf6ac6ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Shutdown_outScaled" output
+			(at 210.185 70.485 180)
+			(uuid "871f92fc-b091-49e3-a72f-e749ccb79003")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Shutdown_inScaled" output
+			(at 210.185 74.295 180)
+			(uuid "26bad7be-7366-4649-84e2-fe618c7b8c34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Shutdown_legIn" input
+			(at 210.185 78.105 180)
+			(uuid "74c1165f-b5c1-4fc8-a9dd-b04f6227af86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -294,8 +524,8 @@
 		)
 	)
 	(sheet
-		(at 215.9 22.86)
-		(size 48.26 35.56)
+		(at 236.855 19.685)
+		(size 33.655 22.225)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -310,7 +540,7 @@
 		)
 		(uuid "783b7bf7-0256-4a61-8c79-bef10f17b2e0")
 		(property "Sheetname" "CAN"
-			(at 215.9 22.1484 0)
+			(at 236.855 18.9734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -321,7 +551,7 @@
 			)
 		)
 		(property "Sheetfile" "can.kicad_sch"
-			(at 215.9 59.0046 0)
+			(at 236.855 42.4946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -329,6 +559,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "Data_CAN_L" bidirectional
+			(at 236.855 22.86 180)
+			(uuid "19645b4c-0544-4a6c-b058-d4ffd583ff80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DataCan_TX" input
+			(at 236.855 33.02 180)
+			(uuid "9d0406ad-c5f5-4088-ae83-a8db47fc7da4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Crit_CAN_L" bidirectional
+			(at 270.51 22.86 0)
+			(uuid "9e1e3983-2a6f-43c4-a945-51ec9a8a28bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Data_CAN_H" bidirectional
+			(at 236.855 25.4 180)
+			(uuid "c5578388-3123-4413-b2f6-adb74d4917cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DataCan_RX" output
+			(at 236.855 30.48 180)
+			(uuid "721ea032-6bbe-4aca-8bdc-a43a2accfd96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Crit_CAN_H" bidirectional
+			(at 270.51 25.4 0)
+			(uuid "bee2199b-7aaa-4025-8082-474fe450708b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CritCan_TX" input
+			(at 270.51 33.02 0)
+			(uuid "f618c380-658d-47f4-aadd-092154c71f88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CritCan_RX" output
+			(at 270.51 30.48 0)
+			(uuid "bce58ea3-2b7e-41de-832c-881050902dd7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -340,8 +650,8 @@
 		)
 	)
 	(sheet
-		(at 133.985 22.225)
-		(size 54.61 37.465)
+		(at 193.675 21.59)
+		(size 19.685 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -356,7 +666,7 @@
 		)
 		(uuid "94d9392f-1851-4a85-b269-b8751a1e6b21")
 		(property "Sheetname" "Power"
-			(at 133.985 21.5134 0)
+			(at 193.675 20.8784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -367,7 +677,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 133.985 60.2746 0)
+			(at 193.675 36.1446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -375,6 +685,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "USB_+5V" input
+			(at 213.36 24.765 0)
+			(uuid "dff174c0-af4e-4df5-ab0a-f42c3a9b3a06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "24V_Unprotected" input
+			(at 213.36 31.115 0)
+			(uuid "6d02dcbe-a238-484e-984b-0fec4dcbfa8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -386,8 +716,8 @@
 		)
 	)
 	(sheet
-		(at 111.76 79.375)
-		(size 31.75 23.495)
+		(at 137.795 21.59)
+		(size 31.75 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -402,7 +732,7 @@
 		)
 		(uuid "dd2ecc3a-fa32-4b97-8236-8d268d044af0")
 		(property "Sheetname" "BSE"
-			(at 111.76 78.6634 0)
+			(at 137.795 20.8784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -413,7 +743,7 @@
 			)
 		)
 		(property "Sheetfile" "sensing.kicad_sch"
-			(at 111.76 103.4546 0)
+			(at 137.795 39.9546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -421,6 +751,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BSE2_Filtered" output
+			(at 169.545 24.13 0)
+			(uuid "430265f6-6325-45da-b730-c18e4facacd7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BSE2_Raw" input
+			(at 137.795 24.765 180)
+			(uuid "0471e01e-e92c-48f7-92db-86a261110a8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BSE1_Raw" input
+			(at 137.795 28.575 180)
+			(uuid "8bba5937-5dbe-48d2-8b22-1b55993436de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BSE1_Filtered" output
+			(at 169.545 27.94 0)
+			(uuid "be352322-fb9c-4a23-9723-6789600d0959")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -432,8 +802,8 @@
 		)
 	)
 	(sheet
-		(at 185.42 78.74)
-		(size 30.48 23.495)
+		(at 167.64 63.5)
+		(size 20.955 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -448,7 +818,7 @@
 		)
 		(uuid "fdfaf7b3-7d4c-413c-af89-9457b5266e46")
 		(property "Sheetname" "Steering"
-			(at 185.42 78.0284 0)
+			(at 167.64 62.7884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -459,7 +829,7 @@
 			)
 		)
 		(property "Sheetfile" "steering.kicad_sch"
-			(at 185.42 102.8196 0)
+			(at 167.64 81.8646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -467,6 +837,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "Steering_Raw" input
+			(at 167.64 69.215 180)
+			(uuid "1091d2a0-2d27-4aa4-afed-0065888fbc74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Steering_Filtered" output
+			(at 167.64 74.295 180)
+			(uuid "02eca49d-c816-48a8-acfd-d6bf3fc97304")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

@@ -1926,6 +1926,16 @@
 		)
 		(uuid "0936334b-25bc-4864-882a-90b5f397e37b")
 	)
+	(text "BSE3 over CAN from PDU\n"
+		(exclude_from_sim no)
+		(at 66.04 103.124 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1b1d6d90-92c5-49b9-871d-dac6afe405ad")
+	)
 	(text "BSE"
 		(exclude_from_sim no)
 		(at 23.368 21.082 0)
@@ -1939,19 +1949,9 @@
 		)
 		(uuid "77897006-5ccb-4191-b4be-b4304bafcbd1")
 	)
-	(text "BSE3?\n"
+	(text "raw input: 0.5 - 4.5V\n\nstepped down: 0.33 - 2.98 V"
 		(exclude_from_sim no)
-		(at 32.766 122.174 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8a1f18f1-d8d0-4507-918e-21b660eee0f8")
-	)
-	(text "raw input: 0.5 - 4.5V\n\nstepped down: 0.33 - 2.91 V"
-		(exclude_from_sim no)
-		(at 43.434 140.716 0)
+		(at 20.574 111.506 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1965,12 +1965,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "060c4caf-7cac-4c33-809d-991989dfb2e0")
-	)
-	(junction
-		(at 44.45 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c82c653-b2ea-489a-858c-de92e8d63a74")
 	)
 	(junction
 		(at 106.68 35.56)
@@ -1991,18 +1985,6 @@
 		(uuid "490be1c5-cb5b-465a-95dd-a7fce02fe0e3")
 	)
 	(junction
-		(at 106.68 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "552d7258-f204-446e-98a6-4de50c667074")
-	)
-	(junction
-		(at 62.23 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "620caeab-5172-4f0f-86ed-dda5f11ad0ca")
-	)
-	(junction
 		(at 44.45 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2021,12 +2003,6 @@
 		(uuid "821b6cae-887b-4627-ac75-cf48952e55ea")
 	)
 	(junction
-		(at 91.44 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "85b38b93-92d5-4740-9a2f-4ad66ebee773")
-	)
-	(junction
 		(at 62.23 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2037,12 +2013,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9281bf5e-5ccd-4355-92ad-184d11ce74ff")
-	)
-	(junction
-		(at 67.31 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ba44c3fa-1756-4fe6-adf4-203629a04070")
 	)
 	(junction
 		(at 62.23 72.39)
@@ -2070,7 +2040,7 @@
 	)
 	(polyline
 		(pts
-			(xy 15.24 149.86) (xy 134.62 149.86)
+			(xy 14.605 119.38) (xy 133.985 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2090,23 +2060,13 @@
 	)
 	(polyline
 		(pts
-			(xy 134.62 149.86) (xy 134.62 17.145)
+			(xy 133.985 119.38) (xy 133.985 17.145)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0e48f2c7-7c87-4443-9deb-3fdad44b5e85")
-	)
-	(wire
-		(pts
-			(xy 91.44 127) (xy 76.2 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e23783d-8017-48ae-bad1-23d5ad9a3cc9")
 	)
 	(wire
 		(pts
@@ -2150,16 +2110,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 116.84) (xy 67.31 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3940a704-7a91-4fb6-8ed2-9d4412845d4f")
-	)
-	(wire
-		(pts
 			(xy 44.45 33.02) (xy 40.64 33.02)
 		)
 		(stroke
@@ -2170,16 +2120,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 116.84) (xy 76.2 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40158a57-ce99-470e-9442-8c9c59750749")
-	)
-	(wire
-		(pts
 			(xy 67.31 72.39) (xy 76.2 72.39)
 		)
 		(stroke
@@ -2187,16 +2127,6 @@
 			(type default)
 		)
 		(uuid "408c2aee-9065-4861-8ace-8ea9e345b894")
-	)
-	(wire
-		(pts
-			(xy 44.45 116.84) (xy 52.07 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42d8859a-1e18-48c7-8aaf-1e38e10f2cd6")
 	)
 	(wire
 		(pts
@@ -2270,7 +2200,7 @@
 	)
 	(polyline
 		(pts
-			(xy 15.24 17.145) (xy 15.24 149.86)
+			(xy 14.605 17.145) (xy 14.605 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2330,16 +2260,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 116.84) (xy 40.64 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85e9dc67-5f45-464e-903e-d6774f5544f1")
-	)
-	(wire
-		(pts
 			(xy 91.44 35.56) (xy 91.44 44.45)
 		)
 		(stroke
@@ -2357,26 +2277,6 @@
 			(type default)
 		)
 		(uuid "92ed266c-8cd5-402a-b33d-cc53e56dd48b")
-	)
-	(wire
-		(pts
-			(xy 59.69 116.84) (xy 62.23 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93c5651f-994e-4618-a1ae-108ce8ef733c")
-	)
-	(wire
-		(pts
-			(xy 29.21 116.84) (xy 33.02 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99bf52aa-39cc-4139-94bf-40e2e4925dbc")
 	)
 	(polyline
 		(pts
@@ -2417,36 +2317,6 @@
 			(type default)
 		)
 		(uuid "a61258e2-9ab3-4e8f-9520-ee75f320a9b8")
-	)
-	(wire
-		(pts
-			(xy 106.68 119.38) (xy 102.87 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9e9ebb0-b5a7-44b4-8a04-55f4ae61f13e")
-	)
-	(wire
-		(pts
-			(xy 109.22 119.38) (xy 106.68 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4f1a194-307d-4e45-a0ff-830126d82af8")
-	)
-	(wire
-		(pts
-			(xy 91.44 119.38) (xy 91.44 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf49b7a7-de57-435f-a76e-e83c3b5e9967")
 	)
 	(polyline
 		(pts
@@ -2530,36 +2400,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 119.38) (xy 95.25 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3b50484-6d86-46d5-bfdf-86f22329798f")
-	)
-	(wire
-		(pts
-			(xy 76.2 127) (xy 76.2 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eafade94-5a8b-4fb7-b2a7-75d2a8e9d33f")
-	)
-	(wire
-		(pts
-			(xy 44.45 119.38) (xy 44.45 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec873110-4a18-4ecb-8431-58f65ca9e7fc")
-	)
-	(wire
-		(pts
 			(xy 91.44 74.93) (xy 95.25 74.93)
 		)
 		(stroke
@@ -2567,27 +2407,6 @@
 			(type default)
 		)
 		(uuid "fc3f8f8f-2103-42a4-ac82-45d6cbd0a628")
-	)
-	(wire
-		(pts
-			(xy 106.68 116.84) (xy 106.68 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fddd5a87-4a4f-4f80-a264-467f0fd9912b")
-	)
-	(hierarchical_label "BSE3_Filtered"
-		(shape output)
-		(at 109.22 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0db07087-ded2-4861-bcd6-2c9e936fabc3")
 	)
 	(hierarchical_label "BSE2_Filtered"
 		(shape output)
@@ -2621,17 +2440,6 @@
 			(justify right)
 		)
 		(uuid "630e4f33-0aa6-46cd-aab7-f06c3ff2a0fb")
-	)
-	(hierarchical_label "BSE3_Raw"
-		(shape input)
-		(at 29.21 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "976111e6-56ff-461d-ac89-c820beb3d165")
 	)
 	(hierarchical_label "BSE1_Filtered"
 		(shape output)
@@ -3545,397 +3353,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 106.68 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4a996b0b-05ea-426c-b58b-ba08e1bcf069")
-		(property "Reference" "TP6"
-			(at 109.22 112.2679 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BSE3"
-			(at 109.22 114.8079 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.85mm"
-			(at 111.76 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 106.68 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 106.68 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 106.68 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 106.68 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 106.68 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 106.68 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 106.68 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b8751c8-e9ad-4e8d-835a-9fe61c13ee64")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 67.31 109.22 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5b18028b-8b3f-4f88-a8e7-7d99d24b75f6")
-		(property "Reference" "#PWR046"
-			(at 67.31 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 67.31 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 67.31 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3a3f99e1-1cd9-410a-880b-3dc288e8b8b3")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "#PWR046")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 36.83 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6189fd21-6d74-487e-9e87-c1eef99f9a4e")
-		(property "Reference" "F6"
-			(at 36.83 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "500m"
-			(at 36.83 113.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 36.83 118.618 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fuse"
-			(at 36.83 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C3163705"
-			(at 36.83 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "652-SF-0603F050-2"
-			(at 36.83 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 36.83 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 36.83 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 36.83 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 36.83 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 36.83 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 36.83 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1f8ac003-03be-497d-bc64-ad4670f01cef")
-		)
-		(pin "2"
-			(uuid "c2f20c61-2c6b-41e2-b7ce-4252642a5637")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "F6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 67.31 25.4 180)
 		(unit 1)
@@ -4008,84 +3425,6 @@
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 44.45 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6fa919b1-91cf-4a0e-8475-fe0008ebc5bd")
-		(property "Reference" "#PWR038"
-			(at 44.45 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 44.45 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 44.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 44.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "792c27aa-503c-4041-be0f-2935e1b244ef")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -4263,199 +3602,6 @@
 	)
 	(symbol
 		(lib_id "lhre_ics:TLV9004IRUCR")
-		(at 83.82 119.38 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "743efe14-5a6e-4f73-8f00-74a149863d3f")
-		(property "Reference" "U5"
-			(at 83.82 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV9004IRUCR"
-			(at 83.82 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:Texas_S-PX2QFN-14"
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv9004.pdf"
-			(at 85.09 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Quad-Operational Amplifiers, Texas S-PX2QFN-14"
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C2058192"
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 83.82 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c69")
-		)
-		(pin "10"
-			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd729")
-		)
-		(pin "3"
-			(uuid "f2495091-7e01-488f-9f89-b19a88865537")
-		)
-		(pin "13"
-			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d93")
-		)
-		(pin "1"
-			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204b")
-		)
-		(pin "2"
-			(uuid "363a2027-986b-42e9-b986-0d9606e514fa")
-		)
-		(pin "7"
-			(uuid "92ef3382-bd29-4110-931c-22114e13df23")
-		)
-		(pin "9"
-			(uuid "5b03837e-5374-4a22-a046-d4c4432df768")
-		)
-		(pin "8"
-			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7b9f")
-		)
-		(pin "11"
-			(uuid "870454a6-339e-4f2a-b398-deae32576999")
-		)
-		(pin "14"
-			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6ad")
-		)
-		(pin "6"
-			(uuid "2ac463b6-57ce-4866-ad91-f4076496df07")
-		)
-		(pin "5"
-			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f93")
-		)
-		(pin "4"
-			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71a")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "U5")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_ics:TLV9004IRUCR")
 		(at 149.86 59.69 0)
 		(unit 5)
 		(body_style 1)
@@ -4599,46 +3745,46 @@
 			)
 		)
 		(pin "12"
-			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c69")
+			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c6b")
 		)
 		(pin "10"
-			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd729")
+			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd72b")
 		)
 		(pin "3"
-			(uuid "f2495091-7e01-488f-9f89-b19a88865537")
+			(uuid "f2495091-7e01-488f-9f89-b19a88865539")
 		)
 		(pin "13"
-			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d93")
+			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d95")
 		)
 		(pin "1"
-			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204b")
+			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204d")
 		)
 		(pin "2"
-			(uuid "363a2027-986b-42e9-b986-0d9606e514fa")
+			(uuid "363a2027-986b-42e9-b986-0d9606e514fc")
 		)
 		(pin "7"
-			(uuid "92ef3382-bd29-4110-931c-22114e13df23")
+			(uuid "92ef3382-bd29-4110-931c-22114e13df25")
 		)
 		(pin "9"
-			(uuid "5b03837e-5374-4a22-a046-d4c4432df768")
+			(uuid "5b03837e-5374-4a22-a046-d4c4432df76a")
 		)
 		(pin "8"
-			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7b9f")
+			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7ba1")
 		)
 		(pin "11"
-			(uuid "870454a6-339e-4f2a-b398-deae32576999")
+			(uuid "870454a6-339e-4f2a-b398-deae3257699b")
 		)
 		(pin "14"
-			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6ad")
+			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6af")
 		)
 		(pin "6"
-			(uuid "2ac463b6-57ce-4866-ad91-f4076496df07")
+			(uuid "2ac463b6-57ce-4866-ad91-f4076496df09")
 		)
 		(pin "5"
-			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f93")
+			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f95")
 		)
 		(pin "4"
-			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71a")
+			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71c")
 		)
 		(instances
 			(project "Vehicle Control Unit"
@@ -4965,174 +4111,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 99.06 119.38 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7a84dd77-d65d-4f0b-8e4e-ad9aaf9b66d1")
-		(property "Reference" "R29"
-			(at 99.06 113.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 99.06 115.57 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 99.06 117.602 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 99.06 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C163905"
-			(at 99.06 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" ""
-			(at 99.06 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 99.06 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 99.06 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 99.06 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 99.06 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 99.06 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 99.06 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d3deb4d0-9fd9-4d95-bf45-ebbdae8518f6")
-		)
-		(pin "1"
-			(uuid "37ce4fd0-68a7-49cc-8647-4385770f6733")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "lhre_passives:C_100n")
 		(at 67.31 29.21 0)
 		(unit 1)
@@ -5303,165 +4281,6 @@
 		)
 	)
 	(symbol
-		(lib_id "lhre_passives:R_10k")
-		(at 62.23 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7da114b2-64b0-460e-ac19-fe2ae97b082a")
-		(property "Reference" "R10"
-			(at 64.77 119.3799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 64.77 121.9199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 60.452 120.65 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C25804"
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 62.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eeb0ee88-d8f4-416c-929e-b305db0a24d4")
-		)
-		(pin "2"
-			(uuid "4e513b53-3bad-47c9-8c86-bc7848279737")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 62.23 40.64 0)
 		(unit 1)
@@ -5540,346 +4359,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ6.0CA")
-		(at 44.45 123.19 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7f88423d-7ef9-461e-8222-0229d5c486cd")
-		(property "Reference" "D20"
-			(at 46.99 121.9199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SMAJ6.0CA"
-			(at 46.99 124.4599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 49.53 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 44.45 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "400W bidirectional Transient Voltage Suppressor, 6.0Vr, SMA(DO-214AC)"
-			(at 44.45 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C466511"
-			(at 44.45 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "652-SMAJ6.0CA"
-			(at 44.45 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 44.45 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 44.45 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 44.45 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 44.45 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 44.45 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 44.45 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a8eb14b1-c321-437b-8e06-47d9a59c38a8")
-		)
-		(pin "1"
-			(uuid "6f85ee4c-81c6-4cf0-b7c0-1ead16507827")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "D20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_passives:C_100n")
-		(at 67.31 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8201ee2f-99dc-4fae-939e-c528e5c4674f")
-		(property "Reference" "C50"
-			(at 71.12 111.7599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 71.12 114.2999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 68.2752 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C14663"
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" ""
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 67.31 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f2819945-3af9-4e81-a200-7167d3cc81cb")
-		)
-		(pin "1"
-			(uuid "568dc75c-6547-43a1-929f-9946eb11e3f9")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "C50")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 154.94 49.53 90)
 		(unit 1)
@@ -5952,84 +4431,6 @@
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
 					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 62.23 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9648c49f-a868-4c1e-be05-3f2ce485a449")
-		(property "Reference" "#PWR045"
-			(at 62.23 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 62.23 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 62.23 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 62.23 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d49adbb1-c5d9-4b65-8c81-3c990dbde95c")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -6426,46 +4827,46 @@
 			)
 		)
 		(pin "12"
-			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c69")
+			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c6c")
 		)
 		(pin "10"
-			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd729")
+			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd72c")
 		)
 		(pin "3"
-			(uuid "f2495091-7e01-488f-9f89-b19a88865537")
+			(uuid "f2495091-7e01-488f-9f89-b19a8886553a")
 		)
 		(pin "13"
-			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d93")
+			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d96")
 		)
 		(pin "1"
-			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204b")
+			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204e")
 		)
 		(pin "2"
-			(uuid "363a2027-986b-42e9-b986-0d9606e514fa")
+			(uuid "363a2027-986b-42e9-b986-0d9606e514fd")
 		)
 		(pin "7"
-			(uuid "92ef3382-bd29-4110-931c-22114e13df23")
+			(uuid "92ef3382-bd29-4110-931c-22114e13df26")
 		)
 		(pin "9"
-			(uuid "5b03837e-5374-4a22-a046-d4c4432df768")
+			(uuid "5b03837e-5374-4a22-a046-d4c4432df76b")
 		)
 		(pin "8"
-			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7b9f")
+			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7ba2")
 		)
 		(pin "11"
-			(uuid "870454a6-339e-4f2a-b398-deae32576999")
+			(uuid "870454a6-339e-4f2a-b398-deae3257699c")
 		)
 		(pin "14"
-			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6ad")
+			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6b0")
 		)
 		(pin "6"
-			(uuid "2ac463b6-57ce-4866-ad91-f4076496df07")
+			(uuid "2ac463b6-57ce-4866-ad91-f4076496df0a")
 		)
 		(pin "5"
-			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f93")
+			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f96")
 		)
 		(pin "4"
-			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71a")
+			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71d")
 		)
 		(instances
 			(project "Vehicle Control Unit"
@@ -7295,163 +5696,6 @@
 		)
 	)
 	(symbol
-		(lib_id "lhre_passives:R_5.1k")
-		(at 55.88 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d8e95ff6-c8c4-460d-89b7-fb2fe14a7532")
-		(property "Reference" "R84"
-			(at 55.88 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 55.88 113.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 55.88 118.618 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 55.88 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C23186"
-			(at 55.88 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 55.88 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 55.88 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 55.88 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 55.88 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 55.88 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 55.88 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a37fb36d-c81c-40d5-a4a0-d821eecbc447")
-		)
-		(pin "2"
-			(uuid "f3b3ad8c-aa0d-4550-b766-9c103ea4a4a2")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "R84")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Fuse")
 		(at 36.83 72.39 90)
 		(unit 1)
@@ -7762,46 +6006,46 @@
 			)
 		)
 		(pin "12"
-			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c69")
+			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c6d")
 		)
 		(pin "10"
-			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd729")
+			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd72d")
 		)
 		(pin "3"
-			(uuid "f2495091-7e01-488f-9f89-b19a88865537")
+			(uuid "f2495091-7e01-488f-9f89-b19a8886553b")
 		)
 		(pin "13"
-			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d93")
+			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d97")
 		)
 		(pin "1"
-			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204b")
+			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204f")
 		)
 		(pin "2"
-			(uuid "363a2027-986b-42e9-b986-0d9606e514fa")
+			(uuid "363a2027-986b-42e9-b986-0d9606e514fe")
 		)
 		(pin "7"
-			(uuid "92ef3382-bd29-4110-931c-22114e13df23")
+			(uuid "92ef3382-bd29-4110-931c-22114e13df27")
 		)
 		(pin "9"
-			(uuid "5b03837e-5374-4a22-a046-d4c4432df768")
+			(uuid "5b03837e-5374-4a22-a046-d4c4432df76c")
 		)
 		(pin "8"
-			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7b9f")
+			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7ba3")
 		)
 		(pin "11"
-			(uuid "870454a6-339e-4f2a-b398-deae32576999")
+			(uuid "870454a6-339e-4f2a-b398-deae3257699d")
 		)
 		(pin "14"
-			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6ad")
+			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6b1")
 		)
 		(pin "6"
-			(uuid "2ac463b6-57ce-4866-ad91-f4076496df07")
+			(uuid "2ac463b6-57ce-4866-ad91-f4076496df0b")
 		)
 		(pin "5"
-			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f93")
+			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f97")
 		)
 		(pin "4"
-			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71a")
+			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71e")
 		)
 		(instances
 			(project "Vehicle Control Unit"

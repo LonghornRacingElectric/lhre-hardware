@@ -1059,6 +1059,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "lhre_passives:C_470nF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_470nF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB #" "C13967"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_470nF_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_470nF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "lhre_passives:R_120"
 			(pin_numbers
 				(hide yes)
@@ -1856,6 +2022,12 @@
 		(uuid "0605f20b-f7c2-48c3-972c-3800473c0b9c")
 	)
 	(junction
+		(at 50.8 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e84d500-395a-4195-a8d7-c2125a403c69")
+	)
+	(junction
 		(at 80.01 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1902,12 +2074,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b3ce880b-62d7-4716-b1ff-84f8db75f1b2")
-	)
-	(junction
-		(at 50.8 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca96dfea-659a-44c7-888d-176b45e7813f")
 	)
 	(junction
 		(at 116.84 134.62)
@@ -2044,6 +2210,16 @@
 			(type default)
 		)
 		(uuid "4cdd7f15-9374-4973-a331-d26059164cc1")
+	)
+	(wire
+		(pts
+			(xy 50.8 139.7) (xy 78.74 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eed1eb0-5d2a-4464-b6d5-d5dbd86ad3b8")
 	)
 	(wire
 		(pts
@@ -2234,16 +2410,6 @@
 			(type default)
 		)
 		(uuid "da03e20f-33b6-4454-9352-74786c819d4e")
-	)
-	(wire
-		(pts
-			(xy 50.8 139.7) (xy 78.74 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6e70ccb-a987-44f7-92c3-56743f4f17a1")
 	)
 	(wire
 		(pts
@@ -4984,7 +5150,7 @@
 		)
 	)
 	(symbol
-		(lib_id "lhre_passives:C_100n")
+		(lib_id "lhre_passives:C_470nF")
 		(at 50.8 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -4994,8 +5160,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ad0cc529-71ba-431c-8560-ca568f8df326")
-		(property "Reference" "C66"
+		(uuid "a9470acd-a955-43fe-88ca-f11068206057")
+		(property "Reference" "C8"
 			(at 54.61 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5006,7 +5172,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "470n"
 			(at 54.61 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,7 +5183,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 51.7652 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5050,7 +5216,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C14663"
+		(property "JLCPCB #" "C13967"
 			(at 50.8 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -5060,94 +5226,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Mouser #" ""
-			(at 50.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 50.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 50.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 50.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 50.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 50.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 50.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "12132346-096a-4a17-9c8d-d26588fdd0ef")
 		)
 		(pin "1"
-			(uuid "35d185a1-4741-4a9f-827d-59195cc7f939")
+			(uuid "cb77e15e-4422-4b5d-8b3d-87c75dae5297")
+		)
+		(pin "2"
+			(uuid "4a6eb80a-9b22-4c94-b779-4dbe730b8325")
 		)
 		(instances
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/5d1949ed-9f61-4ff7-8d93-7770003b7616/6a7ee795-ac1e-432c-b183-c20665566872"
-					(reference "C66")
+					(reference "C8")
 					(unit 1)
 				)
 			)
