@@ -432,7 +432,7 @@
 		(instances
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233"
-					(page "11")
+					(page "12")
 				)
 			)
 		)
@@ -561,9 +561,9 @@
 				(justify left top)
 			)
 		)
-		(pin "Data_CAN_L" bidirectional
-			(at 236.855 22.86 180)
-			(uuid "19645b4c-0544-4a6c-b058-d4ffd583ff80")
+		(pin "Crit_CAN_RX" output
+			(at 236.855 21.59 180)
+			(uuid "ad959686-c60b-498a-b189-5fa0db43aabb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -571,9 +571,19 @@
 				(justify left)
 			)
 		)
-		(pin "DataCan_TX" input
+		(pin "Crit_STB" input
+			(at 236.855 36.83 180)
+			(uuid "5c8d38bb-1b5d-4d2d-918d-a5a0413108c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Crit_CANL" input
 			(at 236.855 33.02 180)
-			(uuid "9d0406ad-c5f5-4088-ae83-a8db47fc7da4")
+			(uuid "e385189f-8224-4bde-b2dc-21cffdd2470f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -581,29 +591,9 @@
 				(justify left)
 			)
 		)
-		(pin "Crit_CAN_L" bidirectional
-			(at 270.51 22.86 0)
-			(uuid "9e1e3983-2a6f-43c4-a945-51ec9a8a28bb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "Data_CAN_H" bidirectional
-			(at 236.855 25.4 180)
-			(uuid "c5578388-3123-4413-b2f6-adb74d4917cc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DataCan_RX" output
+		(pin "Crit_CANH" input
 			(at 236.855 30.48 180)
-			(uuid "721ea032-6bbe-4aca-8bdc-a43a2accfd96")
+			(uuid "c972d393-4bed-4749-8f3f-8fcaf9b216b0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -611,9 +601,19 @@
 				(justify left)
 			)
 		)
-		(pin "Crit_CAN_H" bidirectional
-			(at 270.51 25.4 0)
-			(uuid "bee2199b-7aaa-4025-8082-474fe450708b")
+		(pin "Crit_CAN_TX" input
+			(at 236.855 24.13 180)
+			(uuid "357821a4-db6a-4feb-840c-e2c2299248b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Data_CAN_RX" output
+			(at 270.51 21.59 0)
+			(uuid "f6bd5827-9447-4373-a4d6-df596e26b228")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -621,9 +621,9 @@
 				(justify right)
 			)
 		)
-		(pin "CritCan_TX" input
-			(at 270.51 33.02 0)
-			(uuid "f618c380-658d-47f4-aadd-092154c71f88")
+		(pin "Data_STB" input
+			(at 270.51 36.83 0)
+			(uuid "2a80155e-f053-428e-8fa3-ff04fbc00011")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -631,9 +631,29 @@
 				(justify right)
 			)
 		)
-		(pin "CritCan_RX" output
+		(pin "Data_CANH" input
 			(at 270.51 30.48 0)
-			(uuid "bce58ea3-2b7e-41de-832c-881050902dd7")
+			(uuid "3f3fc0e3-31d6-419c-89b3-8e9381280da9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Data_CANL" input
+			(at 270.51 33.02 0)
+			(uuid "32dd9c31-2160-45fe-a215-2d72c205858d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Data_CAN_TX" input
+			(at 270.51 24.13 0)
+			(uuid "0205b176-751e-426a-986b-e828900dfb7a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -650,7 +670,7 @@
 		)
 	)
 	(sheet
-		(at 193.675 21.59)
+		(at 198.755 20.955)
 		(size 19.685 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -666,7 +686,7 @@
 		)
 		(uuid "94d9392f-1851-4a85-b269-b8751a1e6b21")
 		(property "Sheetname" "Power"
-			(at 193.675 20.8784 0)
+			(at 198.755 20.2434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -677,7 +697,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 193.675 36.1446 0)
+			(at 198.755 35.5096 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -688,7 +708,7 @@
 			)
 		)
 		(pin "USB_+5V" input
-			(at 213.36 24.765 0)
+			(at 218.44 24.13 0)
 			(uuid "dff174c0-af4e-4df5-ab0a-f42c3a9b3a06")
 			(effects
 				(font
@@ -698,7 +718,7 @@
 			)
 		)
 		(pin "24V_Unprotected" input
-			(at 213.36 31.115 0)
+			(at 218.44 30.48 0)
 			(uuid "6d02dcbe-a238-484e-984b-0fec4dcbfa8e")
 			(effects
 				(font
@@ -708,7 +728,7 @@
 			)
 		)
 		(pin "5V_AN" output
-			(at 213.36 27.94 0)
+			(at 218.44 27.305 0)
 			(uuid "77719473-ec1a-475a-a56c-f1e634061ad0")
 			(effects
 				(font
@@ -726,7 +746,7 @@
 		)
 	)
 	(sheet
-		(at 137.795 21.59)
+		(at 152.4 21.59)
 		(size 31.75 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -742,7 +762,7 @@
 		)
 		(uuid "dd2ecc3a-fa32-4b97-8236-8d268d044af0")
 		(property "Sheetname" "BSE"
-			(at 137.795 20.8784 0)
+			(at 152.4 20.8784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -753,7 +773,7 @@
 			)
 		)
 		(property "Sheetfile" "sensing.kicad_sch"
-			(at 137.795 39.9546 0)
+			(at 152.4 39.9546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -764,7 +784,7 @@
 			)
 		)
 		(pin "BSE2_Filtered" output
-			(at 169.545 24.13 0)
+			(at 184.15 24.13 0)
 			(uuid "430265f6-6325-45da-b730-c18e4facacd7")
 			(effects
 				(font
@@ -774,7 +794,7 @@
 			)
 		)
 		(pin "BSE2_Raw" input
-			(at 137.795 24.765 180)
+			(at 152.4 24.765 180)
 			(uuid "0471e01e-e92c-48f7-92db-86a261110a8e")
 			(effects
 				(font
@@ -784,7 +804,7 @@
 			)
 		)
 		(pin "BSE1_Raw" input
-			(at 137.795 28.575 180)
+			(at 152.4 28.575 180)
 			(uuid "8bba5937-5dbe-48d2-8b22-1b55993436de")
 			(effects
 				(font
@@ -794,7 +814,7 @@
 			)
 		)
 		(pin "BSE1_Filtered" output
-			(at 169.545 27.94 0)
+			(at 184.15 27.94 0)
 			(uuid "be352322-fb9c-4a23-9723-6789600d0959")
 			(effects
 				(font
@@ -807,6 +827,182 @@
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233"
 					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 19.05)
+		(size 39.37 29.845)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ed874e9b-5426-4bc7-a420-b5c0f31cb76a")
+		(property "Sheetname" "Dash"
+			(at 101.6 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dash.kicad_sch"
+			(at 101.6 49.4796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BMS_Error_SW" input
+			(at 101.6 21.59 180)
+			(uuid "ac296576-40ec-4427-a483-4fa6d6d62373")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BMS_LED_In" output
+			(at 101.6 24.13 180)
+			(uuid "0246247f-ba55-4083-b817-73dfcb8e5a59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BMS_LED_Out" output
+			(at 101.6 26.67 180)
+			(uuid "7c1e5554-b7de-4ac0-b408-50daf780a5f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RTDS_Bottom" output
+			(at 101.6 41.91 180)
+			(uuid "b3e102ff-ae5e-4528-8aff-d906fdea5801")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RTDS_Top" output
+			(at 101.6 44.45 180)
+			(uuid "ac119a71-df55-40a2-8e55-9ba9e828dfcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Ready_to_Drive_SW" output
+			(at 101.6 39.37 180)
+			(uuid "756975a3-b374-4be3-8481-729b1b653c96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IMD_LED_In" output
+			(at 140.97 24.13 0)
+			(uuid "a032c22e-551a-4ff2-a154-19b6accd710b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IMD_Error_SW" input
+			(at 140.97 21.59 0)
+			(uuid "76e236bb-d59e-4a66-8f33-9de1880ed885")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IMD_LED_Out" output
+			(at 140.97 26.67 0)
+			(uuid "7a3c34b2-43a8-4914-be9e-a95936c0600e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{Shutdown_SW}" input
+			(at 140.97 39.37 0)
+			(uuid "b72ead24-f300-455e-b14e-6c0d743543d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Speaker+" output
+			(at 140.97 43.18 0)
+			(uuid "6db387f1-4e6e-41a6-8579-dc5fc4d9b29e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Speaker-" output
+			(at 140.97 45.72 0)
+			(uuid "a0637556-74fe-402a-83b0-4bb5a9e45b89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Audio_DAC" input
+			(at 101.6 33.02 180)
+			(uuid "9d9a641f-f7d2-4f30-9222-9c52c076f16b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Vehicle Control Unit"
+				(path "/e1c84744-7d73-417e-a62e-52e8e7571233"
+					(page "11")
 				)
 			)
 		)
