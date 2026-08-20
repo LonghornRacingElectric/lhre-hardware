@@ -484,8 +484,19 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_footprint_libs": [
+      "lhre_ics",
+      "lhre_connectors",
+      "lhre_mechanical",
+      "lhre_passives",
+      "lhre_power"
+    ],
+    "pinned_symbol_libs": [
+      "lhre_connectors",
+      "lhre_ics",
+      "lhre_passives",
+      "lhre_power"
+    ]
   },
   "meta": {
     "filename": "HighVoltageController.kicad_pro",
@@ -648,7 +659,7 @@
         "uuid": "8bc4c3e9-41d2-4108-a07c-6564b172d682"
       }
     ],
-    "used_designators": "D1-10,D12,D18,D20-22,D24-27,D32-34,T1,#PWR1-33,#PWR46-77,#PWR101-113,#PWR140-143,#PWR147,LED1-3,C1-20,C26-33,FB1,R1-19,R33-48,J1-2,J5,JP1-2,SW1-2,U1-6,Y1,F1-3,L1,TP1-6,IC1-3,PS1",
+    "used_designators": "T1,#PWR1-144,#PWR147,D1-18,D20-22,D24-27,D32-34,C1-58,K1-3,LED1-3,FB1,J1-6,R1-78,R86-95,R100,JP1-2,SW1-3,U1-9,Y1,F1-6,L1,TP1-6,IC1-5,PS1-2,Q1-7",
     "variants": []
   },
   "sheets": [
@@ -675,6 +686,38 @@
     [
       "53b02248-56e6-4262-b66d-254c8dac549d",
       "CAN"
+    ],
+    [
+      "e983cc34-d4b9-4153-abd7-62855580b793",
+      "Insulation Monitoring Device"
+    ],
+    [
+      "a429ac9e-c1e2-470f-bd10-4a0d0b60338a",
+      "Shutdown"
+    ],
+    [
+      "2e4e5b69-da58-44ec-9cea-dd0cc1d5c24d",
+      "Shutdown Sense"
+    ],
+    [
+      "b47867f1-dea8-4dc2-bf77-e09b571f9467",
+      "Contactors"
+    ],
+    [
+      "70294415-e01e-4069-9b7c-56750694b4b9",
+      "Precharge"
+    ],
+    [
+      "d1d846f5-d8b4-42c2-879a-8ea8cb6c8509",
+      "Voltage & Current Sense"
+    ],
+    [
+      "5695d5ea-1b44-406d-8d7c-38e5b3542076",
+      "Temperature Sensing"
+    ],
+    [
+      "2ac825ce-e410-484f-b5c4-a7fb7612706a",
+      "Accumulator Indicator Light"
     ]
   ],
   "text_variables": {},

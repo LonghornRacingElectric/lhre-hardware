@@ -5,10 +5,130 @@
 	(uuid "07969562-a3cf-48f9-b2bc-ee69c1d9fe81")
 	(paper "A4")
 	(lib_symbols
-		(symbol "ADBMS6822CCSZ:ADBMS6822CCSZ"
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0.762)
+				(hide yes)
 			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lhre_ics:ADBMS6822CCSZ-RL"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -22,10 +142,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left top)
 				)
 			)
-			(property "Value" "ADBMS6822CCSZ"
+			(property "Value" "ADBMS6822CCSZ-RL"
 				(at 31.75 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -33,11 +153,11 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left top)
 				)
 			)
-			(property "Footprint" "QFN50P500X500X80-33N-D"
-				(at 31.75 12.7 0)
+			(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+				(at 31.75 -84.76 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -45,11 +165,11 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left top)
 				)
 			)
 			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/adbms6821-adbms6822.pdf"
-				(at 31.75 10.16 0)
+				(at 31.75 -184.76 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -57,10 +177,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left top)
 				)
 			)
-			(property "Description" "Package: LFCSP SIDESOLDERABLE; Pins: 32; Temp Range: -40 to 125C. RoHS"
+			(property "Description" "32-Lead Plastic Side Solderable QFN (5mm  5mm); Pins: 32; Temp Range: -40 to 125C. RoHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -71,8 +191,8 @@
 					)
 				)
 			)
-			(property "Description_1" "Package: LFCSP SIDESOLDERABLE; Pins: 32; Temp Range: -40 to 125C. RoHS"
-				(at 31.75 7.62 0)
+			(property "JLCPCB #" "C19190031"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -80,11 +200,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Height" "0.8"
-				(at 31.75 5.08 0)
+			(property "Mouser #" "584-ADBMS6822CCSZRL"
+				(at 31.75 -684.76 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -92,82 +211,21 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "Analog Devices"
-				(at 31.75 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "ADBMS6822CCSZ-RL_1_1"
+				(rectangle
+					(start 5.08 12.7)
+					(end 30.48 -30.48)
+					(stroke
+						(width 0.254)
+						(type default)
 					)
-					(justify left)
-				)
-			)
-			(property "Manufacturer_Part_Number" "ADBMS6822CCSZ"
-				(at 31.75 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+					(fill
+						(type background)
 					)
-					(justify left)
 				)
-			)
-			(property "Mouser Part Number" ""
-				(at 31.75 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Mouser Price/Stock" ""
-				(at 31.75 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Arrow Part Number" ""
-				(at 31.75 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Arrow Price/Stock" ""
-				(at 31.75 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(symbol "ADBMS6822CCSZ_0_0"
 				(pin passive line
 					(at 0 0 0)
 					(length 5.08)
@@ -763,146 +821,9 @@
 					)
 				)
 			)
-			(symbol "ADBMS6822CCSZ_0_1"
-				(polyline
-					(pts
-						(xy 5.08 12.7) (xy 30.48 12.7) (xy 30.48 -30.48) (xy 5.08 -30.48) (xy 5.08 12.7)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:C"
+		(symbol "lhre_passives:C_10n"
 			(pin_numbers
 				(hide yes)
 			)
@@ -925,7 +846,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "C"
+			(property "Value" "10n"
 				(at 0.635 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -936,7 +857,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 				(at 0.9652 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -969,6 +890,28 @@
 					)
 				)
 			)
+			(property "JLCPCB #" "C1589"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "187-CL10B103KB8NNNC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "cap capacitor"
 				(at 0 0 0)
 				(show_name no)
@@ -991,7 +934,7 @@
 					)
 				)
 			)
-			(symbol "C_0_1"
+			(symbol "C_10n_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762) (xy 2.032 0.762)
@@ -1017,7 +960,7 @@
 					)
 				)
 			)
-			(symbol "C_1_1"
+			(symbol "C_10n_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -1057,7 +1000,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
+		(symbol "lhre_passives:R_120"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1079,7 +1022,7 @@
 					)
 				)
 			)
-			(property "Value" "R"
+			(property "Value" "120"
 				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1089,7 +1032,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1122,6 +1065,28 @@
 					)
 				)
 			)
+			(property "JLCPCB #" "C22787"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "303-0603WAF1200T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
 				(show_name no)
@@ -1144,7 +1109,7 @@
 					)
 				)
 			)
-			(symbol "R_0_1"
+			(symbol "R_120_0_1"
 				(rectangle
 					(start -1.016 -2.54)
 					(end 1.016 2.54)
@@ -1157,7 +1122,7 @@
 					)
 				)
 			)
-			(symbol "R_1_1"
+			(symbol "R_120_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -1197,7 +1162,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SM91502ALE_1"
+		(symbol "lhre_passives:SM91502ALE"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1225,7 +1190,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "SOP254P927X572-6N"
+			(property "Footprint" "lhre_passives:SOP254P927X572-6N"
 				(at 26.67 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1260,8 +1225,8 @@
 					)
 				)
 			)
-			(property "Height" "5.72"
-				(at 26.67 -394.92 0)
+			(property "JLCPCB #" "C915690"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1269,34 +1234,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "Bourns"
-				(at 26.67 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "SM91502ALE"
-				(at 26.67 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "652-SM91502ALE"
+			(property "Mouser #" "652-SM91502ALE"
 				(at 26.67 -694.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1308,43 +1248,7 @@
 					(justify left top)
 				)
 			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/SM91502ALE?qs=qSfuJ%252Bfl%2Fd5OMMG8eLgKCQ%3D%3D"
-				(at 26.67 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" "SM91502ALE"
-				(at 26.67 -894.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/sm91502ale/bourns?region=nac"
-				(at 26.67 -994.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "SM91502ALE_1_1_1"
+			(symbol "SM91502ALE_1_1"
 				(rectangle
 					(start 5.08 2.54)
 					(end 25.4 -7.62)
@@ -2123,7 +2027,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1bbdaefd-64cb-4c17-9402-d104785d96af")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR30"
 			(at 160.02 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2184,142 +2088,14 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "#PWR030")
+					(reference "#PWR30")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "SM91502ALE_1")
-		(lib_id "SamacSys_Parts:SM91502ALE")
-		(at 120.65 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1e77c98b-c1d4-49b5-85e7-4ddaed545426")
-		(property "Reference" "T1"
-			(at 135.89 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SM91502ALE"
-			(at 135.89 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:transformer_sm9150"
-			(at 147.32 228.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/SM91502AL.pdf"
-			(at 147.32 328.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "SMD,7.6x6.7mm Pulse Transformers(LAN) ROHS"
-			(at 120.65 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "652-SM91502ALE "
-			(at 120.65 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/SM91502ALE?qs=qSfuJ%252Bfl%2Fd5OMMG8eLgKCQ%3D%3D"
-			(at 120.65 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C915690"
-			(at 120.65 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "237dfaf8-8477-4e98-a85c-477290858672")
-		)
-		(pin "2"
-			(uuid "3453c6c1-0724-47a6-b39e-1fa7a1d987e9")
-		)
-		(pin "3"
-			(uuid "ceb3bdee-d889-45c0-95bd-61d1ebde2346")
-		)
-		(pin "4"
-			(uuid "b4be3075-e72c-448c-90ac-958d1065fecb")
-		)
-		(pin "5"
-			(uuid "3565c1c2-7064-4965-a0e7-8657f236771c")
-		)
-		(pin "6"
-			(uuid "2ba5121c-4035-4e24-aad0-e560a379faad")
-		)
-		(instances
-			(project "HighVoltageController"
-				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "T1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ADBMS6822CCSZ:ADBMS6822CCSZ")
+		(lib_id "lhre_ics:ADBMS6822CCSZ-RL")
 		(at 118.11 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -2328,9 +2104,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "34277a0c-4f41-49aa-a2de-8342034d2937")
+		(fields_autoplaced yes)
+		(uuid "22115ed6-afc3-48c9-a42d-34ab0e749191")
 		(property "Reference" "IC1"
-			(at 151.892 52.07 0)
+			(at 160.02 54.5398 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2339,8 +2116,8 @@
 				)
 			)
 		)
-		(property "Value" "ADBMS6822WCCSZ-RL"
-			(at 161.036 54.864 0)
+		(property "Value" "ADBMS6822CCSZ-RL"
+			(at 160.02 57.0798 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2350,7 +2127,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
-			(at 149.86 48.26 0)
+			(at 149.86 145.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2358,11 +2135,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311081141_Analog-Devices-ADBMS6822WCCSZ-RL_C19190031.pdf"
-			(at 149.86 50.8 0)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/adbms6821-adbms6822.pdf"
+			(at 149.86 245.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2370,32 +2147,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left top)
 			)
 		)
-		(property "Description" "Package: LFCSP SIDESOLDERABLE; Pins: 32; Temp Range: -40 to 125C. RoHS"
-			(at 118.11 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "584-ADBMS6822CCSZ "
-			(at 118.11 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Analog-Devices/ADBMS6822CCSZ?qs=wT7LY0lnAe0oq6iOu%252BS4ag%3D%3D"
+		(property "Description" "32-Lead Plastic Side Solderable QFN (5mm  5mm); Pins: 32; Temp Range: -40 to 125C. RoHS"
 			(at 118.11 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2417,104 +2172,116 @@
 				)
 			)
 		)
-		(pin "6"
-			(uuid "a98204e7-8d6b-46e3-86d6-0cea982906f2")
-		)
-		(pin "32"
-			(uuid "73210fa0-692d-46ef-8bd2-66f5ae2e0abc")
-		)
-		(pin "10"
-			(uuid "12238562-7564-4802-ad09-54d4a93d8236")
-		)
-		(pin "30"
-			(uuid "b1c715b3-6927-4f26-b869-2ac6456398c9")
-		)
-		(pin "26"
-			(uuid "fd5b09a4-611c-4ba9-a283-3213657f29a0")
-		)
-		(pin "27"
-			(uuid "ec60f878-ac23-4f6a-b6d2-264045729a03")
-		)
-		(pin "4"
-			(uuid "812d16d2-b9ec-4840-a1b9-2462dac0ecfd")
-		)
-		(pin "7"
-			(uuid "03012e41-9b62-4b23-b261-c2dafb8c35ee")
-		)
-		(pin "15"
-			(uuid "03d5ad2b-14b8-4ec4-8d49-f57e7b0f9cf0")
-		)
-		(pin "16"
-			(uuid "fab9969d-bba4-4f95-9e4d-1c7b3c28b139")
-		)
-		(pin "20"
-			(uuid "c997a744-a459-46cb-8bd4-0fca5afad9f6")
-		)
-		(pin "23"
-			(uuid "c1ba843d-9b29-47cb-8659-d228f0532117")
-		)
-		(pin "21"
-			(uuid "436e3bd5-7971-407d-8401-8b94bb6ba977")
-		)
-		(pin "8"
-			(uuid "a0d28dce-1ab3-4fd8-a1c4-70f261006320")
+		(property "Mouser #" "584-ADBMS6822CCSZRL"
+			(at 149.86 745.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
 		)
 		(pin "1"
-			(uuid "4306597f-805e-48cc-bb1c-7b629ea62082")
-		)
-		(pin "28"
-			(uuid "4c994550-420b-4d5d-96de-15cc6c737740")
-		)
-		(pin "9"
-			(uuid "e02557a7-9f48-429e-842e-d5f29a5cd431")
-		)
-		(pin "29"
-			(uuid "e6fd2922-ce69-4918-b2d3-54e09aca859b")
-		)
-		(pin "14"
-			(uuid "764a293b-4f37-4c89-a2e0-964769917beb")
-		)
-		(pin "25"
-			(uuid "8cbc5c7c-cdb2-4c97-94a2-e7a31c818c63")
-		)
-		(pin "2"
-			(uuid "6e0dd806-9cff-421e-a713-bed0439a5529")
-		)
-		(pin "12"
-			(uuid "1116d271-ac64-41da-ad92-fedc847bef19")
+			(uuid "697b1579-027f-4d18-a41d-ed52bb9c5e88")
 		)
 		(pin "18"
-			(uuid "c072c76b-83f1-4f02-8649-835857a71754")
-		)
-		(pin "22"
-			(uuid "220192ee-98f0-4790-b6be-777cfd8806af")
-		)
-		(pin "5"
-			(uuid "702531f9-6e53-4c98-b3e3-5db548db7c50")
+			(uuid "9c723956-6eea-4d29-9520-5ba532ae6100")
 		)
 		(pin "13"
-			(uuid "800c54b6-4664-4aae-8605-6007691c591a")
-		)
-		(pin "17"
-			(uuid "3b527c0c-2cac-4cbf-9122-8fa9a2228a1f")
-		)
-		(pin "19"
-			(uuid "7dccb5a5-88ed-4692-9101-c6c615da1b6a")
-		)
-		(pin "24"
-			(uuid "aabe154b-769b-4460-ab35-24043f2a80db")
-		)
-		(pin "11"
-			(uuid "edb3456e-4ec2-4d2d-85c0-61cd424a331f")
+			(uuid "61dc9a6a-87eb-4c89-8c9c-e61dd32cc44d")
 		)
 		(pin "3"
-			(uuid "f07dc193-43f6-4fe8-9f36-f04d92b344a8")
+			(uuid "ba0df713-b32a-4828-9add-bc5876fd46f2")
+		)
+		(pin "25"
+			(uuid "f43ab0f9-44ed-4d05-9b29-5d85ca09dff7")
+		)
+		(pin "28"
+			(uuid "2143e512-9b46-451f-b18e-a4a1c8f701ba")
+		)
+		(pin "7"
+			(uuid "2262c933-3e40-4b72-ab85-e71361f66976")
+		)
+		(pin "10"
+			(uuid "219cc78d-4f57-482d-8675-8f64c37d8771")
+		)
+		(pin "15"
+			(uuid "476a5257-7e7c-4d10-8946-075af9be6e7d")
+		)
+		(pin "27"
+			(uuid "12017780-6913-47ba-aa94-a69edbe82f09")
+		)
+		(pin "11"
+			(uuid "064a0f02-1a0d-4aea-9ced-fc39a1e4f30e")
+		)
+		(pin "14"
+			(uuid "7da29a48-ea54-4939-a4e1-6c177e7c900e")
+		)
+		(pin "2"
+			(uuid "ed8c16d8-d858-4681-b801-e557478a9d64")
+		)
+		(pin "8"
+			(uuid "dbc970ba-ec30-4b54-b0cd-0d8b3cb0b52d")
+		)
+		(pin "16"
+			(uuid "e5d35eac-1bc2-4916-ae56-abc3e49afb1d")
+		)
+		(pin "9"
+			(uuid "41829f6d-9a3c-4c7b-a3df-cf6a86c5a9c0")
+		)
+		(pin "4"
+			(uuid "99149b6b-78a2-409e-b1f9-d54a0adeae7e")
+		)
+		(pin "6"
+			(uuid "995a7ae1-a0e6-4dd3-876c-ca67c265a9c5")
+		)
+		(pin "5"
+			(uuid "97d0eee3-7ad7-4cc7-8a71-8358764d2586")
+		)
+		(pin "19"
+			(uuid "7609136c-b605-4cbe-a410-0ba32254a131")
+		)
+		(pin "20"
+			(uuid "985441be-2893-4d60-85ab-14681274325d")
+		)
+		(pin "17"
+			(uuid "f3b2bcbe-153a-4773-b4f1-840af5ae3a55")
+		)
+		(pin "12"
+			(uuid "97e21860-7768-4e8b-b424-269c5228a061")
+		)
+		(pin "21"
+			(uuid "b579984c-7ce6-4cb9-afe5-028724193350")
+		)
+		(pin "22"
+			(uuid "860aba08-a13c-4e67-9229-4fb27ac6226a")
+		)
+		(pin "23"
+			(uuid "38e99703-9eca-41c4-9f5c-d33afdb39569")
+		)
+		(pin "24"
+			(uuid "97ace460-9239-4002-a733-c0f99af4003a")
+		)
+		(pin "26"
+			(uuid "77796dc4-ce5b-4241-9132-857e89bdba91")
+		)
+		(pin "29"
+			(uuid "8f9a7fc8-2e04-4f26-aad5-3a2585bb992a")
 		)
 		(pin "31"
-			(uuid "35a6a7aa-efa3-4c94-8715-6d81fb2c74b9")
+			(uuid "3d4246be-1492-4ab9-b0f7-c62001e7de8c")
+		)
+		(pin "32"
+			(uuid "470c25f1-52ae-4723-abe9-c1662d8f2749")
+		)
+		(pin "30"
+			(uuid "e30e6d1f-04ee-4e94-bfc1-84ac58419f0e")
 		)
 		(pin "33"
-			(uuid "879fa134-5f66-4492-adaa-3a58cfe5714e")
+			(uuid "5c613a9e-2e54-4b00-bd25-16888fed472a")
 		)
 		(instances
 			(project "HighVoltageController"
@@ -2537,7 +2304,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36838756-20e8-4f94-9adb-9aedabb22ae9")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR29"
 			(at 125.73 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2597,7 +2364,108 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "#PWR029")
+					(reference "#PWR29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:C_10n")
+		(at 116.84 135.89 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ce03093-e4bd-4dc2-a1d2-1dcbc88169d0")
+		(property "Reference" "C15"
+			(at 120.142 134.874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 114.046 134.874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 120.65 134.9248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 116.84 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C1589"
+			(at 116.84 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "187-CL10B103KB8NNNC"
+			(at 116.84 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "961f9509-32ab-46ff-b0d7-cedc7d6d2ed9")
+		)
+		(pin "2"
+			(uuid "e3bb2a7f-04f7-442b-899e-514c74b97075")
+		)
+		(instances
+			(project "HighVoltageController"
+				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -2615,7 +2483,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ad2485d-8022-4f95-8585-d7becba13af2")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR26"
 			(at 121.92 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2676,7 +2544,124 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "#PWR026")
+					(reference "#PWR26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:SM91502ALE")
+		(at 120.65 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89aa07c5-c343-4092-b1ed-f5af90910764")
+		(property "Reference" "T1"
+			(at 135.89 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SM91502ALE"
+			(at 135.89 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lhre_passives:SOP254P927X572-6N"
+			(at 147.32 228.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/SM91502AL.pdf"
+			(at 147.32 328.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Surface Mount PCB Transformer"
+			(at 120.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C915690"
+			(at 120.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "652-SM91502ALE"
+			(at 147.32 828.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "4"
+			(uuid "ed9ad704-0d97-4bee-ba46-3039faabc0ec")
+		)
+		(pin "6"
+			(uuid "c07413f0-a250-4e03-9110-74bbc21a60c0")
+		)
+		(pin "1"
+			(uuid "fc0ff050-b5b9-4d56-8439-3695f42b1aac")
+		)
+		(pin "2"
+			(uuid "56836f89-c2f3-492c-8075-780edf5e215d")
+		)
+		(pin "5"
+			(uuid "f208bbe7-daac-48bf-a51f-cf4ac786947a")
+		)
+		(pin "3"
+			(uuid "b11a32a0-33c9-4c2e-a82d-5d810d898281")
+		)
+		(instances
+			(project "HighVoltageController"
+				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
+					(reference "T1")
 					(unit 1)
 				)
 			)
@@ -2694,7 +2679,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "944e0a6e-52d4-4ccf-a66f-165797cf2b83")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR27"
 			(at 125.73 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2754,86 +2739,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 116.84 135.89 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ab541855-2791-4fbc-ad02-b8b27215dfce")
-		(property "Reference" "C19"
-			(at 113.538 132.588 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10n"
-			(at 118.11 132.842 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 120.65 134.9248 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 116.84 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fb36c7a3-ccef-4312-befd-62065ad1ffdb")
-		)
-		(pin "2"
-			(uuid "d913fa92-681f-4a95-b584-4c71d60b376e")
-		)
-		(instances
-			(project "HighVoltageController"
-				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "C19")
+					(reference "#PWR27")
 					(unit 1)
 				)
 			)
@@ -2851,7 +2757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c757f0a4-02ed-4ba5-aa83-457ee35f879b")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR31"
 			(at 142.24 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2911,89 +2817,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 96.52 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c86ecca5-b48b-4122-b4a3-44cbc49a31de")
-		(property "Reference" "R18"
-			(at 99.06 134.6199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "120"
-			(at 99.06 137.1599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 94.742 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 96.52 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "94e976ec-4fa6-4cbf-8aab-a665fc514eb0")
-		)
-		(pin "2"
-			(uuid "10a70c73-54bf-4b6c-ae4d-b815300500dc")
-		)
-		(instances
-			(project "HighVoltageController"
-				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "R18")
+					(reference "#PWR31")
 					(unit 1)
 				)
 			)
@@ -3011,7 +2835,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c932664c-ce60-4c9a-9bc4-04732a8828df")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR32"
 			(at 106.68 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -3072,7 +2896,111 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "#PWR032")
+					(reference "#PWR32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:R_120")
+		(at 96.52 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cbc6b4fa-16de-4530-bc4a-09513b932a66")
+		(property "Reference" "R18"
+			(at 99.06 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "120"
+			(at 99.06 137.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 94.742 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 96.52 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C22787"
+			(at 96.52 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "303-0603WAF1200T5E"
+			(at 96.52 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "59853f62-d6b4-4fdf-9747-b5f936987ac9")
+		)
+		(pin "2"
+			(uuid "b08e359b-ee61-4cb9-a7a0-ecb3afcd62d2")
+		)
+		(instances
+			(project "HighVoltageController"
+				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -3090,7 +3018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de1dcba8-475d-46dd-9571-98f75cf33aba")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR28"
 			(at 133.35 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3150,7 +3078,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "#PWR028")
+					(reference "#PWR28")
 					(unit 1)
 				)
 			)
@@ -3168,7 +3096,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee85776e-ad43-41eb-87ba-2f207afbc5ee")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR25"
 			(at 121.92 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3229,14 +3157,14 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "#PWR025")
+					(reference "#PWR25")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "lhre_passives:C_10n")
 		(at 154.94 135.89 90)
 		(unit 1)
 		(body_style 1)
@@ -3245,10 +3173,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f2097bd5-3e94-4949-bb01-43a6180cedc2")
-		(property "Reference" "C20"
-			(at 154.94 128.27 90)
+		(uuid "f5485b99-5090-4a7a-b5f3-a13908d5988e")
+		(property "Reference" "C16"
+			(at 158.496 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3258,7 +3185,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 154.94 130.81 90)
+			(at 151.638 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3267,7 +3194,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 158.75 134.9248 0)
 			(hide yes)
 			(show_name no)
@@ -3300,16 +3227,38 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "ccbbb516-b711-4eff-aa15-9ebaf39d8e4e")
+		(property "JLCPCB #" "C1589"
+			(at 154.94 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "187-CL10B103KB8NNNC"
+			(at 154.94 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "140c1a3e-f9c9-4a0d-b2f0-007422268827")
+			(uuid "958fca37-a626-423b-8f27-d1ab495b80ed")
+		)
+		(pin "2"
+			(uuid "257ba71c-c724-4853-ab91-63394c669c09")
 		)
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/94427cd6-a0fc-4d1d-be12-6d83e3b2f081"
-					(reference "C20")
+					(reference "C16")
 					(unit 1)
 				)
 			)
