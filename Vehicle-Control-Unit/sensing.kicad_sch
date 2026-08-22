@@ -598,10 +598,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "lhre_ics:TLV9004IRUCR"
-			(pin_names
-				(offset 0.127)
-			)
+		(symbol "lhre_ics:TLV9002IDR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -618,7 +615,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TLV9004IRUCR"
+			(property "Value" "TLV9002IDR"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -629,7 +626,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:Texas_S-PX2QFN-14"
+			(property "Footprint" "lhre_ics:TLV9002"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -640,18 +637,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv9004.pdf"
-				(at 1.27 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Low-Power, Quad-Operational Amplifiers, Texas S-PX2QFN-14"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -662,7 +648,62 @@
 					)
 				)
 			)
-			(property "JLCPCB #" "C2058192"
+			(property "Description" "Dual operational amplifier"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "kicad_builtin_opamp_dual"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "SUBCKT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=out1 2=in1- 3=in1+ 4=vee 5=in2+ 6=in2- 7=out2 8=vcc"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB #" "C398360"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -683,7 +724,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "quad opamp"
+			(property "ki_keywords" "dual opamp"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -694,7 +735,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Texas*S*PX2QFN*"
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* MSOP*3x3mm*P0.65mm* SSOP*2.95x2.8mm*P0.65mm* TSSOP*3x3mm*P0.65mm* VSSOP*P0.5mm* TO?99*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -705,7 +746,7 @@
 					)
 				)
 			)
-			(symbol "TLV9004IRUCR_1_1"
+			(symbol "TLV9002IDR_1_1"
 				(polyline
 					(pts
 						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
@@ -718,10 +759,10 @@
 						(type background)
 					)
 				)
-				(pin input line
-					(at -7.62 -2.54 0)
+				(pin output line
+					(at 7.62 0 180)
 					(length 2.54)
-					(name "-"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -737,9 +778,9 @@
 					)
 				)
 				(pin input line
-					(at -7.62 2.54 0)
+					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "+"
+					(name "-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -754,17 +795,17 @@
 						)
 					)
 				)
-				(pin output line
-					(at 7.62 0 180)
+				(pin input line
+					(at -7.62 2.54 0)
 					(length 2.54)
-					(name ""
+					(name "+"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "14"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -773,7 +814,7 @@
 					)
 				)
 			)
-			(symbol "TLV9004IRUCR_2_1"
+			(symbol "TLV9002IDR_2_1"
 				(polyline
 					(pts
 						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
@@ -796,7 +837,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -814,44 +855,12 @@
 							)
 						)
 					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
 					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
-					)
-				)
-			)
-			(symbol "TLV9004IRUCR_3_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
 					)
 				)
 				(pin output line
@@ -872,130 +881,8 @@
 						)
 					)
 				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
-			(symbol "TLV9004IRUCR_4_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TLV9004IRUCR_5_1"
-				(pin power_in line
-					(at -2.54 7.62 270)
-					(length 3.81)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
+			(symbol "TLV9002IDR_3_1"
 				(pin power_in line
 					(at -2.54 -7.62 90)
 					(length 3.81)
@@ -1006,7 +893,25 @@
 							)
 						)
 					)
-					(number "10"
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1976,13 +1881,13 @@
 		(at 91.44 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2172a974-dbc4-49cb-a105-2dcbda3a0652")
+		(uuid "22fc0505-ef1e-49ee-9801-fb208b28bc8a")
 	)
 	(junction
 		(at 91.44 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "490be1c5-cb5b-465a-95dd-a7fce02fe0e3")
+		(uuid "45d1816f-c453-4a8e-bdda-e5c837ff2e5d")
 	)
 	(junction
 		(at 44.45 72.39)
@@ -2025,18 +1930,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa4ac68b-caa8-47ed-ac97-2c533d80cc26")
-	)
-	(no_connect
-		(at 160.02 31.75)
-		(uuid "2ed0f734-d5e7-48d1-a448-46ffd72ae07b")
-	)
-	(no_connect
-		(at 144.78 34.29)
-		(uuid "316a9bb8-9e0f-4134-b7cb-6aa15dc1c55a")
-	)
-	(no_connect
-		(at 144.78 29.21)
-		(uuid "d4653fb7-e04d-4e0d-b75d-a7ff9536b83b")
 	)
 	(polyline
 		(pts
@@ -2453,6 +2346,236 @@
 		(uuid "9a8547c8-51d7-4425-91de-b3b706f83c86")
 	)
 	(symbol
+		(lib_id "lhre_ics:TLV9002IDR")
+		(at 83.82 74.93 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04694b43-58ee-4531-9379-3768a2fdedf4")
+		(property "Reference" "U23"
+			(at 83.82 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9002IDR"
+			(at 83.82 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lhre_ics:TLV9002"
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual operational amplifier"
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "kicad_builtin_opamp_dual"
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=out1 2=in1- 3=in1+ 4=vee 5=in2+ 6=in2- 7=out2 8=vcc"
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C398360"
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "595-TLV9002IDR"
+			(at 83.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "85a6b03e-769d-4bc6-8933-716a0118baa9")
+		)
+		(pin "5"
+			(uuid "e6ea3889-547c-4a27-908c-158717f86cbe")
+		)
+		(pin "1"
+			(uuid "3b293a0a-d64e-444c-940b-769db94544e5")
+		)
+		(pin "3"
+			(uuid "3e7270e0-9490-4b67-b68e-58e8aa66d480")
+		)
+		(pin "8"
+			(uuid "6ec7ebbc-33e1-47a8-8ab7-b7ff9d065c1f")
+		)
+		(pin "6"
+			(uuid "a95c72df-4dea-4f91-8a08-e571b181764c")
+		)
+		(pin "4"
+			(uuid "9b3eda3a-9edd-44e6-8854-a6bdff46f0cc")
+		)
+		(pin "7"
+			(uuid "bf1c736e-904a-4459-ab79-1c219b824380")
+		)
+		(instances
+			(project "Vehicle Control Unit"
+				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
+					(reference "U23")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 106.68 72.39 0)
 		(unit 1)
@@ -2593,6 +2716,238 @@
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
 					(reference "TP5")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_ics:TLV9002IDR")
+		(at 149.86 59.69 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f9401ce-faa0-4652-9603-a86163762e72")
+		(property "Reference" "U23"
+			(at 148.59 58.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TLV9002IDR"
+			(at 148.59 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lhre_ics:TLV9002"
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual operational amplifier"
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "kicad_builtin_opamp_dual"
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=out1 2=in1- 3=in1+ 4=vee 5=in2+ 6=in2- 7=out2 8=vcc"
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C398360"
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "595-TLV9002IDR"
+			(at 149.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "85a6b03e-769d-4bc6-8933-716a0118baab")
+		)
+		(pin "5"
+			(uuid "4764239c-8b0a-4608-814c-cb23ac507b6f")
+		)
+		(pin "1"
+			(uuid "3b293a0a-d64e-444c-940b-769db94544e7")
+		)
+		(pin "3"
+			(uuid "3e7270e0-9490-4b67-b68e-58e8aa66d482")
+		)
+		(pin "8"
+			(uuid "39e0185d-dfe8-4ac3-a01b-42234c73db19")
+		)
+		(pin "6"
+			(uuid "7755d0d0-8785-472b-8178-fb8ec79f4cde")
+		)
+		(pin "4"
+			(uuid "98fb1ae1-d00f-4b89-a51a-301ab3e4f5a8")
+		)
+		(pin "7"
+			(uuid "2698e534-d07e-4d88-8e4a-3c4c532a0b6f")
+		)
+		(instances
+			(project "Vehicle Control Unit"
+				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
+					(reference "U23")
+					(unit 3)
 				)
 			)
 		)
@@ -3182,210 +3537,6 @@
 		)
 	)
 	(symbol
-		(lib_id "lhre_ics:TLV9004IRUCR")
-		(at 83.82 74.93 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "456fc8c6-ada1-4868-9f70-6f4b183ec158")
-		(property "Reference" "U5"
-			(at 83.82 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV9004IRUCR"
-			(at 83.82 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:Texas_S-PX2QFN-14"
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv9004.pdf"
-			(at 85.09 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Quad-Operational Amplifiers, Texas S-PX2QFN-14"
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C2058192"
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "595-TLV9004IRUCR"
-			(at 83.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c69")
-		)
-		(pin "10"
-			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd729")
-		)
-		(pin "3"
-			(uuid "f2495091-7e01-488f-9f89-b19a88865537")
-		)
-		(pin "13"
-			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d93")
-		)
-		(pin "1"
-			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204b")
-		)
-		(pin "2"
-			(uuid "363a2027-986b-42e9-b986-0d9606e514fa")
-		)
-		(pin "7"
-			(uuid "92ef3382-bd29-4110-931c-22114e13df23")
-		)
-		(pin "9"
-			(uuid "5b03837e-5374-4a22-a046-d4c4432df768")
-		)
-		(pin "8"
-			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7b9f")
-		)
-		(pin "11"
-			(uuid "870454a6-339e-4f2a-b398-deae32576999")
-		)
-		(pin "14"
-			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6ad")
-		)
-		(pin "6"
-			(uuid "2ac463b6-57ce-4866-ad91-f4076496df07")
-		)
-		(pin "5"
-			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f93")
-		)
-		(pin "4"
-			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71a")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "U5")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 67.31 25.4 180)
 		(unit 1)
@@ -3629,212 +3780,6 @@
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
 					(reference "D19")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_ics:TLV9004IRUCR")
-		(at 149.86 59.69 0)
-		(unit 5)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "745a7b1c-eccf-4dbd-8a76-bd206a430243")
-		(property "Reference" "U5"
-			(at 148.59 58.4199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TLV9004IRUCR"
-			(at 148.59 60.9599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:Texas_S-PX2QFN-14"
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv9004.pdf"
-			(at 151.13 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Quad-Operational Amplifiers, Texas S-PX2QFN-14"
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C2058192"
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "595-TLV9004IRUCR"
-			(at 149.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c6b")
-		)
-		(pin "10"
-			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd72b")
-		)
-		(pin "3"
-			(uuid "f2495091-7e01-488f-9f89-b19a88865539")
-		)
-		(pin "13"
-			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d95")
-		)
-		(pin "1"
-			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204d")
-		)
-		(pin "2"
-			(uuid "363a2027-986b-42e9-b986-0d9606e514fc")
-		)
-		(pin "7"
-			(uuid "92ef3382-bd29-4110-931c-22114e13df25")
-		)
-		(pin "9"
-			(uuid "5b03837e-5374-4a22-a046-d4c4432df76a")
-		)
-		(pin "8"
-			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7ba1")
-		)
-		(pin "11"
-			(uuid "870454a6-339e-4f2a-b398-deae3257699b")
-		)
-		(pin "14"
-			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6af")
-		)
-		(pin "6"
-			(uuid "2ac463b6-57ce-4866-ad91-f4076496df09")
-		)
-		(pin "5"
-			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f95")
-		)
-		(pin "4"
-			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71c")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "U5")
-					(unit 5)
 				)
 			)
 		)
@@ -4414,6 +4359,236 @@
 		)
 	)
 	(symbol
+		(lib_id "lhre_ics:TLV9002IDR")
+		(at 83.82 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "82aa1b41-6b43-44a1-80a3-9b8996cc203f")
+		(property "Reference" "U23"
+			(at 83.82 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9002IDR"
+			(at 83.82 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lhre_ics:TLV9002"
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual operational amplifier"
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "kicad_builtin_opamp_dual"
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=out1 2=in1- 3=in1+ 4=vee 5=in2+ 6=in2- 7=out2 8=vcc"
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C398360"
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "595-TLV9002IDR"
+			(at 83.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1438a5c4-b960-47ae-aaf3-4b7a3bdce0f2")
+		)
+		(pin "5"
+			(uuid "4764239c-8b0a-4608-814c-cb23ac507b6e")
+		)
+		(pin "1"
+			(uuid "4a3d1eec-fbc8-4cf9-a57f-8a93ed3085f8")
+		)
+		(pin "3"
+			(uuid "c7bbab86-081f-4559-8478-7a259f8e475a")
+		)
+		(pin "8"
+			(uuid "6ec7ebbc-33e1-47a8-8ab7-b7ff9d065c20")
+		)
+		(pin "6"
+			(uuid "7755d0d0-8785-472b-8178-fb8ec79f4cdd")
+		)
+		(pin "4"
+			(uuid "9b3eda3a-9edd-44e6-8854-a6bdff46f0cd")
+		)
+		(pin "7"
+			(uuid "2698e534-d07e-4d88-8e4a-3c4c532a0b6e")
+		)
+		(instances
+			(project "Vehicle Control Unit"
+				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
+					(reference "U23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 154.94 49.53 90)
 		(unit 1)
@@ -4735,210 +4910,6 @@
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
 					(reference "#PWR013")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_ics:TLV9004IRUCR")
-		(at 152.4 31.75 0)
-		(unit 4)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9e23aaab-35fb-4866-8d2d-8d1ecf0da61a")
-		(property "Reference" "U5"
-			(at 152.4 21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV9004IRUCR"
-			(at 152.4 24.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:Texas_S-PX2QFN-14"
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv9004.pdf"
-			(at 153.67 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Quad-Operational Amplifiers, Texas S-PX2QFN-14"
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C2058192"
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "595-TLV9004IRUCR"
-			(at 152.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c6c")
-		)
-		(pin "10"
-			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd72c")
-		)
-		(pin "3"
-			(uuid "f2495091-7e01-488f-9f89-b19a8886553a")
-		)
-		(pin "13"
-			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d96")
-		)
-		(pin "1"
-			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204e")
-		)
-		(pin "2"
-			(uuid "363a2027-986b-42e9-b986-0d9606e514fd")
-		)
-		(pin "7"
-			(uuid "92ef3382-bd29-4110-931c-22114e13df26")
-		)
-		(pin "9"
-			(uuid "5b03837e-5374-4a22-a046-d4c4432df76b")
-		)
-		(pin "8"
-			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7ba2")
-		)
-		(pin "11"
-			(uuid "870454a6-339e-4f2a-b398-deae3257699c")
-		)
-		(pin "14"
-			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6b0")
-		)
-		(pin "6"
-			(uuid "2ac463b6-57ce-4866-ad91-f4076496df0a")
-		)
-		(pin "5"
-			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f96")
-		)
-		(pin "4"
-			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71d")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "U5")
-					(unit 4)
 				)
 			)
 		)
@@ -5935,210 +5906,6 @@
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
 					(reference "F5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_ics:TLV9004IRUCR")
-		(at 83.82 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e1ea2d26-1050-43ac-8a56-1ead85d1d7b5")
-		(property "Reference" "U5"
-			(at 83.82 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV9004IRUCR"
-			(at 83.82 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:Texas_S-PX2QFN-14"
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv9004.pdf"
-			(at 85.09 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Quad-Operational Amplifiers, Texas S-PX2QFN-14"
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C2058192"
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "595-TLV9004IRUCR"
-			(at 83.82 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "08fb1596-3aa8-4902-857e-772a1ad12c6d")
-		)
-		(pin "10"
-			(uuid "e937ee2e-2424-4e3b-b483-80b52f7dd72d")
-		)
-		(pin "3"
-			(uuid "f2495091-7e01-488f-9f89-b19a8886553b")
-		)
-		(pin "13"
-			(uuid "d14a7e2a-8f75-4c75-8eb2-3983efa72d97")
-		)
-		(pin "1"
-			(uuid "80de4494-30e3-44f1-b9b4-1dcf2528204f")
-		)
-		(pin "2"
-			(uuid "363a2027-986b-42e9-b986-0d9606e514fe")
-		)
-		(pin "7"
-			(uuid "92ef3382-bd29-4110-931c-22114e13df27")
-		)
-		(pin "9"
-			(uuid "5b03837e-5374-4a22-a046-d4c4432df76c")
-		)
-		(pin "8"
-			(uuid "5eaa5c33-8c63-42c7-8454-079a0e5a7ba3")
-		)
-		(pin "11"
-			(uuid "870454a6-339e-4f2a-b398-deae3257699d")
-		)
-		(pin "14"
-			(uuid "da74c9cf-2c28-4f54-b893-a31c391ff6b1")
-		)
-		(pin "6"
-			(uuid "2ac463b6-57ce-4866-ad91-f4076496df0b")
-		)
-		(pin "5"
-			(uuid "8eb61c01-8db0-4bb9-ac9a-d1fb3cc48f97")
-		)
-		(pin "4"
-			(uuid "3e3e3682-0cfb-43ce-a20b-20ec2b02c71e")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/dd2ecc3a-fa32-4b97-8236-8d268d044af0"
-					(reference "U5")
 					(unit 1)
 				)
 			)
