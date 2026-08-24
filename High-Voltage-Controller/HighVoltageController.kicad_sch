@@ -1335,6 +1335,12 @@
 		(color 0 0 0 0)
 		(uuid "b945b915-8d42-47ee-b5dd-59b404c722d7")
 	)
+	(junction
+		(at 143.51 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da0f976d-3518-47ed-84ce-2cc4c2f294b6")
+	)
 	(no_connect
 		(at 67.31 127)
 		(uuid "06ba6c2d-9890-4c60-8120-f5b85566591f")
@@ -1669,6 +1675,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 49.53) (xy 143.51 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "765ab743-fd56-43b4-80e9-dcabd490e3ea")
+	)
+	(wire
+		(pts
 			(xy 109.22 137.16) (xy 125.73 137.16)
 		)
 		(stroke
@@ -1696,6 +1712,16 @@
 			(type default)
 		)
 		(uuid "845a8065-bb03-47bb-80c4-e4b0b14e91ef")
+	)
+	(wire
+		(pts
+			(xy 143.51 49.53) (xy 146.05 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8549bb90-c079-44b2-8f43-71c7f6e3abcc")
 	)
 	(wire
 		(pts
@@ -1736,6 +1762,16 @@
 			(type default)
 		)
 		(uuid "b598636b-0b9b-47b4-aa77-7f527e792cc1")
+	)
+	(wire
+		(pts
+			(xy 140.97 52.07) (xy 140.97 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb2c49f1-3404-42af-b180-303b13504e60")
 	)
 	(wire
 		(pts
@@ -1796,6 +1832,16 @@
 			(type default)
 		)
 		(uuid "c5f9ef58-f780-4b7c-8a6f-ade0d3f3989b")
+	)
+	(wire
+		(pts
+			(xy 140.97 49.53) (xy 143.51 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7afe030-7b11-4431-90a9-ec6831c5be61")
 	)
 	(wire
 		(pts
@@ -3338,6 +3384,85 @@
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682"
 					(reference "F7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 146.05 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58a83466-c0c0-4c86-96ee-b86e94218d4e")
+		(property "Reference" "#PWR090"
+			(at 152.4 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 149.86 49.5299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 146.05 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5bc7037-3a8c-444f-9d2d-b093711f5726")
+		)
+		(instances
+			(project "HighVoltageController"
+				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682"
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -5505,6 +5630,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "IMD_STB" input
+			(at 140.97 52.07 90)
+			(uuid "63e4d806-28f1-4ac2-89b8-ef20a467921d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STB" input
+			(at 143.51 52.07 90)
+			(uuid "8927cdfe-c0c7-4f0a-ada0-ad68b528ec29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
