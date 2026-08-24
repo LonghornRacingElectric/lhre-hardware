@@ -4481,6 +4481,42 @@
 		)
 	)
 	(rectangle
+		(start 93.98 69.85)
+		(end 135.382 80.264)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4659a7b8-f361-47f3-8000-efa9d963a882")
+	)
+	(rectangle
+		(start 88.9 99.06)
+		(end 141.224 111.506)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4c46e637-0a7e-49d5-8457-92ca99415596")
+	)
+	(rectangle
+		(start 232.41 133.35)
+		(end 262.89 143.51)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9cb1a572-deb8-4ef7-bf7a-8154bfeff016")
+	)
+	(rectangle
 		(start 93.98 30.48)
 		(end 143.51 44.45)
 		(stroke
@@ -4491,6 +4527,59 @@
 			(type none)
 		)
 		(uuid "e83d3f21-a7c2-4111-964e-21327add6ac8")
+	)
+	(text "5V/160 = 31.25mA for RTML (Current is mirrored on CE side)(max is 50mA cont. for opto)"
+		(exclude_from_sim no)
+		(at 140.208 160.528 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "08ec026d-1118-43b3-9ddf-9261772f9c69")
+	)
+	(text "Expected:"
+		(exclude_from_sim no)
+		(at 233.68 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "106cdad5-3632-4d78-81cb-bb022dcc5202")
+	)
+	(text "(390/390+10,000)*650*(5/2) = ~61V"
+		(exclude_from_sim no)
+		(at 201.422 100.076 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2854cd9e-e08c-4370-b282-7986d765f20d")
+	)
+	(text "Output Range: 0.9V-2.95V (Centered around 1.8V)"
+		(exclude_from_sim no)
+		(at 115.824 107.696 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "376786aa-4e61-4a5e-9cd0-00ac532ad964")
+	)
+	(text "Output Filtering"
+		(exclude_from_sim no)
+		(at 94.742 72.644 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5602adfd-1610-4103-8073-2f0c03362660")
 	)
 	(text "HV = 546 V (650V Surge)\nVoltage Diff Across R55: \n650V*(750/(2M+750))\n"
 		(exclude_from_sim no)
@@ -4528,6 +4617,17 @@
 		)
 		(uuid "98286bac-2ada-419c-bbea-997aae894d56")
 	)
+	(text "Filter Output Switching Noise\nf_{c} = 1/(2pi*1k*100nF) = 1.591 kHz"
+		(exclude_from_sim no)
+		(at 96.012 77.724 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a32aedad-af22-4b8d-b41f-d1d3e0ec0dc3")
+	)
 	(text "Output Range: 0V-(0.243V * 8.2)"
 		(exclude_from_sim no)
 		(at 113.284 41.656 0)
@@ -4537,6 +4637,52 @@
 			)
 		)
 		(uuid "d62d43ac-f875-480a-9910-74626529e282")
+	)
+	(text "t_{H} = 0.693(1k + 47k)(4.7u) = 0.156 sec\nt_{L} = 0.693(47k)(4.7u) = 0.153 sec\nf = 1/(.156 + .153) = 3.23 Hz"
+		(exclude_from_sim no)
+		(at 233.68 138.43 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left top)
+		)
+		(uuid "eae25536-ca93-4451-84c7-65849417befd")
+	)
+	(text "check if its >60V \n(IN+>IN-): Open-drain (Output HIGH)\n(IN+<IN-): Active LOW\n"
+		(exclude_from_sim no)
+		(at 179.832 67.818 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f09d309b-e26d-477a-80e1-a9ae61892cb5")
+	)
+	(text " = 0.25V"
+		(exclude_from_sim no)
+		(at 117.094 105.156 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f2ad3bb2-9b04-4ca7-bb7f-99dcb25f10fd")
+	)
+	(text "\nVoltage Diff Across Shunt: \nV = IR = (~300A)(1mohm)\n\n"
+		(exclude_from_sim no)
+		(at 91.694 103.886 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f3da83d4-4654-4454-81d8-d3e48bf9b040")
 	)
 	(junction
 		(at 67.31 109.22)
@@ -5769,7 +5915,7 @@
 		)
 		(uuid "26672a21-71d6-4fc6-a08a-dc55dd74bd68")
 	)
-	(hierarchical_label "HV+_Fused"
+	(hierarchical_label "TS_HV+_Fused"
 		(shape input)
 		(at 29.21 41.91 180)
 		(effects
@@ -5780,7 +5926,7 @@
 		)
 		(uuid "2baa7892-68d9-4621-8c1e-fbc6259c375b")
 	)
-	(hierarchical_label "HV-_Fused"
+	(hierarchical_label "TS_HV-_Fused"
 		(shape input)
 		(at 31.75 129.54 180)
 		(effects
@@ -5802,7 +5948,7 @@
 		)
 		(uuid "7cc79a8a-f44c-40cc-9618-f1fecbf64a8a")
 	)
-	(hierarchical_label "HV-_Fused"
+	(hierarchical_label "TS_HV-_Fused"
 		(shape input)
 		(at 31.75 73.66 180)
 		(effects
@@ -5869,7 +6015,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "026a6012-dd74-4506-97d2-8407dab830de")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR124"
 			(at 67.31 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -5929,7 +6075,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0124")
+					(reference "#PWR124")
 					(unit 1)
 				)
 			)
@@ -6024,6 +6170,50 @@
 			)
 		)
 		(property "JLCPCB #" "C20167231"
+			(at 35.56 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 35.56 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 35.56 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 35.56 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 35.56 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6138,6 +6328,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 200.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 200.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 200.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 200.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0f41cf62-7903-4003-9e20-6714fd288e01")
 		)
@@ -6230,6 +6464,50 @@
 		)
 		(property "Mouser #" "303-0603WAF1001T5E"
 			(at 91.44 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 91.44 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 91.44 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 91.44 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 91.44 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6340,6 +6618,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 58.42 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 58.42 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 58.42 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 58.42 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3ddd35d9-3164-4b63-89e4-8383b447bde0")
 		)
@@ -6433,6 +6755,50 @@
 		)
 		(property "Mouser #" "603-CC603KRX7R9BB104"
 			(at 222.25 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 222.25 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 222.25 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 222.25 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 222.25 113.03 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6546,6 +6912,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 185.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 185.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 185.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 185.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8fcb785d-ddea-4e02-a36d-f9018853a372")
 		)
@@ -6573,7 +6983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "128ce0dc-2c2c-45bc-afd2-c5fb0d44aeef")
-		(property "Reference" "#PWR0142"
+		(property "Reference" "#PWR142"
 			(at 129.54 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -6634,7 +7044,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0142")
+					(reference "#PWR142")
 					(unit 1)
 				)
 			)
@@ -6652,7 +7062,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "135a5cda-92eb-4d7c-9f1a-0195fb6ea07c")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR119"
 			(at 81.28 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -6713,7 +7123,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0119")
+					(reference "#PWR119")
 					(unit 1)
 				)
 			)
@@ -6731,7 +7141,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "181c95ef-e536-4a29-9c30-8e9743341bc2")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR125"
 			(at 81.28 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6792,7 +7202,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0125")
+					(reference "#PWR125")
 					(unit 1)
 				)
 			)
@@ -6810,7 +7220,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e71ba2e-cf7b-49fb-9539-c19d0b4333c2")
-		(property "Reference" "#PWR0138"
+		(property "Reference" "#PWR138"
 			(at 222.25 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6870,7 +7280,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0138")
+					(reference "#PWR138")
 					(unit 1)
 				)
 			)
@@ -6888,7 +7298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21157910-0e62-4b7f-9e8a-23927b23eb68")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR129"
 			(at 213.36 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6948,7 +7358,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0129")
+					(reference "#PWR129")
 					(unit 1)
 				)
 			)
@@ -7032,6 +7442,50 @@
 		)
 		(property "Mouser #" "303-0603WAF1001T5E"
 			(at 91.44 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 91.44 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 91.44 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 91.44 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 91.44 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7148,6 +7602,50 @@
 				(justify left top)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 214.63 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 214.63 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 214.63 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 214.63 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8aaa107a-59f0-4e1e-993f-471c1cfdf3b0")
 		)
@@ -7258,6 +7756,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8291993e-0986-464e-8c5c-e37d002918fb")
 		)
@@ -7285,7 +7827,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2eb9e9b4-5a4a-4e5c-88a9-757387175657")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR134"
 			(at 185.42 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7345,7 +7887,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0134")
+					(reference "#PWR134")
 					(unit 1)
 				)
 			)
@@ -7363,7 +7905,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f0b94b9-084b-4657-bd27-dbbfe69c2b44")
-		(property "Reference" "#PWR0137"
+		(property "Reference" "#PWR137"
 			(at 222.25 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7423,7 +7965,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0137")
+					(reference "#PWR137")
 					(unit 1)
 				)
 			)
@@ -7518,6 +8060,50 @@
 			)
 		)
 		(property "JLCPCB #" "C20167231"
+			(at 35.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 35.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 35.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 35.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 35.56 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7623,6 +8209,50 @@
 			)
 		)
 		(property "Mouser #" "78-VOS618A-8T "
+			(at 125.73 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 125.73 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 125.73 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 125.73 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 125.73 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7743,6 +8373,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 245.11 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 245.11 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 245.11 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 245.11 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f287046e-62a4-4cd1-b18f-39f30ed9639f")
 		)
@@ -7845,6 +8519,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 64.77 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 64.77 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 64.77 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 64.77 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "1786331b-49ca-4d5b-88d5-1cb1bced8887")
 		)
@@ -7890,7 +8608,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a1ceac9-999a-48e7-a67a-985a398c0bf6")
-		(property "Reference" "#PWR0139"
+		(property "Reference" "#PWR139"
 			(at 231.14 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7950,7 +8668,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0139")
+					(reference "#PWR139")
 					(unit 1)
 				)
 			)
@@ -8045,6 +8763,50 @@
 		)
 		(property "JLCPCB #" "C22859"
 			(at 44.45 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 44.45 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 44.45 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 44.45 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 44.45 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8158,6 +8920,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 63.5 168.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 63.5 168.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 63.5 168.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 63.5 168.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3eb9c0c1-d9b7-4434-8640-b6dcc525a348")
 		)
@@ -8185,7 +8991,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ef8b3eb-440f-4bdb-a127-18f143724ab9")
-		(property "Reference" "#PWR0135"
+		(property "Reference" "#PWR135"
 			(at 185.42 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8245,7 +9051,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0135")
+					(reference "#PWR135")
 					(unit 1)
 				)
 			)
@@ -8330,6 +9136,50 @@
 			)
 		)
 		(property "Mouser #" "603-CC603KRX7R9BB104"
+			(at 101.6 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 101.6 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 101.6 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 101.6 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 101.6 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8441,6 +9291,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 58.42 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 58.42 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 58.42 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 58.42 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "913b25a8-803d-489c-983b-40756e4c47e6")
 		)
@@ -8535,6 +9429,50 @@
 			)
 		)
 		(property "Mouser #" "621-DMN6075S-7"
+			(at 60.96 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 60.96 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 60.96 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 60.96 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 60.96 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8663,6 +9601,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 185.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 185.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 185.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 185.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a7fcaed9-b628-455f-a2c2-6231bb352858")
 		)
@@ -8757,6 +9739,50 @@
 			)
 		)
 		(property "Mouser #" "187-CL31A475KBHNNNE"
+			(at 210.82 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 210.82 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 210.82 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 210.82 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 210.82 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8871,6 +9897,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 195.58 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 195.58 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 195.58 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 195.58 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "34d600b9-a033-4d09-b488-00fbc198f0eb")
 		)
@@ -8898,7 +9968,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5baa6455-5b90-4c74-9c86-8b414205a1a7")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR133"
 			(at 185.42 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8958,7 +10028,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0133")
+					(reference "#PWR133")
 					(unit 1)
 				)
 			)
@@ -8976,7 +10046,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f0db5b9-3360-4495-a9d8-a69005a7ab0b")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR128"
 			(at 63.5 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -9036,7 +10106,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0128")
+					(reference "#PWR128")
 					(unit 1)
 				)
 			)
@@ -9054,7 +10124,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62c8958c-adab-4c79-b341-07873be3d307")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR120"
 			(at 81.28 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9115,7 +10185,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0120")
+					(reference "#PWR120")
 					(unit 1)
 				)
 			)
@@ -9208,6 +10278,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 71.12 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 71.12 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 71.12 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 71.12 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bdd4dd4c-b5ee-4064-b427-a96930003ed9")
 		)
@@ -9235,7 +10349,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "695b0b07-e79f-41b2-bf3d-826671685b15")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR127"
 			(at 57.15 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -9296,7 +10410,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0127")
+					(reference "#PWR127")
 					(unit 1)
 				)
 			)
@@ -9380,6 +10494,50 @@
 		)
 		(property "Mouser #" "603-CC603KRX7R9BB104"
 			(at 71.12 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 71.12 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 71.12 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 71.12 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 71.12 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9493,6 +10651,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 118.11 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 118.11 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 118.11 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 118.11 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8766c2c7-69c4-4ae7-a460-f5998ee685a2")
 		)
@@ -9520,7 +10722,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ae17632-c0dd-4232-b014-53e29501270c")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR132"
 			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9580,7 +10782,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0132")
+					(reference "#PWR132")
 					(unit 1)
 				)
 			)
@@ -9665,6 +10867,50 @@
 			)
 		)
 		(property "Mouser #" "303-0603WAF1002T5E"
+			(at 185.42 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 185.42 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 185.42 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 185.42 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 185.42 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9779,6 +11025,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 185.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 185.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 185.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 185.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f89bd717-bc94-42ac-a85f-909dde1dd93d")
 		)
@@ -9880,6 +11170,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 58.42 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 58.42 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 58.42 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 58.42 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "16591310-045b-42e0-940b-87e492fe3c1f")
 		)
@@ -9907,7 +11241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85b5f3bb-9057-47fd-b423-9e11b7698216")
-		(property "Reference" "#PWR0140"
+		(property "Reference" "#PWR140"
 			(at 245.11 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -9967,7 +11301,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0140")
+					(reference "#PWR140")
 					(unit 1)
 				)
 			)
@@ -9985,7 +11319,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "874699f7-9f9e-4af7-a8f3-9919b04e0585")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR131"
 			(at 226.06 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10045,7 +11379,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0131")
+					(reference "#PWR131")
 					(unit 1)
 				)
 			)
@@ -10063,7 +11397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a493ee3d-936a-45a0-ba5d-075977d07e61")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR123"
 			(at 67.31 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10123,7 +11457,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0123")
+					(reference "#PWR123")
 					(unit 1)
 				)
 			)
@@ -10216,6 +11550,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 71.12 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 71.12 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 71.12 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 71.12 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac205aa5-01e8-440a-bfc6-9220a8cbc228")
 		)
@@ -10243,7 +11621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba31fdb9-52e9-4710-8f12-ff89282d5835")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR126"
 			(at 81.28 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10304,7 +11682,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0126")
+					(reference "#PWR126")
 					(unit 1)
 				)
 			)
@@ -10322,7 +11700,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bed7cf8b-bce5-414d-a4a8-70a53e8391dd")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR121"
 			(at 67.31 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10382,7 +11760,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0121")
+					(reference "#PWR121")
 					(unit 1)
 				)
 			)
@@ -10465,6 +11843,50 @@
 			)
 		)
 		(property "Mouser #" "926-LMC555CMX/NOPB "
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 213.36 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10605,6 +12027,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 35.56 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 35.56 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 35.56 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 35.56 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d82f6063-53b9-4f02-9290-1c1aad310c8b")
 		)
@@ -10707,6 +12173,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 58.42 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 58.42 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 58.42 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 58.42 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7598d1a6-345d-4fe9-891e-ee5146b0b952")
 		)
@@ -10799,6 +12309,50 @@
 			)
 		)
 		(property "Mouser #" "511-LMV331ILT"
+			(at 224.79 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 224.79 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 224.79 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 224.79 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 224.79 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10920,6 +12474,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 71.12 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 71.12 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 71.12 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 71.12 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3bcbcf1a-e523-49ea-8a3e-b11d694eaea5")
 		)
@@ -11024,6 +12622,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 63.5 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 63.5 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 63.5 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 63.5 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "15ba2c58-3aff-4522-9671-358caea86a22")
 		)
@@ -11051,7 +12693,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d69978be-d827-482f-b0a7-407977e4da0b")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR122"
 			(at 67.31 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11111,7 +12753,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0122")
+					(reference "#PWR122")
 					(unit 1)
 				)
 			)
@@ -11129,7 +12771,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d76c31bc-7f7e-46b6-9865-aeee267c3c19")
-		(property "Reference" "#PWR0136"
+		(property "Reference" "#PWR136"
 			(at 195.58 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -11189,7 +12831,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0136")
+					(reference "#PWR136")
 					(unit 1)
 				)
 			)
@@ -11283,6 +12925,50 @@
 		)
 		(property "JLCPCB #" "C22859"
 			(at 44.45 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 44.45 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 44.45 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 44.45 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 44.45 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11396,6 +13082,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 48.26 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 48.26 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 48.26 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 48.26 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8d0d60ae-726a-4d4a-a891-d922c781ddc5")
 		)
@@ -11423,7 +13153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e12b31eb-f2eb-470f-a854-9f85d6cfa01e")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR130"
 			(at 215.9 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11483,7 +13213,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0130")
+					(reference "#PWR130")
 					(unit 1)
 				)
 			)
@@ -11501,7 +13231,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1d3525a-2573-4d39-9f56-f7a2b8edec1b")
-		(property "Reference" "#PWR0141"
+		(property "Reference" "#PWR141"
 			(at 245.11 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -11561,7 +13291,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0141")
+					(reference "#PWR141")
 					(unit 1)
 				)
 			)
@@ -11579,7 +13309,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4d0eec4-85bc-4ee3-8de7-fbcc0446fa2b")
-		(property "Reference" "#PWR0143"
+		(property "Reference" "#PWR143"
 			(at 118.11 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -11639,7 +13369,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0143")
+					(reference "#PWR143")
 					(unit 1)
 				)
 			)
@@ -11656,7 +13386,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7c31397-ff30-4a64-b03c-e7edb0882033")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR118"
 			(at 210.82 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11716,7 +13446,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0118")
+					(reference "#PWR118")
 					(unit 1)
 				)
 			)
@@ -11809,6 +13539,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 227.33 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 227.33 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 227.33 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 227.33 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e5671b3-9f8b-42a5-9a46-908fb48eb170")
 		)
@@ -11836,7 +13610,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e84b3543-3c10-44e3-9990-e54bb0088747")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR117"
 			(at 214.63 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11896,7 +13670,7 @@
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
-					(reference "#PWR0117")
+					(reference "#PWR117")
 					(unit 1)
 				)
 			)
@@ -11979,6 +13753,50 @@
 		)
 		(property "Mouser #" "603-CC603KRX7R9BB104"
 			(at 58.42 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 58.42 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 58.42 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 58.42 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 58.42 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12090,6 +13908,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 91.44 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 91.44 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 91.44 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 91.44 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7e7baf7d-14fc-45c5-ac4f-84be6dd694da")
 		)
@@ -12184,6 +14046,50 @@
 			)
 		)
 		(property "Mouser #" "303-0603WAF1001T5E"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -12306,6 +14212,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 44.45 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 44.45 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 44.45 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 44.45 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "16904aaf-0f14-4800-b2d0-4206a619d38a")
 		)
@@ -12419,6 +14369,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 44.45 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 44.45 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 44.45 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 44.45 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6b415697-eaaf-4b72-b5fd-4f617bb67037")
 		)
@@ -12511,6 +14505,50 @@
 		)
 		(property "Mouser #" "303-0603WAF1001T5E"
 			(at 91.44 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 91.44 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 91.44 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 91.44 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 91.44 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12624,6 +14662,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 101.6 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 101.6 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 101.6 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 101.6 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a7624209-5510-46c5-84d4-d108052b6910")
 		)
@@ -12716,6 +14798,50 @@
 			)
 		)
 		(property "Mouser #" "595-AMC1300DWVR"
+			(at 64.77 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 64.77 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 64.77 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 64.77 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12838,6 +14964,50 @@
 			)
 		)
 		(property "Mouser #" "187-CL10B103KB8NNNC"
+			(at 48.26 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 48.26 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 48.26 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 48.26 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 48.26 125.73 0)
 			(hide yes)
 			(show_name no)
