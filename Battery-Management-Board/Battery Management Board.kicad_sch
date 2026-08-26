@@ -360,9 +360,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bmsLibrary:FTS-102-X-X-DV"
+		(symbol "Connector_Generic:Conn_02x02_Counter_Clockwise"
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -370,28 +371,26 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at -7.62 5.842 0)
+				(at 1.27 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Value" "FTS-102-X-X-DV"
-				(at -7.62 -5.08 0)
+			(property "Value" "Conn_02x02_Counter_Clockwise"
+				(at 1.27 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Footprint" "FTS-102-X-X-DV:SAMTEC_FTS-102-X-X-DV"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -400,7 +399,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
 			(property "Datasheet" ""
@@ -414,7 +412,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Generic connector, double row, 02x02, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -425,7 +423,7 @@
 					)
 				)
 			)
-			(property "PARTREV" "N"
+			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -434,10 +432,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "VERIFIER" ""
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -446,49 +443,12 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "CREATOR" "ASHISH"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Samtec"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "FTS-102-X-X-DV_0_0"
+			(symbol "Conn_02x02_Counter_Clockwise_1_1"
 				(rectangle
-					(start -7.62 -2.54)
-					(end 7.62 5.08)
+					(start -1.27 1.27)
+					(end 3.81 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -497,74 +457,118 @@
 						(type background)
 					)
 				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -12.7 2.54 0)
-					(length 5.08)
-					(name "01"
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "01"
+					(number "1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 12.7 2.54 180)
-					(length 5.08)
-					(name "02"
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "02"
+					(number "2"
 						(effects
 							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name "03"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "03"
-						(effects
-							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 12.7 0 180)
-					(length 5.08)
-					(name "04"
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "04"
+					(number "3"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -756,25 +760,35 @@
 		)
 		(uuid "01e459dd-ed9f-4a08-969f-2372ea0849f5")
 	)
-	(label "Board_IMB"
-		(at 156.21 63.5 0)
+	(label "Board_IPB"
+		(at 148.59 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "3a9963a8-8f65-4290-bac3-dc8dbf3db4aa")
+		(uuid "15ce65de-fbc4-4397-8dd6-50edda030154")
 	)
 	(label "Board_IPA"
-		(at 130.81 66.04 180)
+		(at 135.89 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "53d07683-8b7b-4cce-8bfa-447fc426fa75")
+		(uuid "37f19d8e-1e74-4c36-bebd-c64e2a4b711a")
+	)
+	(label "Board_IMA"
+		(at 135.89 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4a475886-bb7c-4fa8-9796-22bdd76fc0c5")
 	)
 	(label "Board_IPA"
 		(at 83.82 53.34 0)
@@ -786,25 +800,15 @@
 		)
 		(uuid "6e9397fe-d94a-4ca8-ba19-8dba01947485")
 	)
-	(label "Board_IMA"
-		(at 130.81 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8a695f62-f431-4ee5-ba7e-7f5b7ec62086")
-	)
-	(label "Board_IPB"
-		(at 156.21 66.04 0)
+	(label "Board_IMB"
+		(at 148.59 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "994c4847-fbda-467c-9fe4-8379e835f829")
+		(uuid "70b0d512-77f8-4720-8a39-431f2a8a722b")
 	)
 	(label "Board_IMA"
 		(at 83.82 58.42 0)
@@ -1023,8 +1027,8 @@
 		)
 	)
 	(symbol
-		(lib_id "bmsLibrary:FTS-102-X-X-DV")
-		(at 143.51 66.04 0)
+		(lib_id "Connector_Generic:Conn_02x02_Counter_Clockwise")
+		(at 140.97 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1033,9 +1037,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a782f1d5-9a51-4252-a6e5-461a91204cba")
-		(property "Reference" "J6"
-			(at 143.51 55.88 0)
+		(uuid "dfa8c7c4-6709-461d-8b25-858123bb20ad")
+		(property "Reference" "J4"
+			(at 142.24 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1044,8 +1048,8 @@
 				)
 			)
 		)
-		(property "Value" "FTS-102-X-X-DV"
-			(at 143.51 58.42 0)
+		(property "Value" "Conn_02x02_Counter_Clockwise"
+			(at 142.24 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1054,8 +1058,8 @@
 				)
 			)
 		)
-		(property "Footprint" "bmsLibrary:SAMTEC_FTS-102-X-X-DV"
-			(at 143.51 66.04 0)
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical"
+			(at 140.97 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1063,11 +1067,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 66.04 0)
+			(at 140.97 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1077,8 +1080,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 143.51 66.04 0)
+		(property "Description" "Generic connector, double row, 02x02, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 140.97 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1086,70 +1089,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "PARTREV" "N"
-			(at 143.51 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 143.51 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "CREATOR" "ASHISH"
-			(at 143.51 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 143.51 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Samtec"
-			(at 143.51 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(property "Mouser Link" ""
-			(at 143.51 66.04 0)
+			(at 140.97 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1160,7 +1103,7 @@
 			)
 		)
 		(property "Mouser #" ""
-			(at 143.51 66.04 0)
+			(at 140.97 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1171,7 +1114,7 @@
 			)
 		)
 		(property "JLCPCB #" ""
-			(at 143.51 66.04 0)
+			(at 140.97 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1182,7 +1125,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 143.51 66.04 0)
+			(at 140.97 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1192,22 +1135,22 @@
 				)
 			)
 		)
-		(pin "04"
-			(uuid "adf77acc-2464-4ca0-b8e9-dae75d3fddcb")
+		(pin "1"
+			(uuid "3f11f81f-58b4-446c-b742-8467c97075e9")
 		)
-		(pin "02"
-			(uuid "f2a27d9a-1232-4261-b2d5-5d538559c0a5")
+		(pin "3"
+			(uuid "ec39a63b-ca5d-48d8-8150-8e5f9e294669")
 		)
-		(pin "03"
-			(uuid "c723c3f0-1e8d-4cc7-b3a6-0d5ea9136d21")
+		(pin "4"
+			(uuid "6823c26b-abe7-46c8-9e41-fa881f58274b")
 		)
-		(pin "01"
-			(uuid "7400cd30-4af7-47d4-b39f-425ac9078dd8")
+		(pin "2"
+			(uuid "4d115db5-98f8-49af-b536-812271a04b11")
 		)
 		(instances
 			(project "Battery Management Board"
 				(path "/d88782d7-92b4-40ec-9fcd-4b46e6fb88bf"
-					(reference "J6")
+					(reference "J4")
 					(unit 1)
 				)
 			)
