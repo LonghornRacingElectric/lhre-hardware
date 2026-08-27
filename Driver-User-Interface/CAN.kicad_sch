@@ -5,6 +5,184 @@
 	(uuid "a4fda1a0-732a-4dc0-9fff-7044ef24e6c9")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "lhre_ics:TJA1462AT_0Z"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1151,7 +1329,7 @@
 	)
 	(text "Remove if termination is not needed"
 		(exclude_from_sim no)
-		(at 88.392 48.514 0)
+		(at 78.74 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1161,22 +1339,16 @@
 		(uuid "9a83dce3-402f-45cc-9927-f669ae34659b")
 	)
 	(junction
-		(at 87.63 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1082d476-5fcb-452e-8b24-6c9bcbffbee6")
-	)
-	(junction
 		(at 88.9 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1108f97c-ee7e-4296-b1f3-186b3a620c00")
 	)
 	(junction
-		(at 87.63 45.72)
+		(at 87.63 15.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "113c5dc4-5086-4791-a4ea-83395d079503")
+		(uuid "319a733c-8e5c-4072-8602-06a70fd0c4d2")
 	)
 	(junction
 		(at 88.9 36.83)
@@ -1185,10 +1357,16 @@
 		(uuid "4ee2b4c8-40e0-4c70-b43d-f4f1292d1b8f")
 	)
 	(junction
-		(at 90.17 27.94)
+		(at 90.17 15.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "51f296e7-f5ad-4f04-a6e2-8f0ba059a8ef")
+		(uuid "6007a4c8-e4fd-4e22-8e26-9d7a95f202f8")
+	)
+	(junction
+		(at 90.17 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79af87c8-0d58-4b72-93eb-93d60fe06a40")
 	)
 	(junction
 		(at 88.9 35.56)
@@ -1197,10 +1375,10 @@
 		(uuid "c5e7b9db-2993-4625-b96a-f18a19a54c4e")
 	)
 	(junction
-		(at 90.17 45.72)
+		(at 87.63 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e2442d4b-8225-47b4-8b3c-bbc89640f5fb")
+		(uuid "fba72bc9-bdcf-411e-bb4a-9016889b9bac")
 	)
 	(wire
 		(pts
@@ -1224,16 +1402,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 27.94) (xy 90.17 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18dc2f74-f4c5-491b-900a-4cb484a6fbaa")
-	)
-	(wire
-		(pts
 			(xy 76.2 40.64) (xy 77.47 40.64)
 		)
 		(stroke
@@ -1244,7 +1412,17 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 35.56) (xy 82.55 27.94)
+			(xy 106.68 38.1) (xy 106.68 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25103c5e-0c4c-4093-8943-bd8920889d16")
+	)
+	(wire
+		(pts
+			(xy 82.55 35.56) (xy 82.55 15.24)
 		)
 		(stroke
 			(width 0)
@@ -1254,13 +1432,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 27.94) (xy 90.17 27.94)
+			(xy 90.17 15.24) (xy 106.68 15.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3781159d-0192-4edb-92a6-dce5d437bc7e")
+		(uuid "3184b723-a612-4eee-a26a-32081b004d1d")
 	)
 	(wire
 		(pts
@@ -1284,6 +1462,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 58.42) (xy 106.68 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40ed2e70-a027-495b-bfa0-7a1e23afd9c1")
+	)
+	(wire
+		(pts
 			(xy 36.83 35.56) (xy 48.26 35.56)
 		)
 		(stroke
@@ -1304,7 +1492,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 45.72) (xy 87.63 45.72)
+			(xy 82.55 58.42) (xy 87.63 58.42)
 		)
 		(stroke
 			(width 0)
@@ -1324,7 +1512,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 27.94) (xy 87.63 27.94)
+			(xy 82.55 15.24) (xy 87.63 15.24)
 		)
 		(stroke
 			(width 0)
@@ -1334,43 +1522,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 45.72) (xy 90.17 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82a1e6e0-09e0-47f3-ab46-45b0f824c92e")
-	)
-	(wire
-		(pts
-			(xy 87.63 45.72) (xy 90.17 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86365bef-896e-4528-9476-1247b2ca1854")
-	)
-	(wire
-		(pts
-			(xy 82.55 38.1) (xy 82.55 45.72)
+			(xy 82.55 38.1) (xy 82.55 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "886e56fa-dab0-4d90-b192-f842ed654a7f")
-	)
-	(wire
-		(pts
-			(xy 106.68 38.1) (xy 106.68 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93b29016-95dc-4f28-b03a-49f0818a8329")
 	)
 	(wire
 		(pts
@@ -1384,6 +1542,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 25.4) (xy 90.17 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1582b4c-874d-4f4a-aa62-1c50f84128ab")
+	)
+	(wire
+		(pts
 			(xy 76.2 35.56) (xy 82.55 35.56)
 		)
 		(stroke
@@ -1394,13 +1562,43 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 35.56) (xy 106.68 27.94)
+			(xy 87.63 15.24) (xy 90.17 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6333f57-3719-4320-b018-feeb87568bff")
+	)
+	(wire
+		(pts
+			(xy 106.68 15.24) (xy 106.68 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b4997bff-ba8e-4a67-964b-c41a91204886")
+	)
+	(wire
+		(pts
+			(xy 87.63 45.72) (xy 87.63 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b651f5ee-371f-4da7-87b8-6f2ca3aa10cb")
+	)
+	(wire
+		(pts
+			(xy 87.63 25.4) (xy 87.63 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2a01a39-0a0f-4a23-8137-94ad842f1e2c")
 	)
 	(wire
 		(pts
@@ -1411,6 +1609,16 @@
 			(type default)
 		)
 		(uuid "c3cd0e73-3ed7-4a65-b290-8cd40b108de2")
+	)
+	(wire
+		(pts
+			(xy 87.63 58.42) (xy 90.17 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d80e6653-3fa5-4d41-b8a2-f6fc249647ee")
 	)
 	(wire
 		(pts
@@ -1431,6 +1639,16 @@
 			(type default)
 		)
 		(uuid "f071317c-2129-4e06-b5c6-2d2cde5f3607")
+	)
+	(wire
+		(pts
+			(xy 90.17 45.72) (xy 90.17 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1abd965-e012-4817-abf5-4b7a70f60b32")
 	)
 	(wire
 		(pts
@@ -1482,9 +1700,9 @@
 		)
 		(uuid "f4fe1936-38b5-44ce-9d5a-0ba190ceeeba")
 	)
-	(hierarchical_label "CANH"
+	(hierarchical_label "Data_CANH"
 		(shape input)
-		(at 106.68 27.94 0)
+		(at 106.68 15.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1504,9 +1722,9 @@
 		)
 		(uuid "3f858623-a7ed-449d-846b-c32e89d139a8")
 	)
-	(hierarchical_label "CANL"
+	(hierarchical_label "Data_CANL"
 		(shape input)
-		(at 106.68 45.72 0)
+		(at 106.68 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2002,6 +2220,170 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 87.63 53.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39be1d6f-513e-49b2-a07c-0031e4408d9f")
+		(property "Reference" "JP4"
+			(at 83.82 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 90.17 54.6099 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 82.55 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5bd18cab-2637-4a41-971b-81c50977a3ab")
+		)
+		(pin "1"
+			(uuid "a669c2d2-3bcf-4eae-a2cd-3e4ec4a1686b")
+		)
+		(instances
+			(project "DUI"
+				(path "/c194d360-6970-4497-819b-94b554fb916b/60a24317-3159-4f95-92c3-982a36fe6698"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 90.17 53.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5078e7ae-0050-451d-9c66-487d1e34629a")
+		(property "Reference" "JP5"
+			(at 90.17 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 92.71 54.6099 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 85.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4d8eeb18-5f80-4eb9-9cb3-6c1f3bb2ce36")
+		)
+		(pin "1"
+			(uuid "0823094c-6791-4289-a3b2-99d07065f526")
+		)
+		(instances
+			(project "DUI"
+				(path "/c194d360-6970-4497-819b-94b554fb916b/60a24317-3159-4f95-92c3-982a36fe6698"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 101.6 36.83 0)
 		(unit 1)
@@ -2469,6 +2851,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 90.17 20.32 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b15460f-ae84-4a25-826f-7bd16f0bfe20")
+		(property "Reference" "JP3"
+			(at 90.17 17.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 92.71 21.5899 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 85.09 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "289de08d-3226-4d7a-bc78-2766ee7a1bff")
+		)
+		(pin "1"
+			(uuid "e13dfaf4-cebb-4fbb-9fb1-376a4c2633cf")
+		)
+		(instances
+			(project "DUI"
+				(path "/c194d360-6970-4497-819b-94b554fb916b/60a24317-3159-4f95-92c3-982a36fe6698"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "lhre_passives:R_120")
 		(at 90.17 31.75 0)
 		(unit 1)
@@ -2720,6 +3184,88 @@
 			(project "DUI"
 				(path "/c194d360-6970-4497-819b-94b554fb916b/60a24317-3159-4f95-92c3-982a36fe6698"
 					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 87.63 20.32 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9efccb04-c839-4d8f-8bca-5443ffb1a015")
+		(property "Reference" "JP1"
+			(at 83.82 17.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 90.17 21.5899 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 82.55 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "071f3a3c-9899-4907-a614-73b363d7aaab")
+		)
+		(pin "1"
+			(uuid "ad129623-ed63-4fa5-82e8-b3a60c9f0c28")
+		)
+		(instances
+			(project "DUI"
+				(path "/c194d360-6970-4497-819b-94b554fb916b/60a24317-3159-4f95-92c3-982a36fe6698"
+					(reference "JP1")
 					(unit 1)
 				)
 			)

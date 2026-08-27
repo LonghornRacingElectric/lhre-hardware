@@ -285,32 +285,16 @@
 		)
 	)
 	(no_connect
-		(at 29.21 144.78)
-		(uuid "1c26b36a-995a-472c-b024-b870a973ba2e")
-	)
-	(no_connect
 		(at 106.68 71.12)
 		(uuid "2636f470-eaa6-4708-825c-76b014e7dbe1")
-	)
-	(no_connect
-		(at 29.21 166.37)
-		(uuid "2b8ad916-ed20-40c6-b167-5bddc71f1de2")
 	)
 	(no_connect
 		(at 106.68 104.14)
 		(uuid "3a34276d-6f23-4434-9f14-6f69240298c5")
 	)
 	(no_connect
-		(at 29.21 137.16)
-		(uuid "492274db-767e-4636-866b-b5a094162d87")
-	)
-	(no_connect
 		(at 106.68 49.53)
 		(uuid "539d2f4a-0f91-4d41-9806-d4dca704acce")
-	)
-	(no_connect
-		(at 29.21 133.35)
-		(uuid "88018a0c-71c3-4b67-94f7-ef5bea5b1e67")
 	)
 	(no_connect
 		(at 106.68 100.33)
@@ -325,28 +309,12 @@
 		(uuid "a59423b7-22ac-4006-aeb5-5d857f078718")
 	)
 	(no_connect
-		(at 29.21 158.75)
-		(uuid "b3edfbd9-14b1-4d2c-9dd3-e8cc7de27731")
-	)
-	(no_connect
 		(at 106.68 53.34)
 		(uuid "b3fdcf45-f8d1-4e35-9f57-f86f8aef7e52")
 	)
 	(no_connect
 		(at 106.68 107.95)
 		(uuid "c29c09a3-2e2a-41ee-a2f2-a3f2be4620e7")
-	)
-	(no_connect
-		(at 29.21 170.18)
-		(uuid "c9bc6223-9634-4754-8b53-d565067fa9f4")
-	)
-	(no_connect
-		(at 29.21 140.97)
-		(uuid "eddd214b-025b-4d12-9b9e-33aa2561b572")
-	)
-	(no_connect
-		(at 29.21 162.56)
-		(uuid "f9aaa420-2ddf-4f90-ab4c-d2e01d483710")
 	)
 	(wire
 		(pts
@@ -1468,7 +1436,7 @@
 				(justify left top)
 			)
 		)
-		(pin "CANH" input
+		(pin "Data_CANH" input
 			(at 125.73 135.89 180)
 			(uuid "2057b196-d2fa-41b7-b08e-87217313e55b")
 			(effects
@@ -1478,7 +1446,7 @@
 				(justify left)
 			)
 		)
-		(pin "CANL" input
+		(pin "Data_CANL" input
 			(at 125.73 139.7 180)
 			(uuid "c9400f86-76cf-4694-bbba-08480adefd4d")
 			(effects
@@ -1916,46 +1884,6 @@
 				(justify left top)
 			)
 		)
-		(pin "Driver_Btn_1_Bottom" input
-			(at 29.21 133.35 180)
-			(uuid "d2e43ef1-4fba-477d-85ab-a882e397cffa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Driver_Btn_1_Top" input
-			(at 29.21 137.16 180)
-			(uuid "e04078ad-031b-4722-8eb6-6e80cb8807dc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Driver_Btn_2_Bottom" input
-			(at 29.21 140.97 180)
-			(uuid "6a329595-eed4-426f-9514-6c899c3706a5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Driver_Btn_2_Top" input
-			(at 29.21 144.78 180)
-			(uuid "589db305-68fe-42b6-9e8e-97a3835346dc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "Driver_Button_1" output
 			(at 29.21 149.86 180)
 			(uuid "bdd93040-75ab-4cfb-9f18-4e9c73a776f1")
@@ -1969,16 +1897,6 @@
 		(pin "Driver_Button_2" output
 			(at 29.21 153.67 180)
 			(uuid "f07a279d-f3f4-400b-95ac-7a9bc40544e7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Switch_Bottom_L_3V3" output
-			(at 29.21 158.75 180)
-			(uuid "4878e8fc-08b3-4266-8c63-b3da14304e0a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2006,16 +1924,6 @@
 				(justify right)
 			)
 		)
-		(pin "Switch_Bottom_R_3V3" output
-			(at 29.21 162.56 180)
-			(uuid "14702bd3-6620-4b53-94f7-d7edc48bb2c7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "Switch_Bottom_R_DOWN" input
 			(at 82.55 140.97 0)
 			(uuid "b7c87bba-e755-4ce3-8f33-1370b7cda09c")
@@ -2036,16 +1944,6 @@
 				(justify right)
 			)
 		)
-		(pin "Switch_Top_L_3V3" output
-			(at 29.21 166.37 180)
-			(uuid "20207357-9a6f-45dc-8178-1a81c68278ec")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "Switch_Top_L_DOWN" input
 			(at 82.55 148.59 0)
 			(uuid "97d2847d-df19-4e41-8d6a-44ced1349717")
@@ -2064,16 +1962,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "Switch_Top_R_3V3" output
-			(at 29.21 170.18 180)
-			(uuid "ad717bf8-3b4b-41f2-852a-4a72c0bd60b8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "Switch_Top_R_DOWN" input
@@ -2142,7 +2030,7 @@
 				(justify left top)
 			)
 		)
-		(pin "24V_Unprotected" output
+		(pin "24V_Unprotected" input
 			(at 227.33 119.38 180)
 			(uuid "3ad8810e-a740-49ac-9437-f324e3ba54a0")
 			(effects
@@ -2152,7 +2040,7 @@
 				(justify left)
 			)
 		)
-		(pin "CAN_H" bidirectional
+		(pin "Data_CAN_H" bidirectional
 			(at 227.33 124.46 180)
 			(uuid "7b1cde18-449b-4fcc-83dd-e5d68e154381")
 			(effects
@@ -2162,7 +2050,7 @@
 				(justify left)
 			)
 		)
-		(pin "CAN_L" bidirectional
+		(pin "Data_CAN_L" bidirectional
 			(at 227.33 128.27 180)
 			(uuid "624bb7e9-747d-4d12-9ef9-d11af766fa51")
 			(effects
@@ -2172,7 +2060,7 @@
 				(justify left)
 			)
 		)
-		(pin "Screen_5V" input
+		(pin "Screen_5V" output
 			(at 227.33 133.35 180)
 			(uuid "a7b3787e-e736-4069-8c65-cc1f08eda588")
 			(effects
@@ -2182,7 +2070,7 @@
 				(justify left)
 			)
 		)
-		(pin "Screen_24V" input
+		(pin "Screen_24V" output
 			(at 227.33 137.16 180)
 			(uuid "8d0d12f5-5252-4b9c-bb73-681f0dd00e31")
 			(effects
@@ -2192,7 +2080,7 @@
 				(justify left)
 			)
 		)
-		(pin "Shutdown_Sense_Cockpit_ESTOP" output
+		(pin "Shutdown_Sense_Cockpit_ESTOP" input
 			(at 227.33 142.24 180)
 			(uuid "945d7915-3337-4e38-9c53-350fe54e9650")
 			(effects
@@ -2202,7 +2090,7 @@
 				(justify left)
 			)
 		)
-		(pin "Shutdown_Sense_Inertia_SW" output
+		(pin "Shutdown_Sense_Inertia_SW" input
 			(at 227.33 146.05 180)
 			(uuid "baa90018-1cfa-4080-852c-9685c08df509")
 			(effects
