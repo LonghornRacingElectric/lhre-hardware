@@ -4,7 +4,558 @@
 	(generator_version "10.0")
 	(uuid "8c2443bc-3361-49f2-be4a-b6000721c7af")
 	(paper "A4")
-	(lib_symbols)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "new switches:\n- current telem"
+		(exclude_from_sim no)
+		(at 116.84 50.038 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "23d25a8a-b13a-49cc-a8ec-1f02d424398a")
+	)
+	(text "Boards SW"
+		(exclude_from_sim no)
+		(at 118.872 76.962 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.8)
+				(bold yes)
+			)
+		)
+		(uuid "c138dff8-39cf-40af-8270-ceb3176edca8")
+	)
+	(junction
+		(at 153.67 98.298)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81a78b4f-8612-4728-8089-ac7471e6f938")
+	)
+	(junction
+		(at 153.67 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "956a21de-868f-4297-9b4b-ebca7341c949")
+	)
+	(wire
+		(pts
+			(xy 129.54 93.98) (xy 132.842 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68bd607b-f7fa-4f57-aa30-c2e1769983af")
+	)
+	(wire
+		(pts
+			(xy 153.67 90.17) (xy 157.48 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "760ae306-6c2a-4f28-8ae1-595229bfe959")
+	)
+	(wire
+		(pts
+			(xy 129.54 90.17) (xy 132.842 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c54c33b-6c14-4653-a4f5-d9455d63479f")
+	)
+	(wire
+		(pts
+			(xy 151.892 98.298) (xy 153.67 98.298)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "868a322c-5d77-4aa1-b985-2f2448c4f549")
+	)
+	(wire
+		(pts
+			(xy 151.892 94.488) (xy 157.48 94.488)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a323914b-2cd1-45d1-99a7-d70effc01252")
+	)
+	(wire
+		(pts
+			(xy 151.892 90.17) (xy 153.67 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c372be62-6def-4d24-9f96-70fa9702f9ca")
+	)
+	(wire
+		(pts
+			(xy 153.67 90.17) (xy 153.67 90.424)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed50409c-7fb7-41f7-bcfc-a2feb9b5f677")
+	)
+	(wire
+		(pts
+			(xy 153.67 98.298) (xy 157.48 98.298)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc6b875b-3520-4b52-8792-6229abe9cb14")
+	)
+	(hierarchical_label "Boards_SNS"
+		(shape output)
+		(at 157.48 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d567a8f-47bf-4ba8-9054-74ecb8917e12")
+	)
+	(hierarchical_label "Boards_ST"
+		(shape output)
+		(at 157.48 94.488 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e95601d-8765-4ed4-aeb9-55e4c4d1c164")
+	)
+	(hierarchical_label "Boards_LATCH"
+		(shape input)
+		(at 129.54 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46dd334d-ca6d-4dd8-ac6e-9ccc16b2133d")
+	)
+	(hierarchical_label "Boards_PWR"
+		(shape output)
+		(at 157.48 98.298 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "795cfa3c-3ea9-40d0-b7f6-09c2d521eb95")
+	)
+	(hierarchical_label "Boards_EN"
+		(shape input)
+		(at 129.54 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8c3c5704-2070-44f9-b212-93a8b8626719")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 153.67 98.298 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2386ae49-36fd-4f0f-bbae-d241716a8189")
+		(property "Reference" "TP28"
+			(at 155.956 102.8701 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 155.956 100.3301 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 158.75 98.298 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 158.75 98.298 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 153.67 98.298 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4efb65d3-e328-4b61-82f6-f46651e7fa44")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240"
+					(reference "TP28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 153.67 90.424 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b340ca7f-6951-405c-9e5b-85c10ffcb3f6")
+		(property "Reference" "TP27"
+			(at 155.956 85.8519 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 155.956 88.3919 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 158.75 90.424 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 158.75 90.424 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 153.67 90.424 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5f9e9a0-caf1-49a8-9f84-fe47a504e733")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240"
+					(reference "TP27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.842 85.598)
+		(size 19.05 17.018)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "45de85a7-bd8a-4882-9dc1-fb6d4b6d50da")
+		(property "Sheetname" "Boards"
+			(at 132.842 84.8864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HS_Switch.kicad_sch"
+			(at 132.842 103.2006 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SNS" output
+			(at 151.892 90.17 0)
+			(uuid "7ebaf53b-c13e-4d0a-9cb0-7f4680e5a5ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN" input
+			(at 132.842 90.17 180)
+			(uuid "c71ba930-eb33-4270-8f66-fcf1e1f2755b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ST" output
+			(at 151.892 94.488 0)
+			(uuid "afdd0f49-74ac-4433-8606-78748583cb17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_OUT" output
+			(at 151.892 98.298 0)
+			(uuid "a1633482-4c8a-452e-80d5-653b932fc99f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LATCH" input
+			(at 132.842 93.98 180)
+			(uuid "481c39b9-b10e-4c5d-866c-bae803e2c49d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240"
+					(page "10")
+				)
+			)
+		)
+	)
 	(sheet
 		(at 46.99 60.325)
 		(size 25.4 20.955)
