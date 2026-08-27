@@ -4453,7 +4453,7 @@
 					)
 				)
 			)
-			(property "JLCPCB #" "C784540"
+			(property "JLCPCB #" "C3975087"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4498,6 +4498,17 @@
 				)
 			)
 			(symbol "LED_RGB_0_1"
+				(rectangle
+					(start -2.794 8.382)
+					(end 2.794 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
 				(rectangle
 					(start -1.27 6.35)
 					(end -1.27 6.35)
@@ -4818,20 +4829,9 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start 2.794 8.382)
-					(end -2.794 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
 			)
 			(symbol "LED_RGB_1_1"
-				(text "G"
+				(text "B"
 					(at 1.905 3.81 0)
 					(effects
 						(font
@@ -4847,7 +4847,7 @@
 						)
 					)
 				)
-				(text "B"
+				(text "G"
 					(at 1.905 -6.35 0)
 					(effects
 						(font
@@ -4856,9 +4856,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at 5.08 5.08 180)
 					(length 2.54)
-					(name "RK"
+					(name "RA"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4866,60 +4866,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "GK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 2.54)
-					(name "BK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 2.54)
-					(name "BA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4937,6 +4883,60 @@
 							)
 						)
 					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 2.54)
+					(name "BA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "BK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "GK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 					(number "5"
 						(effects
 							(font
@@ -4946,9 +4946,9 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 5.08 180)
+					(at -5.08 5.08 0)
 					(length 2.54)
-					(name "RA"
+					(name "RK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8349,7 +8349,7 @@
 		)
 		(uuid "259718a4-9c79-4dee-b2e2-b51cde1a66c7")
 	)
-	(label "LED_G"
+	(label "LED_B"
 		(at 257.81 64.77 0)
 		(effects
 			(font
@@ -8729,7 +8729,7 @@
 		)
 		(uuid "f5103a32-df88-455a-a8ab-0b8446efc0fe")
 	)
-	(label "LED_B"
+	(label "LED_G"
 		(at 257.81 74.93 0)
 		(effects
 			(font
@@ -9875,7 +9875,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1af4e980-7c98-4cab-b659-31616a0f5618")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR43"
 			(at 161.29 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -9935,7 +9935,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR043")
+					(reference "#PWR43")
 					(unit 1)
 				)
 			)
@@ -10109,7 +10109,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C784540"
+		(property "JLCPCB #" "C3975087"
 			(at 242.57 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10170,7 +10170,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e4baaec-862a-46ae-8d05-bb6ed78bc9cc")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR45"
 			(at 139.7 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -10230,7 +10230,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR045")
+					(reference "#PWR45")
 					(unit 1)
 				)
 			)
@@ -10248,7 +10248,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f76509d-b9ae-406d-9eb7-2be90737ac40")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR34"
 			(at 171.45 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10308,7 +10308,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR034")
+					(reference "#PWR34")
 					(unit 1)
 				)
 			)
@@ -10429,7 +10429,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c78dd42-6e6b-4fb4-a6ce-afda9eb011cd")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR31"
 			(at 189.23 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10489,7 +10489,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR031")
+					(reference "#PWR31")
 					(unit 1)
 				)
 			)
@@ -10609,7 +10609,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "360625aa-fd97-4d8c-a4f6-93b66ae6ffe1")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR41"
 			(at 62.23 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10669,7 +10669,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR041")
+					(reference "#PWR41")
 					(unit 1)
 				)
 			)
@@ -10790,7 +10790,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41c9d06b-8e95-4605-8280-645121dddcc8")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR37"
 			(at 254 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10850,7 +10850,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR037")
+					(reference "#PWR37")
 					(unit 1)
 				)
 			)
@@ -11102,7 +11102,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a071087-64c3-4fed-8399-7a5f1b5da9e2")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR33"
 			(at 148.59 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11162,7 +11162,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR033")
+					(reference "#PWR33")
 					(unit 1)
 				)
 			)
@@ -11793,7 +11793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "626bb696-9e47-4fe6-8eef-c48b1d47a942")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR39"
 			(at 154.94 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -11853,7 +11853,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR039")
+					(reference "#PWR39")
 					(unit 1)
 				)
 			)
@@ -11871,7 +11871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6284a4cf-7d8c-4eb7-9ab0-1f1bb71b8532")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR27"
 			(at 220.98 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -11931,7 +11931,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR027")
+					(reference "#PWR27")
 					(unit 1)
 				)
 			)
@@ -12152,7 +12152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68aa1f0b-96fc-4e1a-b66c-52a9b508411d")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR38"
 			(at 151.13 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12212,7 +12212,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR038")
+					(reference "#PWR38")
 					(unit 1)
 				)
 			)
@@ -12333,7 +12333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72f33c80-098a-405d-a96c-841caf9b7d09")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR40"
 			(at 158.75 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12393,7 +12393,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR040")
+					(reference "#PWR40")
 					(unit 1)
 				)
 			)
@@ -12411,7 +12411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "781b983a-d752-43f5-a20f-237464a58e43")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR29"
 			(at 43.18 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12471,7 +12471,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR029")
+					(reference "#PWR29")
 					(unit 1)
 				)
 			)
@@ -12488,7 +12488,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a5d13f2-4070-4050-88dd-1dc1193e47c6")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR28"
 			(at 252.73 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12548,7 +12548,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR028")
+					(reference "#PWR28")
 					(unit 1)
 				)
 			)
@@ -12566,7 +12566,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e422182-5948-47e0-9622-86b72a14ee34")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR42"
 			(at 222.25 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -12626,7 +12626,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR042")
+					(reference "#PWR42")
 					(unit 1)
 				)
 			)
@@ -12748,7 +12748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93eaffb8-731d-419a-a5a1-846f69a74402")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR44"
 			(at 130.81 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -12808,7 +12808,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR044")
+					(reference "#PWR44")
 					(unit 1)
 				)
 			)
@@ -13832,7 +13832,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c51e5687-4d6c-45a3-b8af-192c7427351b")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR32"
 			(at 132.08 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -13892,7 +13892,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR032")
+					(reference "#PWR32")
 					(unit 1)
 				)
 			)
@@ -14319,7 +14319,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d812c51b-3792-4c92-b246-49f6a1d2ce4e")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR36"
 			(at 118.11 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -14379,7 +14379,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR036")
+					(reference "#PWR36")
 					(unit 1)
 				)
 			)
@@ -14397,7 +14397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9a91c12-3136-4edf-9394-beddfb002969")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR30"
 			(at 208.28 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14457,7 +14457,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR030")
+					(reference "#PWR30")
 					(unit 1)
 				)
 			)
@@ -14475,7 +14475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcda0c61-0f6e-4ea3-95f5-dfae73025f4e")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR26"
 			(at 135.89 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -14535,7 +14535,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR026")
+					(reference "#PWR26")
 					(unit 1)
 				)
 			)
@@ -14657,7 +14657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6ed9188-fed9-4638-84ea-33b5a462a460")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR35"
 			(at 120.65 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14717,7 +14717,7 @@
 		(instances
 			(project "Util Schematics"
 				(path "/80351d1f-bdab-43d1-9f63-ab3d7c226fcd/7dce52fc-fb46-4910-bd5b-a9d4f45a0ba5"
-					(reference "#PWR035")
+					(reference "#PWR35")
 					(unit 1)
 				)
 			)
