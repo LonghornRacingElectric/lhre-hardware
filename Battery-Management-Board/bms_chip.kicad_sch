@@ -4140,6 +4140,12 @@
 		(uuid "b99b02bd-b092-4643-89de-0ecf6577722a")
 	)
 	(junction
+		(at 87.63 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7ea9a94-fd69-4f73-a68d-1b7ebeff9661")
+	)
+	(junction
 		(at 86.36 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4162,12 +4168,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5612432-fabb-4db3-92e6-89ccb602ab43")
-	)
-	(junction
-		(at 106.68 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e8e58717-9571-4723-aa20-1cd4c0e434dd")
 	)
 	(junction
 		(at 320.04 72.39)
@@ -4354,6 +4354,16 @@
 			(type default)
 		)
 		(uuid "12e53fcc-77b8-415a-8207-bd008e3461bc")
+	)
+	(wire
+		(pts
+			(xy 87.63 64.77) (xy 96.52 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "148fd8d9-7522-4726-9103-f2f05fa9b14e")
 	)
 	(wire
 		(pts
@@ -4967,16 +4977,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 64.77) (xy 106.68 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "523d3b53-fdde-4883-aea5-8f397bde5a0d")
-	)
-	(wire
-		(pts
 			(xy 248.92 212.09) (xy 256.54 212.09)
 		)
 		(stroke
@@ -5044,6 +5044,16 @@
 			(type default)
 		)
 		(uuid "5a039e21-5e76-4904-8910-2899724704d6")
+	)
+	(wire
+		(pts
+			(xy 104.14 64.77) (xy 113.03 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a506526-3011-4035-af38-722a7a132c15")
 	)
 	(wire
 		(pts
@@ -5124,16 +5134,6 @@
 			(type default)
 		)
 		(uuid "653556e9-d41c-4f58-b6f8-8e54b1e9c541")
-	)
-	(wire
-		(pts
-			(xy 106.68 57.15) (xy 106.68 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "655b095f-5e2a-49cc-b489-f42e17143b16")
 	)
 	(wire
 		(pts
@@ -5297,7 +5297,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 64.77) (xy 88.9 64.77)
+			(xy 86.36 64.77) (xy 87.63 64.77)
 		)
 		(stroke
 			(width 0)
@@ -5454,16 +5454,6 @@
 			(type default)
 		)
 		(uuid "86cc5fd9-ba38-49b6-b32c-a0d7fa46cfbc")
-	)
-	(wire
-		(pts
-			(xy 106.68 64.77) (xy 113.03 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87d6118b-7177-4a2a-8e93-e70e876d5bab")
 	)
 	(wire
 		(pts
@@ -6465,6 +6455,16 @@
 		)
 		(uuid "f83f1016-22fa-45d6-8158-0f55e2e27cae")
 	)
+	(wire
+		(pts
+			(xy 87.63 57.15) (xy 87.63 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fae41560-2aa7-4344-9925-99f45509c99a")
+	)
 	(polyline
 		(pts
 			(xy 274.32 162.56) (xy 274.32 228.6)
@@ -6834,6 +6834,16 @@
 			(justify left)
 		)
 		(uuid "4928c12f-7474-4373-81fd-3b47a26e7ff7")
+	)
+	(label "PGND"
+		(at 87.63 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a0b9f2c-f2af-4d37-a11a-528567493328")
 	)
 	(label "BMS_IPA"
 		(at 248.92 177.8 180)
@@ -7296,7 +7306,7 @@
 		(uuid "b00d3272-1123-4a61-bd7f-30d040f25b0f")
 	)
 	(label "V^{+}_R"
-		(at 100.33 64.77 0)
+		(at 106.68 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7304,16 +7314,6 @@
 			(justify left bottom)
 		)
 		(uuid "b0559c18-7129-4cdb-821c-67d430e27bba")
-	)
-	(label "PGND"
-		(at 106.68 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b075ec33-1d69-4cb8-8678-db55860be341")
 	)
 	(label "BMS_V_{REF2}"
 		(at 139.7 91.44 0)
@@ -11238,118 +11238,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ51A")
-		(at 106.68 60.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8eee5ac2-b1c2-4585-89f9-c6f458eb8bdd")
-		(property "Reference" "D13"
-			(at 110.49 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SMAJ51A"
-			(at 111.76 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
-			(at 106.68 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 105.41 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 51.0Vr, SMA(DO-214AC)"
-			(at 106.68 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C2898543"
-			(at 106.68 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "576-SMAJ51A"
-			(at 106.68 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Littelfuse"
-			(at 106.68 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07225cbc-ad9f-4b43-a6bf-aaf91bd873b1")
-		)
-		(pin "2"
-			(uuid "83de4f9c-6c34-4e79-b933-481728038ccd")
-		)
-		(instances
-			(project "Battery Management Board"
-				(path "/d88782d7-92b4-40ec-9fcd-4b46e6fb88bf/e207741a-56f4-4f38-b1fc-b838e0292590"
-					(reference "D13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 316.23 129.54 180)
 		(unit 1)
@@ -11716,7 +11604,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 92.71 64.77 90)
+		(at 100.33 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11727,7 +11615,7 @@
 		(fields_autoplaced yes)
 		(uuid "c32b19ed-a806-4a73-a47d-9d817123408b")
 		(property "Reference" "R2"
-			(at 92.71 58.42 90)
+			(at 100.33 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11737,7 +11625,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 92.71 60.96 90)
+			(at 100.33 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11747,7 +11635,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 92.71 66.548 90)
+			(at 100.33 66.548 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11758,7 +11646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 64.77 0)
+			(at 100.33 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11769,7 +11657,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 92.71 64.77 0)
+			(at 100.33 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11780,7 +11668,7 @@
 			)
 		)
 		(property "Mouser Part Number" "603-RT0603FRE071KL"
-			(at 92.71 64.77 0)
+			(at 100.33 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11791,7 +11679,7 @@
 			)
 		)
 		(property "JLCPCB #" "C21190"
-			(at 92.71 64.77 0)
+			(at 100.33 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11802,7 +11690,7 @@
 			)
 		)
 		(property "Mouser #" "71-CRCW0603-1.0K-E3"
-			(at 92.71 64.77 0)
+			(at 100.33 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11813,7 +11701,7 @@
 			)
 		)
 		(property "Mouser Link" ""
-			(at 92.71 64.77 0)
+			(at 100.33 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11824,7 +11712,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 92.71 64.77 0)
+			(at 100.33 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12366,6 +12254,118 @@
 			(project "Battery Management Board"
 				(path "/d88782d7-92b4-40ec-9fcd-4b46e6fb88bf/e207741a-56f4-4f38-b1fc-b838e0292590"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ51A")
+		(at 87.63 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5267820-402c-4d5a-abb2-42b81c01ee9c")
+		(property "Reference" "D13"
+			(at 91.44 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMAJ51A"
+			(at 92.71 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
+			(at 87.63 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+			(at 86.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 51.0Vr, SMA(DO-214AC)"
+			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C2898543"
+			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "576-SMAJ51A"
+			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01af8174-45aa-4156-88da-3800bcf54001")
+		)
+		(pin "2"
+			(uuid "6ca7d392-32d5-4dd1-8479-893a3bd49f2f")
+		)
+		(instances
+			(project "Battery Management Board"
+				(path "/d88782d7-92b4-40ec-9fcd-4b46e6fb88bf/e207741a-56f4-4f38-b1fc-b838e0292590"
+					(reference "D13")
 					(unit 1)
 				)
 			)
