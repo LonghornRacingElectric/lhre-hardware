@@ -2180,7 +2180,7 @@
 		)
 		(uuid "be278cc0-3ea4-4183-9d58-5684fb374aaf")
 	)
-	(text "E-Meter CAN preserves galvanic isolation boundary"
+	(text "E-Meter CAN preserves galvanic isolation boundary (CAN_GND reference isolation, ie not connected to GND or AGND)"
 		(exclude_from_sim no)
 		(at 52.832 108.966 0)
 		(effects
@@ -3671,6 +3671,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND1")
+		(at 124.46 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15348449-3903-46f5-ae6e-b286ba452d10")
+		(property "Reference" "#PWR024"
+			(at 124.46 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAN_GND"
+			(at 124.714 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df3c5b19-2d06-457f-800c-1bca75d71926")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 111.76 73.66 90)
 		(unit 1)
@@ -4094,84 +4171,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 124.46 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2b0f1a21-8e9d-4674-9072-21d4e1656175")
-		(property "Reference" "#PWR029"
-			(at 124.46 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 124.46 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c4551e73-53d6-4f92-bc81-f2475ebf177b")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "lhre_passives:C_100n")
 		(at 120.65 144.78 90)
 		(unit 1)
@@ -4453,6 +4452,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND1")
+		(at 41.91 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35b5cdd5-b690-4ba9-a64b-41d9d67ae0d1")
+		(property "Reference" "#PWR023"
+			(at 41.91 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAN_GND"
+			(at 47.498 173.228 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 41.91 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75df0d4b-bbef-480b-b4f5-d57779184a06")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 196.85 72.39 0)
 		(unit 1)
@@ -4632,6 +4708,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND1")
+		(at 41.91 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b8042d1-aa19-4753-98e0-9b65ea77e8ff")
+		(property "Reference" "#PWR022"
+			(at 41.91 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAN_GND"
+			(at 47.498 150.368 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 41.91 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "228b769d-8e65-49a7-b935-82c0a5bf0e9a")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "lhre_ics:TJA1462AT_0Z")
 		(at 71.12 140.97 0)
 		(unit 1)
@@ -4755,84 +4908,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 203.2 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4e319b62-8b25-4f70-9b26-e86d8b9de636")
-		(property "Reference" "#PWR037"
-			(at 203.2 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 203.2 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8954e212-6280-48a0-9d68-01eb8d4abbbc")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
-					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "lhre_power:ESD2CANFD24DBZRQ1")
 		(at 203.2 146.05 270)
 		(unit 1)
@@ -4948,84 +5023,6 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
 					(reference "D12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 177.8 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "54186aa0-666b-458e-819e-1bf03362c229")
-		(property "Reference" "#PWR030"
-			(at 177.8 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 177.8 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70cdcc3e-cbc4-41d3-be8e-df72e532aeaf")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
-					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5313,84 +5310,6 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
 					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 41.91 171.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5ae5c478-9cc7-47cb-b477-7032a6ff671f")
-		(property "Reference" "#PWR073"
-			(at 41.91 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 41.91 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aac16c5b-bb53-4b0a-8779-449568316e5a")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
-					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -6220,6 +6139,83 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND1")
+		(at 203.2 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86a354b5-d3ac-4e53-bd3e-badf36c7c2c3")
+		(property "Reference" "#PWR027"
+			(at 203.2 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAN_GND"
+			(at 208.788 157.988 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 203.2 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ade2093c-07a4-4c9d-9653-ce265176aa16")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -7096,8 +7092,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 41.91 148.59 0)
+		(lib_id "power:GND1")
+		(at 177.8 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7105,10 +7101,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d881769e-4d72-44dd-8a35-5f58b53152e1")
-		(property "Reference" "#PWR027"
-			(at 41.91 154.94 0)
+		(uuid "d9b719f6-6eed-4264-aa43-9d6e8de42844")
+		(property "Reference" "#PWR025"
+			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7118,8 +7113,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 41.91 153.67 0)
+		(property "Value" "CAN_GND"
+			(at 183.388 145.288 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7129,7 +7124,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 148.59 0)
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7140,7 +7135,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 148.59 0)
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7150,8 +7145,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 148.59 0)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7162,12 +7157,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "fa44828c-8035-4422-8e06-a7fe99df9700")
+			(uuid "8201c91d-ed02-43ea-83bd-7d6d73f4c209")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/f2af2d5f-98ee-4087-9898-6794dc6dfafc"
-					(reference "#PWR027")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
