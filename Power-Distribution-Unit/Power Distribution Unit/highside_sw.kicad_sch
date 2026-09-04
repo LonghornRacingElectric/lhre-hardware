@@ -1520,194 +1520,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "lhre_passives:D_Schottky"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Schottky"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_PowerDI-123"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DFLS160.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Schottky diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB #" "C177023"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser #" "621-DFLS160-F"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Schottky_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Schottky_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "lhre_passives:R_10k"
 			(pin_numbers
 				(hide yes)
@@ -2032,6 +1844,168 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "lhre_passives:R_750"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "750"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor - 0603WAF7500T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB #" " 0603WAF7500T5E C23241 "
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "303-0603WAF1001T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_750_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_750_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "lhre_passives:SMBJ60CA"
 			(pin_names
 				(hide yes)
@@ -2251,6 +2225,194 @@
 					(at 20.32 0 180)
 					(length 5.08)
 					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lhre_passives:SS510"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMA"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586175771941744640-C65010.pdf?response-content-disposition=attachment%3B%20filename%3DC65010.pdf%3B%20filename%2A%3DUTF-8%27%27C65010.pdf&x-oss-date=20260904T170611Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rPLNSAtY1rgoy7cxeGs2keaelEgoj%2Flzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qdscrAwv557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWiotXP4ro6HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIKy4EraKWD5sagAEwEkIJ52OjvLZoO8vKYtf2g%2BTTehFjtoe0QGaL%2FJH8QS8VPPVLs32pWfpyRWJ0LPyMDOUykOx%2BTrrUAzfEQKEj251HP4Tp727jjSmCrY2BH%2BIw9QH6guugUR3g1c3TfktapRH4yRnJkBH0U9gW5S1%2FC4yKGRQ3gqQoEEKLM1qjJSAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYzgn4XRJ5NPq17WiKefhmMTu%2F20260904%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=4d4b93289c26a9850ba42f8d95c497fde873b4798943c40e38f056f56901d298"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 1.016 6.096 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB #" "C65010"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "750-SS510C-HF "
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SS510_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SS510_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2683,7 +2845,7 @@
 		)
 		(uuid "b1389a43-a9b8-4c6b-ab61-784d741adf49")
 	)
-	(text "JP10: jumper to force EN \nconstant power output\n\nJP11: jumper to force diagnostics\n(SNS + Fault) always on\n\nJP12: force OL_ON low to turn off low\ncurrent precise sensing mode\n\nFAULT pin open drain active low"
+	(text "JP13: jumper to force EN \nconstant power output\n\nJP14: jumper to force diagnostics\n(SNS + Fault) always on\n\nJP12: force OL_ON low to turn off low\ncurrent precise sensing mode\n\nJP15: bypass efuse\n\nFAULT pin open drain active low"
 		(exclude_from_sim no)
 		(at 79.502 46.228 0)
 		(effects
@@ -2694,11 +2856,16 @@
 		)
 		(uuid "c5250efe-286e-47e1-97c8-af512f52ea4c")
 	)
-	(junction
-		(at 142.24 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "00ad7bc2-ff8f-442e-ba28-f2beeccda90e")
+	(text "flyback diode for inductive loads\n5A, 60V\n"
+		(exclude_from_sim no)
+		(at 197.104 96.012 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e57996e0-2141-4bb6-8246-285f5b9c7647")
 	)
 	(junction
 		(at 180.34 86.36)
@@ -2717,6 +2884,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d1abd65-38a0-4803-b72c-c89784446a0f")
+	)
+	(junction
+		(at 187.96 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f8b64d7-93d1-48b0-b3f9-f4976573af1a")
 	)
 	(junction
 		(at 166.37 104.14)
@@ -2773,10 +2946,40 @@
 		(uuid "85a4ceb6-3470-4174-99ec-3bae6e35c05c")
 	)
 	(junction
+		(at 194.31 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f0a55f1-d5b3-4a41-bf91-2f981978d307")
+	)
+	(junction
+		(at 182.88 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9697e728-313a-40c1-aca1-19b2df9a2e8c")
+	)
+	(junction
+		(at 139.7 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99c534eb-1e48-4c0e-8714-38c1ba7a93f9")
+	)
+	(junction
+		(at 142.24 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c36e71c-9efd-4f35-bee8-29861cab66c7")
+	)
+	(junction
 		(at 134.62 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d85d24e-fab1-4ce5-8a42-7aefcdc60610")
+	)
+	(junction
+		(at 124.46 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aec9d05e-32ba-4d2f-b695-e9792a247f01")
 	)
 	(junction
 		(at 110.49 71.12)
@@ -2813,12 +3016,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f58cfd2d-f636-469d-a364-45e14371571d")
-	)
-	(junction
-		(at 182.88 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fbd5ee94-5cc5-4407-8aeb-e3e697d4f6ce")
 	)
 	(no_connect
 		(at 180.34 66.04)
@@ -2919,6 +3116,16 @@
 			(type default)
 		)
 		(uuid "1861f92e-a26c-4d3a-94b0-3ff27d9c56cd")
+	)
+	(wire
+		(pts
+			(xy 135.89 76.2) (xy 135.89 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de8eb8a-89fd-4d70-8d48-b4fb595ec034")
 	)
 	(wire
 		(pts
@@ -3072,6 +3279,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 95.25) (xy 187.96 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "762fdde1-d9e8-47d2-8e1f-699da2a8f770")
+	)
+	(wire
+		(pts
 			(xy 134.62 127) (xy 138.43 127)
 		)
 		(stroke
@@ -3079,6 +3296,16 @@
 			(type default)
 		)
 		(uuid "78710249-5623-4608-aa35-76634056ef34")
+	)
+	(wire
+		(pts
+			(xy 134.62 76.2) (xy 135.89 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78a76517-5d13-47ba-9169-ee17eb6f85ce")
 	)
 	(wire
 		(pts
@@ -3112,6 +3339,36 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 86.36) (xy 204.47 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "838fb24f-b6a0-47f7-90d9-d4cd94fd5841")
+	)
+	(wire
+		(pts
+			(xy 135.89 73.66) (xy 139.7 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ad37cc-458c-4c6a-9cf5-f05059eea7c2")
+	)
+	(wire
+		(pts
+			(xy 125.73 76.2) (xy 127 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b1d27ec-e039-4b9c-bc14-1b5870528188")
+	)
+	(wire
+		(pts
 			(xy 124.46 123.19) (xy 124.46 127)
 		)
 		(stroke
@@ -3119,6 +3376,36 @@
 			(type default)
 		)
 		(uuid "8baa0707-1e76-4171-a4b5-473cdcb27982")
+	)
+	(wire
+		(pts
+			(xy 124.46 91.44) (xy 124.46 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d10191d-1707-4847-83ad-636a294321a2")
+	)
+	(wire
+		(pts
+			(xy 85.09 91.44) (xy 124.46 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91355599-da67-46ee-a518-ea934d085b15")
+	)
+	(wire
+		(pts
+			(xy 85.09 101.6) (xy 124.46 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99145db5-f59a-43c5-be36-2a3d787a62b0")
 	)
 	(wire
 		(pts
@@ -3182,6 +3469,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 73.66) (xy 149.86 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccd69b06-6f97-49a8-95a9-5605eee8d7a2")
+	)
+	(wire
+		(pts
 			(xy 129.54 71.12) (xy 149.86 71.12)
 		)
 		(stroke
@@ -3199,6 +3496,16 @@
 			(type default)
 		)
 		(uuid "d2be26b1-03d0-4f36-9f6b-4ac5e052ab67")
+	)
+	(wire
+		(pts
+			(xy 187.96 95.25) (xy 182.88 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d46bb2f2-b699-4b12-95ac-8d9a00009a4c")
 	)
 	(wire
 		(pts
@@ -3282,7 +3589,17 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 86.36) (xy 190.5 86.36)
+			(xy 124.46 87.63) (xy 124.46 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4973977-8713-4249-a39d-655260453af3")
+	)
+	(wire
+		(pts
+			(xy 182.88 86.36) (xy 194.31 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3310,6 +3627,16 @@
 		)
 		(uuid "f67903a1-2a03-4624-a151-735ed423ceef")
 	)
+	(wire
+		(pts
+			(xy 194.31 93.98) (xy 194.31 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa94342a-4a9a-479c-91a5-042a8d50edd0")
+	)
 	(hierarchical_label "ILIM"
 		(shape bidirectional)
 		(at 167.64 95.25 270)
@@ -3334,7 +3661,7 @@
 	)
 	(hierarchical_label "SNS"
 		(shape output)
-		(at 129.54 76.2 180)
+		(at 125.73 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3356,7 +3683,7 @@
 	)
 	(hierarchical_label "PWR_OUT"
 		(shape output)
-		(at 190.5 86.36 0)
+		(at 204.47 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3805,7 +4132,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 132.08 53.34 90)
+		(at 124.46 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3813,9 +4140,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "517498f7-7ab8-43ba-bebc-fe79c7e09720")
-		(property "Reference" "JP11"
-			(at 134.112 53.34 90)
+		(uuid "473c816d-0f93-489c-a801-8a2ee6ea5f7c")
+		(property "Reference" "JP15"
+			(at 126.492 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3826,7 +4153,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 134.62 54.6099 90)
+			(at 127 99.0599 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3837,8 +4164,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 132.08 53.34 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 124.46 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3849,7 +4176,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 53.34 0)
+			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3860,7 +4187,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 137.16 53.34 0)
+			(at 129.54 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3871,15 +4198,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "2002a0c3-f250-492a-a960-93665e088def")
+			(uuid "5e0dc6a5-b5ab-4d4b-9d12-ff556ed0c729")
 		)
 		(pin "1"
-			(uuid "9d47a0b6-7e95-44ac-b91b-5d2e727db6c2")
+			(uuid "cb77ea83-5c7a-4550-90a6-ba8e92bfa0c5")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
-					(reference "JP11")
+					(reference "JP15")
 					(unit 1)
 				)
 			)
@@ -4145,7 +4472,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 95.25 0)
+		(at 187.96 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4156,7 +4483,7 @@
 		(fields_autoplaced yes)
 		(uuid "586c0826-b0c4-4275-a102-9bc26b25f6b8")
 		(property "Reference" "#PWR096"
-			(at 182.88 101.6 0)
+			(at 187.96 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4167,7 +4494,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 100.33 0)
+			(at 187.96 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4177,7 +4504,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 95.25 0)
+			(at 187.96 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4188,7 +4515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 95.25 0)
+			(at 187.96 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4199,7 +4526,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 95.25 0)
+			(at 187.96 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4517,8 +4844,8 @@
 		)
 	)
 	(symbol
-		(lib_id "lhre_passives:D_Schottky")
-		(at 243.84 97.79 0)
+		(lib_id "power:GND")
+		(at 139.7 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4527,29 +4854,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "66529434-fb17-4202-98b7-b55125e01d44")
-		(property "Reference" "D14"
-			(at 243.5225 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D_Schottky"
-			(at 243.5225 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_PowerDI-123"
-			(at 243.84 97.79 0)
+		(uuid "69e3cd25-2b1f-4557-808b-c2e0e7a64aea")
+		(property "Reference" "#PWR097"
+			(at 139.7 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4559,8 +4866,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DFLS160.pdf"
-			(at 243.84 97.79 0)
+		(property "Value" "GND"
+			(at 139.7 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4570,8 +4887,8 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
-			(at 243.84 97.79 0)
+		(property "Datasheet" ""
+			(at 139.7 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4581,19 +4898,8 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C177023"
-			(at 243.84 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "621-DFLS160-F"
-			(at 243.84 97.79 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 139.7 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4604,15 +4910,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9260902c-eb35-46df-874b-7ff18f52d548")
-		)
-		(pin "2"
-			(uuid "d75c1be5-f662-4799-b85f-98f6fcbb749c")
+			(uuid "2a165c2f-08e1-47eb-aae1-9aa96ac7ff77")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
-					(reference "D14")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -4906,7 +5209,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 124.46 92.71 0)
+		(at 124.46 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4917,7 +5220,7 @@
 		(fields_autoplaced yes)
 		(uuid "88666203-78bc-4c1d-a49e-8aca9ab75a07")
 		(property "Reference" "#PWR091"
-			(at 124.46 96.52 0)
+			(at 124.46 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4928,7 +5231,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 124.46 87.63 0)
+			(at 124.46 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4938,7 +5241,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 92.71 0)
+			(at 124.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4949,7 +5252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 92.71 0)
+			(at 124.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4960,7 +5263,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 124.46 92.71 0)
+			(at 124.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5089,6 +5392,192 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 142.24 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "971eddcd-723c-41b9-855a-0a87efd35d38")
+		(property "Reference" "JP13"
+			(at 144.272 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 144.78 54.6099 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 142.24 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 147.32 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1464997b-3343-4a48-91fc-3a0645f5b3c3")
+		)
+		(pin "1"
+			(uuid "4a1691c4-fef4-4b91-9e79-c7faf1010fa7")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
+					(reference "JP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:R_750")
+		(at 139.7 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98c47a58-f975-4b9c-aa1c-274f69e053fa")
+		(property "Reference" "R66"
+			(at 142.24 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "750"
+			(at 142.24 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 137.922 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+			(at 139.7 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor - 0603WAF7500T5E"
+			(at 139.7 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" " 0603WAF7500T5E C23241 "
+			(at 139.7 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "303-0603WAF1001T5E"
+			(at 139.7 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00bd8814-da10-4549-b3f3-c37e9b551f2d")
+		)
+		(pin "2"
+			(uuid "ace93820-1845-49ca-a251-93da744c3a29")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
+					(reference "R66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "lhre_passives:R_10k")
 		(at 118.11 59.69 180)
 		(unit 1)
@@ -5187,6 +5676,212 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:R_1k")
+		(at 130.81 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d4ba5ee-b514-4d76-8b3c-c4d52ffa99de")
+		(property "Reference" "R65"
+			(at 130.81 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 130.81 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 130.81 77.978 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 130.81 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C21190"
+			(at 130.81 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "303-0603WAF1001T5E"
+			(at 130.81 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8da97c09-03eb-4d37-bbff-8e996737c97b")
+		)
+		(pin "1"
+			(uuid "0476ee34-b9e0-415f-8bca-a7dba28433d0")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:SS510")
+		(at 194.31 90.17 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af2e2e08-bbb4-4f16-a98b-5bd62ab4073c")
+		(property "Reference" "D16"
+			(at 196.85 88.5824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 196.85 91.1224 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 200.66 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586175771941744640-C65010.pdf?response-content-disposition=attachment%3B%20filename%3DC65010.pdf%3B%20filename%2A%3DUTF-8%27%27C65010.pdf&x-oss-date=20260904T170611Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rPLNSAtY1rgoy7cxeGs2keaelEgoj%2Flzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qdscrAwv557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWiotXP4ro6HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIKy4EraKWD5sagAEwEkIJ52OjvLZoO8vKYtf2g%2BTTehFjtoe0QGaL%2FJH8QS8VPPVLs32pWfpyRWJ0LPyMDOUykOx%2BTrrUAzfEQKEj251HP4Tp727jjSmCrY2BH%2BIw9QH6guugUR3g1c3TfktapRH4yRnJkBH0U9gW5S1%2FC4yKGRQ3gqQoEEKLM1qjJSAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYzgn4XRJ5NPq17WiKefhmMTu%2F20260904%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=4d4b93289c26a9850ba42f8d95c497fde873b4798943c40e38f056f56901d298"
+			(at 200.66 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 200.406 91.186 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C65010"
+			(at 200.66 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "750-SS510C-HF "
+			(at 200.66 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e858e5fb-7eeb-42d3-956d-754324445ea7")
+		)
+		(pin "2"
+			(uuid "9d0053d7-e40b-48fc-97d4-4876fc558210")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -5309,7 +6004,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 142.24 53.34 90)
+		(at 132.08 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5317,9 +6012,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ca74aff9-7de5-4a6f-a1fa-cf9da5e86093")
-		(property "Reference" "JP10"
-			(at 144.272 53.34 90)
+		(uuid "d65e8c2b-5b5b-4d01-bf70-af34aa4e7250")
+		(property "Reference" "JP14"
+			(at 134.112 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5330,7 +6025,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 144.78 54.6099 90)
+			(at 134.62 54.6099 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5341,8 +6036,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 142.24 53.34 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 132.08 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5353,7 +6048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 53.34 0)
+			(at 139.7 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5364,7 +6059,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 147.32 53.34 0)
+			(at 137.16 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5375,15 +6070,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "62fd0a9e-7d4c-46ad-a820-6a97f85b438e")
+			(uuid "9d44d0cb-2019-4fc3-bc3b-75990853609e")
 		)
 		(pin "1"
-			(uuid "2995c65e-77da-431b-ae89-44ad89c98813")
+			(uuid "a4450399-3a61-45b7-b870-bd58d2a99162")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
-					(reference "JP10")
+					(reference "JP14")
 					(unit 1)
 				)
 			)
@@ -5423,7 +6118,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 110.49 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5724,6 +6419,52 @@
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
 					(reference "R30")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 88.646)
+		(size 20.32 16.002)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d15973d2-0c5c-4fc5-b764-b17a472a67fa")
+		(property "Sheetname" "efuse"
+			(at 50.8 87.9344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "efuse.kicad_sch"
+			(at 50.8 105.2326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/4a7fb0fc-ee2b-41a1-8c9b-5306bf858908"
+					(page "11")
 				)
 			)
 		)
