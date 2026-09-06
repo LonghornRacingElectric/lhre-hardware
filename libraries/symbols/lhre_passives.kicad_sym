@@ -2398,7 +2398,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C784540"
+		(property "JLCPCB #" "C3975087"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2443,6 +2443,17 @@
 			)
 		)
 		(symbol "LED_RGB_0_1"
+			(rectangle
+				(start -2.794 8.382)
+				(end 2.794 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(rectangle
 				(start -1.27 6.35)
 				(end -1.27 6.35)
@@ -2763,20 +2774,9 @@
 					(type none)
 				)
 			)
-			(rectangle
-				(start 2.794 8.382)
-				(end -2.794 -7.62)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "LED_RGB_1_1"
-			(text "G"
+			(text "B"
 				(at 1.905 3.81 0)
 				(effects
 					(font
@@ -2792,7 +2792,7 @@
 					)
 				)
 			)
-			(text "B"
+			(text "G"
 				(at 1.905 -6.35 0)
 				(effects
 					(font
@@ -2801,9 +2801,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 5.08 0)
+				(at 5.08 5.08 180)
 				(length 2.54)
-				(name "RK"
+				(name "RA"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2811,60 +2811,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 0 0)
-				(length 2.54)
-				(name "GK"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -5.08 0)
-				(length 2.54)
-				(name "BK"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 5.08 -5.08 180)
-				(length 2.54)
-				(name "BA"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2882,6 +2828,60 @@
 						)
 					)
 				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -5.08 180)
+				(length 2.54)
+				(name "BA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 2.54)
+				(name "BK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "GK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
 				(number "5"
 					(effects
 						(font
@@ -2891,9 +2891,9 @@
 				)
 			)
 			(pin passive line
-				(at 5.08 5.08 180)
+				(at -5.08 5.08 0)
 				(length 2.54)
-				(name "RA"
+				(name "RK"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4773,7 +4773,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "SMF26A"
+	(symbol "SMF30A"
 		(pin_names
 			(hide yes)
 		)
@@ -4793,7 +4793,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "SMF26A"
+		(property "Value" "SMF30A"
 			(at 10.16 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4839,7 +4839,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C7466397"
+		(property "JLCPCB #" "C364281"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4850,7 +4850,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "821-SMF26A"
+		(property "Mouser #" "821-SMF30A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4861,7 +4861,7 @@
 				)
 			)
 		)
-		(symbol "SMF26A_1_1"
+		(symbol "SMF30A_1_1"
 			(polyline
 				(pts
 					(xy 4.064 2.54) (xy 5.08 2.032)
