@@ -1815,6 +1815,10 @@
 		(uuid "217bc6e6-e080-42ef-b11b-86153bbbf6da")
 	)
 	(no_connect
+		(at 262.89 57.15)
+		(uuid "261814ba-af44-4f16-857c-575f20f38ecb")
+	)
+	(no_connect
 		(at 67.31 148.59)
 		(uuid "269c1762-5b2a-4726-a999-34a7a0caa65c")
 	)
@@ -2530,7 +2534,7 @@
 		)
 		(uuid "1ef5d5a8-eb1c-4446-8a19-0a021ff632ac")
 	)
-	(label "AIL_PWR"
+	(label "VIL_PWR"
 		(at 210.82 59.69 0)
 		(effects
 			(font
@@ -2650,7 +2654,7 @@
 		)
 		(uuid "53c4c4fe-8dae-4403-83cc-456b2ea4be20")
 	)
-	(label "TS_HV+"
+	(label "TS_HV+_Fused"
 		(at 210.82 52.07 0)
 		(effects
 			(font
@@ -2880,7 +2884,7 @@
 		)
 		(uuid "938c58dd-3b72-4df9-8783-577a1999cece")
 	)
-	(label "AIL_GND"
+	(label "VIL_GND"
 		(at 210.82 62.23 0)
 		(effects
 			(font
@@ -2980,7 +2984,7 @@
 		)
 		(uuid "b380a193-1af4-4bbf-bfc8-738b5db9a15b")
 	)
-	(label "AIL_PWR"
+	(label "VIL_PWR"
 		(at 262.89 77.47 180)
 		(effects
 			(font
@@ -3090,7 +3094,7 @@
 		)
 		(uuid "eda2bd40-b9cc-4377-bad5-be8c8306da73")
 	)
-	(label "AIL_GND"
+	(label "VIL_GND"
 		(at 262.89 80.01 180)
 		(effects
 			(font
@@ -3129,16 +3133,6 @@
 			(justify right bottom)
 		)
 		(uuid "f4ee40b4-d5ee-49f0-a1ae-070ed2d578af")
-	)
-	(label "TS_HV-"
-		(at 262.89 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f5df7093-710e-4bbc-a3e9-8c38bb7338b7")
 	)
 	(label "CANL"
 		(at 25.4 86.36 0)
@@ -3180,7 +3174,7 @@
 		)
 		(uuid "fc9d8bd8-4521-4007-9b4b-cb41f652c779")
 	)
-	(label "TS_HV-"
+	(label "TS_HV-_Fused"
 		(at 210.82 54.61 0)
 		(effects
 			(font
@@ -4818,7 +4812,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2ac825ce-e410-484f-b5c4-a7fb7612706a")
-		(property "Sheetname" "Accumulator Indicator Light"
+		(property "Sheetname" "Voltage Indicator Light"
 			(at 184.15 48.8184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4829,7 +4823,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Accumulator Indicator Light.kicad_sch"
+		(property "Sheetfile" "Voltage Indicator Light.kicad_sch"
 			(at 184.15 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4840,29 +4834,9 @@
 				(justify left top)
 			)
 		)
-		(pin "AIL_Indicator_GND" output
-			(at 210.82 62.23 0)
-			(uuid "0a3869e2-5d50-4638-8ec5-5265ecf9c16c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "AIL_Indicator_V_{dd}" output
-			(at 210.82 59.69 0)
-			(uuid "0cf3d825-24a1-46a0-a52e-c4d560c005e2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "TS_AIL_GND_IN" input
+		(pin "TS_VIL_GND_IN" input
 			(at 210.82 54.61 0)
-			(uuid "4d00ac11-9964-435b-bf69-351338a8e1ba")
+			(uuid "aa598276-0f39-45c4-9140-4479bef904b0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4870,9 +4844,29 @@
 				(justify right)
 			)
 		)
-		(pin "TS_AIL_HV+" input
+		(pin "TS_VIL_HV+" input
 			(at 210.82 52.07 0)
-			(uuid "6c05d78d-06b6-4ed4-9ccd-a6d58950c33a")
+			(uuid "8a522775-9278-4790-99da-6b8ff665f676")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VIL_Indicator_GND" output
+			(at 210.82 62.23 0)
+			(uuid "a2727c4f-fa6a-4e6b-b3aa-dd8eff33aded")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VIL_Indicator_V_{dd}" output
+			(at 210.82 59.69 0)
+			(uuid "59c3b78f-d8b2-4c2d-83aa-168d0689945a")
 			(effects
 				(font
 					(size 1.27 1.27)
