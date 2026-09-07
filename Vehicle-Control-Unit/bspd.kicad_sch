@@ -325,17 +325,6 @@
 		)
 		(uuid "d6793f2a-2bd0-4470-8f8e-67f7a4deb196")
 	)
-	(hierarchical_label "BSE1_Filtered"
-		(shape input)
-		(at 76.2 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0d9dbe0d-f914-49c4-8d7a-10d4b2007d3b")
-	)
 	(hierarchical_label "combined_condition_mcu"
 		(shape output)
 		(at 217.17 67.31 0)
@@ -346,6 +335,17 @@
 			(justify left)
 		)
 		(uuid "0e6f4eb5-a06d-4db6-8d78-11b41e0aeaa4")
+	)
+	(hierarchical_label "motor_disconnect"
+		(shape output)
+		(at 62.23 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11d30a9d-4e94-4abb-96c4-0331987e7530")
 	)
 	(hierarchical_label "motor_power_raw"
 		(shape input)
@@ -390,6 +390,39 @@
 			(justify left)
 		)
 		(uuid "50ffe5d9-00ab-48ed-9591-1600a924a881")
+	)
+	(hierarchical_label "motor_disconnect_raw"
+		(shape input)
+		(at 62.23 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "539d40d4-e149-491d-adc4-b3432afa3445")
+	)
+	(hierarchical_label "BSE2_Filtered"
+		(shape input)
+		(at 76.2 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "609f76c8-9429-4973-9918-f02124234273")
+	)
+	(hierarchical_label "BSE1_Filtered"
+		(shape input)
+		(at 76.2 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6251317c-bf55-4d43-9233-63a0be19fbc3")
 	)
 	(hierarchical_label "Shutdown_legIn"
 		(shape input)
@@ -445,17 +478,6 @@
 			(justify left)
 		)
 		(uuid "9f55d20a-4595-470a-a9b9-dcdbb26cdc71")
-	)
-	(hierarchical_label "BSE2_Filtered"
-		(shape input)
-		(at 76.2 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c51ca57f-61fe-46e4-81e3-2686f7795461")
 	)
 	(hierarchical_label "linelock_out"
 		(shape output)
@@ -833,6 +855,26 @@
 		(pin "motor_power" output
 			(at 62.23 100.33 0)
 			(uuid "ef88b795-0620-4fb4-8fee-ea7a9e8488b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "motor_disconnect_raw" input
+			(at 62.23 104.14 0)
+			(uuid "52e89bbe-7f6f-4f50-ad3c-286102335a84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "motor_disconnect" output
+			(at 62.23 107.95 0)
+			(uuid "800d59bd-ca56-4c15-88d6-475e4e7a47a9")
 			(effects
 				(font
 					(size 1.27 1.27)

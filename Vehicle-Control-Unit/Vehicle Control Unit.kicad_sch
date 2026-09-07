@@ -481,6 +481,16 @@
 		)
 		(uuid "0dff0a05-9a33-47d1-a9e8-d8f460d8a679")
 	)
+	(label "motor_disconnect_raw"
+		(at 259.08 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e46e7f4-7a77-4728-a6c8-94f045d5ed6a")
+	)
 	(label "Hard_braking_mcu"
 		(at 35.56 87.63 180)
 		(effects
@@ -1091,6 +1101,16 @@
 		)
 		(uuid "902acc41-2730-4289-9d14-321acaa8abe3")
 	)
+	(label "motor_disconnect"
+		(at 82.55 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91cbbb56-5a57-4e36-a754-e6f5ce0b9352")
+	)
 	(label "Shutdown_Out"
 		(at 85.09 177.8 0)
 		(effects
@@ -1311,7 +1331,7 @@
 		)
 		(uuid "c6fb3d82-3c5a-4344-914f-ccc7d8d51362")
 	)
-	(label "motor_disconnect"
+	(label "motor_disconnect_raw"
 		(at 34.29 156.21 180)
 		(effects
 			(font
@@ -1352,14 +1372,14 @@
 		(uuid "cd2bf40f-5041-4b62-b925-b9ae41bcf7b5")
 	)
 	(label "motor_disconnect"
-		(at 82.55 91.44 0)
+		(at 259.08 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "cf1a1acc-eed8-48d7-b3d0-2bcb82cfc4b6")
+		(uuid "d19dd01c-7ce6-4505-91e6-e1143d2d8930")
 	)
 	(label "BSE1_Raw"
 		(at 135.89 27.94 180)
@@ -2859,6 +2879,26 @@
 		(pin "BSE2_Filtered" input
 			(at 259.08 124.46 0)
 			(uuid "c8277488-39e6-4105-8b5e-77b6a8c13c6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "motor_disconnect" output
+			(at 259.08 128.27 0)
+			(uuid "d07a3384-b1ab-436d-8339-22c00bd010c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "motor_disconnect_raw" input
+			(at 259.08 132.08 0)
+			(uuid "69fc16f7-e9d4-49b2-a36c-cf3bffb1df51")
 			(effects
 				(font
 					(size 1.27 1.27)

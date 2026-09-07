@@ -128,158 +128,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Fuse"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Fuse"
-				(at -1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Fuse"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "fuse"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*Fuse*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Fuse_0_1"
-				(rectangle
-					(start -0.762 -2.54)
-					(end 0.762 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Fuse_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1448,7 +1296,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "lhre_power:Fuse_500mA"
+		(symbol "lhre_power:Fuse_50mA"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1470,7 +1318,7 @@
 					)
 				)
 			)
-			(property "Value" "500m"
+			(property "Value" "50m"
 				(at -1.905 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1513,7 +1361,7 @@
 					)
 				)
 			)
-			(property "Mouser #" "652-SF-0603F050-2"
+			(property "JLCPCB #" "C70046"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1524,7 +1372,7 @@
 					)
 				)
 			)
-			(property "JLCPCB #" "C3163705"
+			(property "Mouser #" "504-PTS060315V005"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1557,7 +1405,7 @@
 					)
 				)
 			)
-			(symbol "Fuse_500mA_0_1"
+			(symbol "Fuse_50mA_0_1"
 				(rectangle
 					(start -0.762 -2.54)
 					(end 0.762 2.54)
@@ -1582,7 +1430,7 @@
 					)
 				)
 			)
-			(symbol "Fuse_500mA_1_1"
+			(symbol "Fuse_50mA_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -3179,7 +3027,7 @@
 		)
 	)
 	(symbol
-		(lib_id "lhre_power:Fuse_500mA")
+		(lib_id "lhre_power:Fuse_50mA")
 		(at 36.83 33.02 90)
 		(unit 1)
 		(body_style 1)
@@ -3200,7 +3048,7 @@
 				)
 			)
 		)
-		(property "Value" "500m"
+		(property "Value" "50m"
 			(at 36.83 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3243,7 +3091,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "652-SF-0603F050-2"
+		(property "Mouser #" "504-PTS060315V005"
 			(at 36.83 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3254,7 +3102,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C3163705"
+		(property "JLCPCB #" "C70046"
 			(at 36.83 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -5672,7 +5520,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Fuse")
+		(lib_id "lhre_power:Fuse_50mA")
 		(at 36.83 72.39 90)
 		(unit 1)
 		(body_style 1)
@@ -5693,7 +5541,7 @@
 				)
 			)
 		)
-		(property "Value" "500m"
+		(property "Value" "50m"
 			(at 36.83 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5736,8 +5584,8 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C3163705"
-			(at 36.83 72.39 90)
+		(property "JLCPCB #" "C70046"
+			(at 36.83 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5747,8 +5595,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "652-SF-0603F050-2"
-			(at 36.83 72.39 90)
+		(property "Mouser #" "504-PTS060315V005"
+			(at 36.83 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
