@@ -641,6 +641,16 @@
 		)
 		(uuid "25e1dd02-6b01-4701-b2b1-fae5c0d306e7")
 	)
+	(label "motor_power_filtered"
+		(at 82.55 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2603b3af-4c7c-494e-a0f1-5382d5c99685")
+	)
 	(label "Shutdown_In"
 		(at 259.08 114.3 0)
 		(effects
@@ -720,6 +730,16 @@
 			(justify right bottom)
 		)
 		(uuid "34dc4577-715c-45e8-aab7-947f06f20eff")
+	)
+	(label "motor_power_filtered"
+		(at 259.08 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "358a8c7f-e6a6-4df6-9d3b-280acb128d45")
 	)
 	(label "BSE1_Filtered"
 		(at 259.08 99.06 0)
@@ -1430,16 +1450,6 @@
 			(justify right bottom)
 		)
 		(uuid "e0768482-663d-4899-ace1-c1a651497118")
-	)
-	(label "motor_power_raw"
-		(at 82.55 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e14912c1-cda4-4256-a15f-e5572050c58e")
 	)
 	(label "Shutdown_out_S"
 		(at 144.78 102.87 180)
@@ -2899,6 +2909,16 @@
 		(pin "motor_disconnect_raw" input
 			(at 259.08 132.08 0)
 			(uuid "69fc16f7-e9d4-49b2-a36c-cf3bffb1df51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "motor_power" output
+			(at 259.08 135.89 0)
+			(uuid "1edb04b3-2ec4-4078-b54c-331d164b2660")
 			(effects
 				(font
 					(size 1.27 1.27)
