@@ -128,6 +128,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1076,6 +1231,193 @@
 					(at 15.24 0 180)
 					(length 2.54)
 					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lhre_passives:FerriteBead"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FerriteBead"
+				(at 3.81 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/datasheet/3/76/2/QNFA9160.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB #" "C1002"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "81-BLM18KN601EH1D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_0_1"
+				(polyline
+					(pts
+						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.2192)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2580,22 +2922,17 @@
 		)
 		(uuid "b7183801-1ef4-491f-8e97-1e95f51dc8ad")
 	)
-	(text "Analog Budget: ~150 to 300 mA\n"
-		(exclude_from_sim no)
-		(at 97.79 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-		)
-		(uuid "c694fe7b-9c0b-4497-bdfd-ec281f930ab1")
-	)
 	(junction
 		(at 30.48 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "392f4ef9-9f60-412c-bb47-9d46c2a780f7")
+	)
+	(junction
+		(at 154.94 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "48549e04-6480-4617-b25e-585110eaa6ba")
 	)
 	(junction
 		(at 118.11 101.6)
@@ -2610,16 +2947,10 @@
 		(uuid "4f3bbccd-4430-449b-a8ac-e703b56d96d2")
 	)
 	(junction
-		(at 124.46 142.24)
+		(at 138.43 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5a07c45a-53bd-4559-9f1c-f339ee096857")
-	)
-	(junction
-		(at 124.46 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6096f305-5f9c-4424-a322-fee43ee482d1")
+		(uuid "5f94a0e9-0d63-4613-b1cf-b33681ae12e6")
 	)
 	(junction
 		(at 25.4 86.36)
@@ -2628,16 +2959,16 @@
 		(uuid "73fe386c-2710-44a7-bf25-1ede34ab527d")
 	)
 	(junction
-		(at 119.126 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c73e8a7b-3d0b-4900-9040-bc1df558ebd9")
-	)
-	(junction
 		(at 67.31 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9015929-f555-48e7-abd1-e8af0fb22072")
+	)
+	(junction
+		(at 124.46 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb48102e-0fde-4939-ac05-ec41945d7060")
 	)
 	(junction
 		(at 66.04 119.38)
@@ -2650,6 +2981,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e3ee649d-670c-4aee-8fc6-b97e1b149432")
+	)
+	(junction
+		(at 138.43 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef1eb29c-6f78-4da2-aa7b-b43131da1a97")
 	)
 	(no_connect
 		(at 76.2 69.85)
@@ -2667,13 +3004,23 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 137.16) (xy 124.46 142.24)
+			(xy 124.46 142.24) (xy 138.43 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0db9baac-77e0-4cd2-94df-683b201f8f4c")
+		(uuid "0b076fdf-5057-4754-8af3-9bef69be8ffc")
+	)
+	(wire
+		(pts
+			(xy 138.43 139.7) (xy 138.43 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b951c67-b2b1-494e-9655-be1f9ea0947c")
 	)
 	(wire
 		(pts
@@ -2707,13 +3054,33 @@
 	)
 	(wire
 		(pts
-			(xy 119.126 142.24) (xy 124.46 142.24)
+			(xy 124.46 152.4) (xy 124.46 167.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43f746bb-d087-4ace-b2ee-6ac6a7d2c162")
+		(uuid "3445c579-5cfe-49c9-9a29-1483b13a2386")
+	)
+	(wire
+		(pts
+			(xy 138.43 167.64) (xy 138.43 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "469bc08b-6c49-4603-a645-d36a58d5f941")
+	)
+	(wire
+		(pts
+			(xy 138.43 142.24) (xy 154.94 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "522017c7-a669-4cba-8b93-a9aac75e4ec7")
 	)
 	(wire
 		(pts
@@ -2737,6 +3104,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 142.24) (xy 154.94 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57ae402f-0e44-4c7e-87e3-68be0b70cedf")
+	)
+	(wire
+		(pts
 			(xy 114.3 62.23) (xy 114.3 63.5)
 		)
 		(stroke
@@ -2757,13 +3134,13 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 134.62) (xy 124.46 137.16)
+			(xy 124.46 167.64) (xy 138.43 167.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6c2f2909-319b-40b5-9981-e8d1a825ee65")
+		(uuid "68de4a10-2de0-4cbf-9ec6-cf7c5dd49291")
 	)
 	(wire
 		(pts
@@ -2777,13 +3154,13 @@
 	)
 	(wire
 		(pts
-			(xy 119.126 142.24) (xy 119.126 142.748)
+			(xy 124.46 142.24) (xy 124.46 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "70fcf0c9-f67d-4acd-a66f-8b37907babe1")
+		(uuid "788b7f61-200f-41b8-8c7d-42f79cb6ac26")
 	)
 	(wire
 		(pts
@@ -2837,6 +3214,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 167.64) (xy 138.43 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b4591fb-9037-4264-baa1-deab4925aea6")
+	)
+	(wire
+		(pts
 			(xy 101.6 101.6) (xy 110.49 101.6)
 		)
 		(stroke
@@ -2857,6 +3244,26 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 152.4) (xy 138.43 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9349a396-ba2b-4b38-8879-594572c2db16")
+	)
+	(wire
+		(pts
+			(xy 119.38 142.24) (xy 124.46 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "983ef178-cb7f-4a02-868c-21928a000467")
+	)
+	(wire
+		(pts
 			(xy 43.18 161.29) (xy 48.26 161.29)
 		)
 		(stroke
@@ -2864,16 +3271,6 @@
 			(type default)
 		)
 		(uuid "9cb2989e-28ed-4c76-9121-1417ae48ce60")
-	)
-	(wire
-		(pts
-			(xy 127 134.62) (xy 124.46 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e6b700b-90a2-41c3-9730-1f79dbd5f6e2")
 	)
 	(wire
 		(pts
@@ -2897,16 +3294,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 137.16) (xy 124.46 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbe171b1-b633-4153-96a5-ff9db56277db")
-	)
-	(wire
-		(pts
 			(xy 55.88 161.29) (xy 60.96 161.29)
 		)
 		(stroke
@@ -2917,13 +3304,23 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 142.24) (xy 119.126 142.24)
+			(xy 154.94 142.24) (xy 163.83 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dd8229e6-0e7a-45db-9c2f-8a20e8a7599d")
+		(uuid "c239bcfd-7b6c-459f-9dfc-86439b2c5d8e")
+	)
+	(wire
+		(pts
+			(xy 107.95 142.24) (xy 111.76 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dac5af12-fa92-4a0f-ada8-454ea01e59b3")
 	)
 	(wire
 		(pts
@@ -2937,6 +3334,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 142.24) (xy 138.43 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f305a5ca-616f-4cb4-9f9b-eac2f5e20998")
+	)
+	(wire
+		(pts
 			(xy 41.91 67.31) (xy 43.18 67.31)
 		)
 		(stroke
@@ -2944,6 +3351,16 @@
 			(type default)
 		)
 		(uuid "f40a10d4-f994-4bed-9ec0-224d5b240e8c")
+	)
+	(wire
+		(pts
+			(xy 154.94 165.1) (xy 154.94 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7d23e5c-cdf5-4eb4-8c1d-a099e0a4f0e3")
 	)
 	(label "+3V3_Unfused"
 		(at 91.44 101.6 180)
@@ -2964,17 +3381,6 @@
 			(justify left bottom)
 		)
 		(uuid "1fef95d1-ceb5-4c18-8962-3d0e62b063fd")
-	)
-	(label "5V_An"
-		(at 127 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left bottom)
-		)
-		(uuid "38b9340d-11c9-4b41-8146-318b7681a4f9")
 	)
 	(label "+5V_Unfused"
 		(at 43.18 64.77 180)
@@ -3029,7 +3435,7 @@
 	)
 	(hierarchical_label "5V_AN"
 		(shape output)
-		(at 127 137.16 0)
+		(at 163.83 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3814,7 +4220,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30080933-b179-4ea9-a52e-67f4936c023e")
-		(property "Reference" "R0603WAF0000T5E"
+		(property "Reference" "R0603WAF0000T5E1"
 			(at 52.07 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3887,7 +4293,7 @@
 		(instances
 			(project "UprightSensorModule"
 				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff/97b62ad1-7057-43fe-9649-21da870622c9"
-					(reference "R0603WAF0000T5E")
+					(reference "R0603WAF0000T5E1")
 					(unit 1)
 				)
 			)
@@ -3973,7 +4379,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 124.46 142.24 270)
+		(at 138.43 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3984,7 +4390,7 @@
 		(fields_autoplaced yes)
 		(uuid "44d7b02d-a276-4fe1-a9ad-6bc5feb92140")
 		(property "Reference" "TP6"
-			(at 129.54 140.9699 90)
+			(at 140.97 135.1279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3995,7 +4401,7 @@
 			)
 		)
 		(property "Value" "+5V_AN"
-			(at 129.54 143.5099 90)
+			(at 140.97 137.6679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4006,7 +4412,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm"
-			(at 124.46 147.32 0)
+			(at 143.51 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4017,7 +4423,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 147.32 0)
+			(at 143.51 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4028,7 +4434,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 124.46 142.24 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4039,7 +4445,7 @@
 			)
 		)
 		(property "Mouser Link" "N/A"
-			(at 124.46 142.24 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4050,7 +4456,7 @@
 			)
 		)
 		(property "Mouser #" ""
-			(at 124.46 142.24 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4061,7 +4467,7 @@
 			)
 		)
 		(property "JLCPCB #" ""
-			(at 124.46 142.24 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4072,7 +4478,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 124.46 142.24 90)
+			(at 138.43 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4083,7 +4489,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 124.46 142.24 90)
+			(at 138.43 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4094,7 +4500,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 124.46 142.24 90)
+			(at 138.43 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4105,7 +4511,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 124.46 142.24 90)
+			(at 138.43 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4116,7 +4522,7 @@
 			)
 		)
 		(property "Purchase-URL" ""
-			(at 124.46 142.24 90)
+			(at 138.43 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4127,7 +4533,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 124.46 142.24 90)
+			(at 138.43 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4818,6 +5224,121 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 138.43 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67bba90f-657e-4bf5-9245-cae6a8ac4fa7")
+		(property "Reference" "C6"
+			(at 142.24 147.3199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 142.24 149.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 139.3952 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 138.43 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 138.43 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 138.43 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C14663"
+			(at 138.43 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3d077229-96b1-4bec-9918-8ed838fd6bc9")
+		)
+		(pin "1"
+			(uuid "33a8510c-0b29-4fb0-9d59-16be3c24499d")
+		)
+		(instances
+			(project "UprightSensorModule"
+				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff/97b62ad1-7057-43fe-9649-21da870622c9"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "lhre_power:Fuse_1A")
 		(at 45.72 119.38 90)
 		(unit 1)
@@ -5380,6 +5901,143 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:C_4.7u")
+		(at 124.46 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93dd8a1a-eaaf-41f7-ab64-3df709ef85fa")
+		(property "Reference" "C35"
+			(at 128.27 147.3199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 128.27 149.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 125.4252 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 124.46 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C513768"
+			(at 124.46 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "187-CL31A475KBHNNNE"
+			(at 124.46 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 124.46 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 124.46 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 124.46 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d2b06fe-2c12-417b-bd60-20de2690eb45")
+		)
+		(pin "2"
+			(uuid "9f0886b1-277f-4f3c-a228-7cdca1259670")
+		)
+		(instances
+			(project "UprightSensorModule"
+				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff/97b62ad1-7057-43fe-9649-21da870622c9"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:C_4.7u")
 		(at 67.31 92.71 0)
 		(unit 1)
 		(body_style 1)
@@ -5517,7 +6175,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.126 163.068 0)
+		(at 138.43 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5528,7 +6186,7 @@
 		(fields_autoplaced yes)
 		(uuid "968c3c45-115d-492f-b605-0b662b41f01c")
 		(property "Reference" "#PWR0156"
-			(at 119.126 169.418 0)
+			(at 138.43 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5539,7 +6197,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.126 168.148 0)
+			(at 138.43 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5549,7 +6207,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.126 163.068 0)
+			(at 138.43 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5560,7 +6218,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.126 163.068 0)
+			(at 138.43 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5571,7 +6229,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.126 163.068 0)
+			(at 138.43 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5744,6 +6402,141 @@
 			(project "UprightSensorModule"
 				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff/97b62ad1-7057-43fe-9649-21da870622c9"
 					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:FerriteBead")
+		(at 115.57 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8e36486-3cc3-4708-8fc2-7ac85ef2e74f")
+		(property "Reference" "FB3"
+			(at 115.5192 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FerriteBead"
+			(at 115.5192 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 115.57 144.018 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/76/2/QNFA9160.pdf"
+			(at 115.57 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite bead"
+			(at 115.57 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C1002"
+			(at 115.57 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "81-BLM18KN601EH1D"
+			(at 115.57 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 115.57 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 115.57 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 115.57 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "68a61ee4-158e-44af-8d62-8c20051a534d")
+		)
+		(pin "1"
+			(uuid "9867af1f-b6c2-4b11-bf58-d9cb8ea928b4")
+		)
+		(instances
+			(project "UprightSensorModule"
+				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff/97b62ad1-7057-43fe-9649-21da870622c9"
+					(reference "FB3")
 					(unit 1)
 				)
 			)
@@ -6184,7 +6977,7 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:UDD32C05L01")
-		(at 119.126 142.748 270)
+		(at 154.94 144.78 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6195,7 +6988,7 @@
 		(fields_autoplaced yes)
 		(uuid "e4f03947-d656-441b-9360-58be355a25ef")
 		(property "Reference" "D42"
-			(at 122.936 151.6379 90)
+			(at 158.75 153.6699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6206,7 +6999,7 @@
 			)
 		)
 		(property "Value" "UDD32C05L01"
-			(at 122.936 154.1779 90)
+			(at 158.75 156.2099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6217,7 +7010,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 25.476 155.448 0)
+			(at 61.29 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6229,7 +7022,7 @@
 			)
 		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/2/UDD32C05L01.pdf"
-			(at -74.524 155.448 0)
+			(at -38.71 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6241,7 +7034,7 @@
 			)
 		)
 		(property "Description" "YAGEO - UDD32C05L01 - ESD Protection Device, 18.3 V, SOD-323, 2 Pins, 5 V"
-			(at 119.126 142.748 0)
+			(at 154.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6252,7 +7045,7 @@
 			)
 		)
 		(property "JLCPCB #" "C78440 "
-			(at 119.126 142.748 0)
+			(at 154.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6263,7 +7056,7 @@
 			)
 		)
 		(property "Mouser #" "603-UDD32C05L01"
-			(at 119.126 142.748 0)
+			(at 154.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
