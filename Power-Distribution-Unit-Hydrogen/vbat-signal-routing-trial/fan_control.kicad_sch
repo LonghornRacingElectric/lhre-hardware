@@ -1,0 +1,407 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid "e80c2d3c-58f2-4a57-a8fe-c076cc3fb732") (paper "A3") (lib_symbols (symbol "Transistor_BJT:Q_NPN_BEC"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NPN_BEC"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, base/emitter/collector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905) (xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.27 0)
+				(radius 2.8194)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(symbol (lib_id "Transistor_BJT:Q_NPN_BEC") (at 139.7 64.77 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e7fd2c7d-bb65-458a-9861-8f19d0608989") (property "Reference" "Q110" (at 152.39999999999998 64.77 0) (effects (font (size 1 1)) (justify left)))(property "Value" "MMBT3904LT1G" (at 152.39999999999998 67.31 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 152.39999999999998 69.85 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C81464" (at 152.39999999999998 72.39 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "be67929a-6523-4fe5-a430-6a3ccd8ba600"))(pin "2" (uuid "9a53c60a-95ff-4944-b4b9-f533370a9ee5"))(pin "3" (uuid "1dae19b4-8dc4-4988-b940-7b1b8bd1ad33"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/e80c2d3c-58f2-4a57-a8fe-c076cc3fb732" (reference "Q110") (unit 1)))))
+(wire (pts (xy 134.62 64.77) (xy 129.54 64.77)) (stroke (width 0) (type default)) (uuid "d96352f7-6a44-4848-8f98-82113118f6e5"))
+(global_label "BATT_FAN_PWM_BASE" (shape input) (at 129.54 64.77 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "94433d02-6d96-4781-8f4d-dd062979fba3"))
+(wire (pts (xy 142.24 69.85) (xy 142.24 74.93)) (stroke (width 0) (type default)) (uuid "bf659f16-3026-4af0-9239-46f1f85e38ed"))
+(global_label "GND" (shape input) (at 142.24 74.93 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4f467b71-58dd-4adc-a8b3-8e0df5c01ead"))
+(wire (pts (xy 142.24 59.69) (xy 142.24 54.61)) (stroke (width 0) (type default)) (uuid "c659dbd3-30c5-4e0e-87a1-cf43ce608de8"))
+(global_label "BATT_FAN_PWM_OUT" (shape input) (at 142.24 54.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0d913bb8-dc33-40cf-83cd-f6b918a8afff"))
+(symbol (lib_id "Device:R") (at 74.93 64.77 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8c626feb-6b9f-49b9-b45d-09697e361c37") (property "Reference" "R450" (at 87.63000000000001 64.77 0) (effects (font (size 1 1)) (justify left)))(property "Value" "2.2k" (at 87.63000000000001 67.31 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 87.63000000000001 69.85 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C4190" (at 87.63000000000001 72.39 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "b4f56d1e-1484-442c-a8c4-881df0753de5"))(pin "2" (uuid "1aa3d90b-4f71-431a-ab06-667230e1e04c"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/e80c2d3c-58f2-4a57-a8fe-c076cc3fb732" (reference "R450") (unit 1)))))
+(wire (pts (xy 74.93 60.96) (xy 74.93 55.88)) (stroke (width 0) (type default)) (uuid "093b7cce-4ef2-4e78-bae0-dfc15a461f52"))
+(global_label "BATT_FAN_PWM_MCU" (shape input) (at 74.93 55.88 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "67baccff-e3a8-4d0a-b20a-d83c91650c0f"))
+(wire (pts (xy 74.93 68.58) (xy 74.93 73.66)) (stroke (width 0) (type default)) (uuid "d183b02a-8142-47c6-9a41-574ddf4d021e"))
+(global_label "BATT_FAN_PWM_BASE" (shape input) (at 74.93 73.66 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e19702dd-fea3-491c-90ac-87a363f44a0f"))
+(symbol (lib_id "Device:R") (at 204.47 64.77 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "78477953-b6c4-4dbf-a057-0b1749c5e85e") (property "Reference" "R451" (at 217.17 64.77 0) (effects (font (size 1 1)) (justify left)))(property "Value" "100k" (at 217.17 67.31 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 217.17 69.85 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C25803" (at 217.17 72.39 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "bdce8643-54d3-4811-8255-36f44d8d11dc"))(pin "2" (uuid "a893ef55-4944-4820-ad7c-73e67ecefc74"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/e80c2d3c-58f2-4a57-a8fe-c076cc3fb732" (reference "R451") (unit 1)))))
+(wire (pts (xy 204.47 60.96) (xy 204.47 55.88)) (stroke (width 0) (type default)) (uuid "8b0ce832-7b8a-4e91-8ddc-59078bf8d55d"))
+(global_label "BATT_FAN_PWM_BASE" (shape input) (at 204.47 55.88 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e1bd0ba3-c30c-407a-a0e3-b9350127c804"))
+(wire (pts (xy 204.47 68.58) (xy 204.47 73.66)) (stroke (width 0) (type default)) (uuid "f2ff75a9-d825-4f15-baed-c880bc873d05"))
+(global_label "GND" (shape input) (at 204.47 73.66 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0a8ad774-abb7-4a43-9c85-183ffc6796ef"))
+(text "BATT_FAN PWM / OPEN COLLECTOR / 25 kHz\nMCU high pulls fan command LOW; invert timer polarity in firmware.\nMCU reset/high impedance releases command for full-speed request.\nFan supplies its own PWM pull-up; never drive this net push-pull." (at 25 105 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "012b3b06-d1d4-4eff-a824-d7ffadacf31b"))
+(symbol (lib_id "Transistor_BJT:Q_NPN_BEC") (at 139.7 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "771ac93b-d026-402e-8ecd-6db270756a8f") (property "Reference" "Q111" (at 152.39999999999998 165.1 0) (effects (font (size 1 1)) (justify left)))(property "Value" "MMBT3904LT1G" (at 152.39999999999998 167.64 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 152.39999999999998 170.18 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C81464" (at 152.39999999999998 172.72 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "5339ae31-040b-4758-8df8-d8f2dacb59b3"))(pin "2" (uuid "5e04f958-2229-412d-b265-c79a88d98f9c"))(pin "3" (uuid "20fbad56-65ce-4ef9-941b-a73fc6974722"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/e80c2d3c-58f2-4a57-a8fe-c076cc3fb732" (reference "Q111") (unit 1)))))
+(wire (pts (xy 134.62 165.1) (xy 129.54 165.1)) (stroke (width 0) (type default)) (uuid "4a01701d-b584-4b77-9f6c-442795f43525"))
+(global_label "RAD_FAN_PWM_BASE" (shape input) (at 129.54 165.1 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "35251d03-248c-4d89-9d28-75bd536bf081"))
+(wire (pts (xy 142.24 170.18) (xy 142.24 175.26)) (stroke (width 0) (type default)) (uuid "b8e53abf-95be-4849-9d8a-30b55704413c"))
+(global_label "GND" (shape input) (at 142.24 175.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "d136c87e-ab9a-42ea-9d59-424f8a482302"))
+(wire (pts (xy 142.24 160.02) (xy 142.24 154.94)) (stroke (width 0) (type default)) (uuid "19a8daa6-998a-4a0c-bcc0-24175b3ae467"))
+(global_label "RAD_FAN_PWM_OUT" (shape input) (at 142.24 154.94 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "97ee08ba-18d3-4c53-b90a-647817483952"))
+(symbol (lib_id "Device:R") (at 74.93 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d24175f3-16cd-47e4-9115-72527e973062") (property "Reference" "R452" (at 87.63000000000001 165.1 0) (effects (font (size 1 1)) (justify left)))(property "Value" "2.2k" (at 87.63000000000001 167.64 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 87.63000000000001 170.18 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C4190" (at 87.63000000000001 172.72 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "bd3b0c09-3eba-47d4-8db7-36b72ac7acee"))(pin "2" (uuid "3b8e90a5-6c4e-4de1-b118-d5f88c36d103"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/e80c2d3c-58f2-4a57-a8fe-c076cc3fb732" (reference "R452") (unit 1)))))
+(wire (pts (xy 74.93 161.29) (xy 74.93 156.21)) (stroke (width 0) (type default)) (uuid "0b9bc685-e764-45b9-a84e-e7d59f06cc57"))
+(global_label "RAD_FAN_PWM_MCU" (shape input) (at 74.93 156.21 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "18bbab95-c271-4e69-aebd-ad4a83fc2602"))
+(wire (pts (xy 74.93 168.91) (xy 74.93 173.99)) (stroke (width 0) (type default)) (uuid "a8a1a16a-01f6-4ff6-a845-e4ce05d3e06a"))
+(global_label "RAD_FAN_PWM_BASE" (shape input) (at 74.93 173.99 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "c8a24099-22cc-477a-92ff-bdf42d1343d1"))
+(symbol (lib_id "Device:R") (at 204.47 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "964a5654-8567-48aa-9a11-e39e0131b850") (property "Reference" "R453" (at 217.17 165.1 0) (effects (font (size 1 1)) (justify left)))(property "Value" "100k" (at 217.17 167.64 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 217.17 170.18 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C25803" (at 217.17 172.72 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "5c89c29b-4708-4e88-a0e8-e09417c3e00b"))(pin "2" (uuid "1b0ea45a-864d-4446-9a5a-da52c1a5f0b1"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/e80c2d3c-58f2-4a57-a8fe-c076cc3fb732" (reference "R453") (unit 1)))))
+(wire (pts (xy 204.47 161.29) (xy 204.47 156.21)) (stroke (width 0) (type default)) (uuid "efc2ec43-cc67-48af-93e0-d78b536fc9f7"))
+(global_label "RAD_FAN_PWM_BASE" (shape input) (at 204.47 156.21 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "47e67d8c-f09f-42a4-9227-6d8135d5a91a"))
+(wire (pts (xy 204.47 168.91) (xy 204.47 173.99)) (stroke (width 0) (type default)) (uuid "040ed632-ea36-4ac7-b41e-f38f9dc1f51a"))
+(global_label "GND" (shape input) (at 204.47 173.99 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e33a7052-ab26-4335-8e5b-c46fc63683b0"))
+(text "RAD_FAN PWM / OPEN COLLECTOR / 25 kHz\nMCU high pulls fan command LOW; invert timer polarity in firmware.\nMCU reset/high impedance releases command for full-speed request.\nFan supplies its own PWM pull-up; never drive this net push-pull." (at 25 205 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ca27313c-efb1-46eb-8f3b-6caa41dc3df3"))
+(text "Battery banks 1 and 2 share PWM command but retain separate power enables.\nTach signals remain separate; never parallel tach outputs.\n2.2k base resistor gives approximately 1 mA drive; design sink budget 10 mA.\nConfirm total fan PWM pull-up current and cable waveform at bring-up." (at 25 250 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d2cff825-29fc-4aac-9efa-445ec21b5830"))
+)

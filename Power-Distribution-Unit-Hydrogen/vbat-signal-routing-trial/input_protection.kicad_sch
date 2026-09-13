@@ -1,0 +1,1370 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid "d4153ff7-fdb0-4f2e-8578-ef2b8897e206") (paper "A3") (lib_symbols (symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "pdu_input:LM74700"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -9.525 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM74700"
+			(at 7.62 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at -9.525 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/LM74700-Q1"
+			(at -9.525 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low Iq reverse battery protection ideal diode controller, SOT-23-6"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "ideal-diode or-ing"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LM74700_0_1"
+			(rectangle
+				(start -10.16 7.62)
+				(end 10.16 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "LM74700_1_1"
+			(pin passive line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "VCAP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 10.16 270)
+				(length 2.54)
+				(name "CATHODE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 0 10.16 270)
+				(length 2.54)
+				(name "GATE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 10.16 270)
+				(length 2.54)
+				(name "ANODE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "pdu_input:CSD19532Q5B"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CSD19532Q5B"
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, source (pins 1-3)/gate/drain (pin 5), SO-8/SO-8F/SO-8FL/SON-8/PowerPAK-8/TDSON-8/VSON-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "CSD19532Q5B_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "CSD19532Q5B_1_1"
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(hide yes)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(hide yes)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 5.08)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "pdu_input:BatteryConnector"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BatteryConnector"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BatteryConnector_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "pdu_input:Fuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at -1.905 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*Fuse*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Fuse_0_1"
+			(rectangle
+				(start -0.762 -2.54)
+				(end 0.762 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Fuse_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "pdu_input:D_TVS"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_TVS"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode TVS thyrector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_TVS_0_1"
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_TVS_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(symbol (lib_id "pdu_input:BatteryConnector") (at 39.37 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "95bb25f5-947e-4c00-9261-f3992a4a82d7") (property "Reference" "J7" (at 55.37 54.61 0) (effects (font (size 1 1)) (justify left)))(property "Value" "XT90PW-M.G.Y" (at 55.37 56.61 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal" (at 55.37 58.61 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C3040689" (at 55.37 60.61 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "9f9a6f07-4528-403d-8566-f5c217494287"))(pin "2" (uuid "bd44d206-e61a-4e14-94ee-0f02fa72d022"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "J7") (unit 1)))))
+(wire (pts (xy 34.29 54.61) (xy 29.21 54.61)) (stroke (width 0) (type default)) (uuid "69dec751-2c7a-4e60-91bd-bef26213cfb6"))
+(global_label "GND" (shape input) (at 29.21 54.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fe2d4247-cc20-4ae0-a9e4-f30ccb39e630"))
+(wire (pts (xy 34.29 57.15) (xy 29.21 57.15)) (stroke (width 0) (type default)) (uuid "a15150ab-7c21-4f9c-940c-ce9cf3fe6cae"))
+(label "BATTERY_INPUT" (at 29.21 57.15 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6a5c810d-7ebb-41cb-91ae-4b4346234fd4"))
+(symbol (lib_id "pdu_input:Fuse") (at 90.17 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "27df4bfa-7d7e-4d71-bf18-000f3a59a9ed") (property "Reference" "F23" (at 106.17 54.61 0) (effects (font (size 1 1)) (justify left)))(property "Value" "25A MAIN / 3557-2 HOLDER" (at 106.17 56.61 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "pdu_footprints:Keystone_3557-2" (at 106.17 58.61 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C352820" (at 106.17 60.61 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "bb6ee7ba-7048-49c1-81e1-99e5f8235c03"))(pin "2" (uuid "db112254-7d55-4950-90f6-7fddf4d04af7"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "F23") (unit 1)))))
+(wire (pts (xy 90.17 50.8) (xy 90.17 45.72)) (stroke (width 0) (type default)) (uuid "330fe17d-2183-4179-bbb2-66f9a9713fbe"))
+(label "BATTERY_INPUT" (at 90.17 45.72 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b27cd760-501d-417a-8e54-fc26ef72c822"))
+(wire (pts (xy 90.17 58.42) (xy 90.17 63.5)) (stroke (width 0) (type default)) (uuid "824fa3ee-e974-42d0-92fe-dd1897fe2353"))
+(label "INPUT_FUSED" (at 90.17 63.5 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "bc64fd36-a956-4657-96d0-7facd29c26e1"))
+(symbol (lib_id "pdu_input:LM74700") (at 129.54 100.33 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b6c36d66-6a3e-402b-a763-3ec5e95333d3") (property "Reference" "U103" (at 145.54 100.33 0) (effects (font (size 1 1)) (justify left)))(property "Value" "LM74700QDBVRQ1" (at 145.54 102.33 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 145.54 104.33 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C2941042" (at 145.54 106.33 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "8b04cf69-836e-486a-a192-8b9f7e12c03c"))(pin "2" (uuid "e69e29e7-8db7-44d7-b293-3de3f81f09f7"))(pin "3" (uuid "ab5ff566-4db7-45bf-b81c-65fac8f4f7a2"))(pin "4" (uuid "d440fc1e-65a4-4aca-8e6e-3d12fe4699fd"))(pin "5" (uuid "da0f5ade-2000-44a5-b399-79bd1567f389"))(pin "6" (uuid "0e2d784a-d6ef-4c55-a07f-949bf7944339"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "U103") (unit 1)))))
+(wire (pts (xy 116.84 102.87) (xy 111.76 102.87)) (stroke (width 0) (type default)) (uuid "bb0c20d1-f152-4484-a261-aefeda339307"))
+(label "REVERSE_VCAP" (at 111.76 102.87 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6e4ab93a-3da5-4971-b226-6f011edde092"))
+(wire (pts (xy 129.54 110.49) (xy 129.54 115.57)) (stroke (width 0) (type default)) (uuid "e3dd9769-3165-488e-8fff-aabd820ba94d"))
+(global_label "GND" (shape input) (at 129.54 115.57 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e3e6f529-f0db-4f12-b1e7-3416ef80799a"))
+(wire (pts (xy 116.84 105.41) (xy 111.76 105.41)) (stroke (width 0) (type default)) (uuid "1213aa34-23ea-46e6-b850-a5e34746e24e"))
+(label "INPUT_FUSED" (at 111.76 105.41 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b3f51bc5-278f-4daf-95e4-387f8aaf7c17"))
+(wire (pts (xy 137.16 90.17) (xy 137.16 85.09)) (stroke (width 0) (type default)) (uuid "a5843133-104e-4d7e-9605-65f2e6467164"))
+(global_label "+24V" (shape input) (at 137.16 85.09 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6f554a1f-5683-4dd6-9d29-8fe83602b45b"))
+(wire (pts (xy 129.54 90.17) (xy 129.54 85.09)) (stroke (width 0) (type default)) (uuid "e3e9acea-0838-4be3-90bb-51fe5ba9be39"))
+(label "REVERSE_GATE" (at 129.54 85.09 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "64619778-9075-475c-86f6-822c74d7b362"))
+(wire (pts (xy 121.92 90.17) (xy 121.92 85.09)) (stroke (width 0) (type default)) (uuid "f1bac5e4-ca17-47d1-8567-7aa640f51b28"))
+(label "INPUT_FUSED" (at 121.92 85.09 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "73355ff2-5c8c-46ef-a81b-818f342af963"))
+(symbol (lib_id "pdu_input:CSD19532Q5B") (at 190.5 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "bfc010ac-5cca-4092-ab12-12a900a89181") (property "Reference" "Q100" (at 206.5 54.61 0) (effects (font (size 1 1)) (justify left)))(property "Value" "CSD19532Q5B" (at 206.5 56.61 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1" (at 206.5 58.61 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C473333" (at 206.5 60.61 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "443659ca-8d2d-4a7c-ab56-1b6b051c881c"))(pin "2" (uuid "7dbc1abd-cc46-4632-abc3-08a3c72ca029"))(pin "3" (uuid "569e6a5d-4b13-4bf8-8980-39e8ea1ec455"))(pin "4" (uuid "38e86f18-6199-4a45-98e5-04f9022dabcf"))(pin "5" (uuid "d4a68230-13d8-42e7-beb0-125762892a4f"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "Q100") (unit 1)))))
+(wire (pts (xy 193.04 59.69) (xy 193.04 64.77)) (stroke (width 0) (type default)) (uuid "3ba0e773-53f9-4f80-abd4-2856eca5a866"))
+(label "INPUT_FUSED" (at 193.04 64.77 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fae8b8cd-eea7-401e-91d1-de36e39ca9f7"))
+(wire (pts (xy 185.42 54.61) (xy 180.34 54.61)) (stroke (width 0) (type default)) (uuid "2ce0d2fc-c7ff-489e-8f3c-3945809e2243"))
+(label "REVERSE_GATE" (at 180.34 54.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a73d9809-7085-4cab-891e-d035fe2b2ad2"))
+(wire (pts (xy 193.04 49.53) (xy 193.04 44.45)) (stroke (width 0) (type default)) (uuid "98be6db6-0224-4363-bb12-e6abc1186fd8"))
+(global_label "+24V" (shape input) (at 193.04 44.45 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "cb684c6f-b77e-4cae-a439-2ad46b732015"))
+(symbol (lib_id "pdu_input:CSD19532Q5B") (at 234.95 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "85e9e80e-5a83-4beb-bed9-328795c7976a") (property "Reference" "Q101" (at 250.95 54.61 0) (effects (font (size 1 1)) (justify left)))(property "Value" "CSD19532Q5B" (at 250.95 56.61 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1" (at 250.95 58.61 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C473333" (at 250.95 60.61 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "28bd714c-7788-4835-966b-47ec65cdd098"))(pin "2" (uuid "a6d67909-debf-4079-9d95-69de52ed64a7"))(pin "3" (uuid "aad27655-ed9c-4ef1-bc9d-14433643f64d"))(pin "4" (uuid "76151b46-c077-4feb-b36e-430a049ef0c4"))(pin "5" (uuid "a5927768-575e-48a1-813b-3d3dc7999362"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "Q101") (unit 1)))))
+(wire (pts (xy 237.49 59.69) (xy 237.49 64.77)) (stroke (width 0) (type default)) (uuid "d85dc0ba-6161-4e5d-8932-0806c14b2fbe"))
+(label "INPUT_FUSED" (at 237.49 64.77 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b33bac85-847b-4883-8128-18baaa5266f8"))
+(wire (pts (xy 229.87 54.61) (xy 224.79 54.61)) (stroke (width 0) (type default)) (uuid "93aee4aa-5051-47e5-8b71-ec3fd1fefb82"))
+(label "REVERSE_GATE" (at 224.79 54.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b75c0e45-67f5-4f67-9f90-9f6d4750cc93"))
+(wire (pts (xy 237.49 49.53) (xy 237.49 44.45)) (stroke (width 0) (type default)) (uuid "0c84ef0f-c0e5-41de-bca0-87fd3d7e1ee6"))
+(global_label "+24V" (shape input) (at 237.49 44.45 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "98bd7d9b-e93c-479e-b963-c31392af86ad"))
+(symbol (lib_id "Device:C") (at 90.17 110.49 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "98ce16af-e0ee-4749-8f22-7e955712342c") (property "Reference" "C400" (at 106.17 110.49 0) (effects (font (size 1 1)) (justify left)))(property "Value" "220n 25V X7R" (at 106.17 112.49 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 106.17 114.49 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C21120" (at 106.17 116.49 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "9acb9f0c-3fd5-4bb8-bc88-41309a42f76e"))(pin "2" (uuid "d6e08ce0-bbe9-47ee-915c-2ed1e2ae4add"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "C400") (unit 1))))(property "JLCPCB #" "C21120" (at 90.17 110.49 0) (effects (font (size 1 1)) (hide yes))))
+(wire (pts (xy 90.17 106.68) (xy 90.17 101.6)) (stroke (width 0) (type default)) (uuid "1223fc07-f63b-4ebd-9390-b45d065b29ff"))
+(label "REVERSE_VCAP" (at 90.17 101.6 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "24e1ad62-3a68-4340-a47f-86e669b98fd5"))
+(wire (pts (xy 90.17 114.3) (xy 90.17 119.38)) (stroke (width 0) (type default)) (uuid "be9893c6-b258-4f4a-a3f3-ed6ac8a2c257"))
+(label "INPUT_FUSED" (at 90.17 119.38 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "08f4f229-615a-4804-88af-be2399cc3aa5"))
+(symbol (lib_id "Device:C") (at 39.37 110.49 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b876f25e-5dbc-4807-847f-0d2519924a90") (property "Reference" "C401" (at 55.37 110.49 0) (effects (font (size 1 1)) (justify left)))(property "Value" "100n 100V X7R" (at 55.37 112.49 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 55.37 114.49 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C15725" (at 55.37 116.49 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "a4d89f61-42f7-43d4-a9dc-8bcabde3337b"))(pin "2" (uuid "366ff303-2d47-44f8-9719-99787bbfd953"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "C401") (unit 1)))))
+(wire (pts (xy 39.37 106.68) (xy 39.37 101.6)) (stroke (width 0) (type default)) (uuid "cb2a9125-0d4c-4e46-b3c4-701ae775e1df"))
+(label "INPUT_FUSED" (at 39.37 101.6 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "3c840aab-07c5-4dc5-a581-bc9dd7285ddc"))
+(wire (pts (xy 39.37 114.3) (xy 39.37 119.38)) (stroke (width 0) (type default)) (uuid "4ad4dca1-8da0-4357-aee4-8da8c5720815"))
+(global_label "GND" (shape input) (at 39.37 119.38 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0e146d40-dc0e-4f09-9b0c-b9cacec7aa8d"))
+(symbol (lib_id "Device:C") (at 190.5 110.49 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "783aa0c6-ec28-4c9d-abf4-b64dd432cb72") (property "Reference" "C402" (at 206.5 110.49 0) (effects (font (size 1 1)) (justify left)))(property "Value" "100n 100V X7R" (at 206.5 112.49 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 206.5 114.49 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C15725" (at 206.5 116.49 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "bf7bcdfe-ea16-49b1-bc1f-c057d7ed5459"))(pin "2" (uuid "68ae62a4-cbbd-4a87-9f58-9a0dfbb22810"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "C402") (unit 1)))))
+(wire (pts (xy 190.5 106.68) (xy 190.5 101.6)) (stroke (width 0) (type default)) (uuid "077a3d49-8137-4dd2-aba6-98c8ea9cbc99"))
+(global_label "+24V" (shape input) (at 190.5 101.6 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "1e929387-1621-45d7-a642-fb50355abf28"))
+(wire (pts (xy 190.5 114.3) (xy 190.5 119.38)) (stroke (width 0) (type default)) (uuid "4f13a295-6f3d-4cf2-86c0-3920e324826d"))
+(global_label "GND" (shape input) (at 190.5 119.38 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "80a8c363-69d1-4895-988c-e141771a3100"))
+(symbol (lib_id "pdu_input:D_TVS") (at 39.37 160.02 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6b405288-2117-47d9-bea0-a610f0e175c0") (property "Reference" "D100" (at 55.37 160.02 0) (effects (font (size 1 1)) (justify left)))(property "Value" "SMCJ33CA/TR13" (at 55.37 162.02 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SMC" (at 55.37 164.02 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C310048" (at 55.37 166.02 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "807084b3-d356-4ff0-b875-879530dadf9a"))(pin "2" (uuid "6a911801-799e-4560-aeee-095d719c3cb5"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "D100") (unit 1)))))
+(wire (pts (xy 35.56 160.02) (xy 30.48 160.02)) (stroke (width 0) (type default)) (uuid "607a71ac-88f8-4e6f-ba70-4fb13e828941"))
+(label "INPUT_FUSED" (at 30.48 160.02 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "f476cac4-693f-4176-9d37-13f4a9861213"))
+(wire (pts (xy 43.18 160.02) (xy 48.26 160.02)) (stroke (width 0) (type default)) (uuid "e4759126-c093-4370-9393-ce34fee5b032"))
+(global_label "GND" (shape input) (at 48.26 160.02 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "f52cadea-b438-4e81-ade7-6697fe28aa56"))
+(symbol (lib_id "Device:C") (at 190.5 160.02 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0f944779-70a9-4418-ba69-ff5d82bdfe8c") (property "Reference" "C403" (at 206.5 160.02 0) (effects (font (size 1 1)) (justify left)))(property "Value" "4.7u 100V X7S" (at 206.5 162.02 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 206.5 164.02 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C697607" (at 206.5 166.02 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "c32e9fb3-24b4-443d-a4e7-0724ddfa9198"))(pin "2" (uuid "770bff2e-5ae9-4bfd-9ad3-3b031b2f8197"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "C403") (unit 1)))))
+(wire (pts (xy 190.5 156.21) (xy 190.5 151.13)) (stroke (width 0) (type default)) (uuid "2c5ab29d-973a-4f16-8dec-96aaf3bc2048"))
+(global_label "+24V" (shape input) (at 190.5 151.13 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "253dd8df-e046-4dc3-a10a-8a890b13cb20"))
+(wire (pts (xy 190.5 163.83) (xy 190.5 168.91)) (stroke (width 0) (type default)) (uuid "7109dfdf-5fc4-46cc-8729-7c37dde9c861"))
+(global_label "GND" (shape input) (at 190.5 168.91 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "c4cb9468-6d71-4282-918b-41b0f1bb04b1"))
+(symbol (lib_id "Device:C") (at 234.95 160.02 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5bac018d-7526-4209-afa4-b0ed2228d489") (property "Reference" "C404" (at 250.95 160.02 0) (effects (font (size 1 1)) (justify left)))(property "Value" "4.7u 100V X7S" (at 250.95 162.02 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 250.95 164.02 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "LCSC" "C697607" (at 250.95 166.02 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "1b44fd19-074b-48a2-aec2-7a44d749a44f"))(pin "2" (uuid "acaac436-f0d2-40d1-8e7a-0cf5a82125f8"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "C404") (unit 1)))))
+(wire (pts (xy 234.95 156.21) (xy 234.95 151.13)) (stroke (width 0) (type default)) (uuid "79259eaa-e7c2-43bd-ae89-00a3bb01d45e"))
+(global_label "+24V" (shape input) (at 234.95 151.13 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4407b5bb-a9c1-4e7d-9def-857399e042ca"))
+(wire (pts (xy 234.95 163.83) (xy 234.95 168.91)) (stroke (width 0) (type default)) (uuid "ff689f4a-4666-4cdc-9571-7150dc079132"))
+(global_label "GND" (shape input) (at 234.95 168.91 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4c433ea5-b3f5-41b3-8d79-cdb25ece7cd2"))
+(text "INPUT PROTECTION \u2014 28 V MAXIMUM BATTERY\nJ7 follows external LV master switch. Main fuse provisional 25 A; separate 5 A shutdown fuse follows.\nTwo parallel 100 V MOSFETs reduce shared-path loss. Match copper paths and verify temperature at full load.\n33 V TVS: nominal 53.3 V clamp at rated pulse; transient source energy and tolerances require validation.\n+24V is the legacy nominal net name for the reverse-protected battery bus, up to 28 V continuous." (at 25 210 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "aa082e2c-5124-405b-8309-ac10269e2659"))
+
+(symbol (lib_id "power:PWR_FLAG") (at 325.12 44.45 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "c92acb05-a538-4267-bc08-09f0c1dde1b9") (property "Reference" "#FLG920" (at 337.82 44.45 0) (effects (font (size 1 1)) (justify left)))(property "Value" "PWR_FLAG" (at 337.82 46.99 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "" (at 337.82 49.53 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "" (at 337.82 52.07 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "e0fba44e-5586-4efc-9ffb-82a48d3067fa"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "#FLG920") (unit 1)))))
+(wire (pts (xy 325.12 44.45) (xy 325.12 49.53)) (stroke (width 0) (type default)) (uuid "1a40ec6c-5e8a-453c-a64b-38ba2f85428d"))
+(global_label "GND" (shape input) (at 325.12 49.53 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "67da382a-f4c9-4c68-9415-5b5245026539"))
+(symbol (lib_id "power:PWR_FLAG") (at 325.12 69.85 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "59fc7cec-1081-48dd-9c08-4d6439356e03") (property "Reference" "#FLG921" (at 337.82 69.85 0) (effects (font (size 1 1)) (justify left)))(property "Value" "PWR_FLAG" (at 337.82 72.39 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "" (at 337.82 74.93 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "" (at 337.82 77.47 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "568f4768-3345-4190-a6ca-e15437290a31"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "#FLG921") (unit 1)))))
+(wire (pts (xy 325.12 69.85) (xy 325.12 74.93)) (stroke (width 0) (type default)) (uuid "4e1f1206-bea4-41d7-bee2-bfd8bccfd429"))
+(global_label "+24V" (shape input) (at 325.12 74.93 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "9444e7c2-8ded-432c-b675-87c0eac1d111"))
+(symbol (lib_id "power:PWR_FLAG") (at 325.12 95.25 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "e21c0dd3-1d54-4215-90e8-9919295f8def") (property "Reference" "#FLG922" (at 337.82 95.25 0) (effects (font (size 1 1)) (justify left)))(property "Value" "PWR_FLAG" (at 337.82 97.79 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "" (at 337.82 100.33 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "" (at 337.82 102.87 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "eb0546b9-d555-4dd7-af49-82fb9d6a831e"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/d4153ff7-fdb0-4f2e-8578-ef2b8897e206" (reference "#FLG922") (unit 1)))))
+(wire (pts (xy 325.12 95.25) (xy 325.12 100.33)) (stroke (width 0) (type default)) (uuid "7098b470-69d6-44ba-a4d9-a5303295f019"))
+(label "INPUT_FUSED" (at 325.12 100.33 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "d8c13466-b4ac-498e-a76a-fdf0b910b2c0"))
+(text "PDU derived source: supplied through connector, fuse, MOSFET, jumper or filter.\nFlags document the source; they do not bypass protection or join grounds." (at 280 285 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "76aece6b-26d0-4fd4-89e0-cabab91908f5"))
+)

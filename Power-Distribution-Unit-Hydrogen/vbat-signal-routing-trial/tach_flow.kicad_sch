@@ -1,0 +1,886 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid "651ed195-768b-4608-bd51-33d7af980ce4") (paper "A3") (lib_symbols (symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_0_1"
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Transistor_BJT:Q_NPN_BEC"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NPN_BEC"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, base/emitter/collector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905) (xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.27 0)
+				(radius 2.8194)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(symbol (lib_id "Device:D") (at 49.53 39.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "265d8a85-1f36-430d-8823-64f5ea926f44") (property "Reference" "D140" (at 62.230000000000004 39.37 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1N4148W-7-F" (at 62.230000000000004 41.91 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-123" (at 62.230000000000004 44.45 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C83528" (at 62.230000000000004 46.99 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "eb6d0962-f6a2-407e-bfda-5914606ef98e"))(pin "2" (uuid "77d00ec2-3a2c-4390-a1d6-1af1c2fe2c1e"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "D140") (unit 1)))))
+(wire (pts (xy 45.72 39.37) (xy 40.64 39.37)) (stroke (width 0) (type default)) (uuid "04d67bbd-c5e7-433f-acdf-b7401c9b5aaf"))
+(global_label "BATT_FAN_TACH_PULLUP" (shape input) (at 40.64 39.37 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "649e0525-440c-4cf2-a9a0-8c23080e7d0a"))
+(wire (pts (xy 53.34 39.37) (xy 58.42 39.37)) (stroke (width 0) (type default)) (uuid "e6bb4483-b6ec-49e5-9f8b-e1bc53cd45fa"))
+(global_label "+3V3" (shape input) (at 58.42 39.37 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "db173334-6448-4862-b95b-f8984c75e3fc"))
+(symbol (lib_id "Device:R") (at 90.17 39.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "60f3b3d9-469e-4000-bedf-ef6ada897e2f") (property "Reference" "R480" (at 102.87 39.37 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 102.87 41.91 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 102.87 44.45 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 102.87 46.99 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "4e429bc6-0446-4fae-8d95-6bb97a0bddb6"))(pin "2" (uuid "b501283e-7a0e-4f41-9953-c82d941beb84"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R480") (unit 1)))))
+(wire (pts (xy 90.17 35.56) (xy 90.17 30.48)) (stroke (width 0) (type default)) (uuid "15bb3416-ab32-4cc3-abb6-c6de6bf04b0f"))
+(global_label "BATT_FAN_TACH_PULLUP" (shape input) (at 90.17 30.48 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "831c4bf5-2275-4953-975a-e7e91d96891f"))
+(wire (pts (xy 90.17 43.18) (xy 90.17 48.26)) (stroke (width 0) (type default)) (uuid "4e7ed1a5-08f6-4b34-85e0-e108651a6826"))
+(global_label "BATT_FAN_TACH_IN" (shape input) (at 90.17 48.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "09ce1dbe-efcb-43f6-a4d4-060561142707"))
+(symbol (lib_id "Device:R") (at 130.81 39.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "92385b34-3b0f-4072-a7ad-5aa319f1dd18") (property "Reference" "R481" (at 143.51 39.37 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 143.51 41.91 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 143.51 44.45 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 143.51 46.99 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "f761beb3-7fa8-45b3-b8af-ae178e1e3a2e"))(pin "2" (uuid "9a65b6eb-a722-458b-8241-d2abb9f7b6ad"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R481") (unit 1)))))
+(wire (pts (xy 130.81 35.56) (xy 130.81 30.48)) (stroke (width 0) (type default)) (uuid "5286d253-460f-4285-a593-13218611dfcd"))
+(global_label "BATT_FAN_TACH_IN" (shape input) (at 130.81 30.48 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "547b9564-2839-4a27-ae40-157cae3aa50e"))
+(wire (pts (xy 130.81 43.18) (xy 130.81 48.26)) (stroke (width 0) (type default)) (uuid "43a530dc-c2d7-4576-ad3e-1a53f4f8a899"))
+(global_label "BATT_FAN_TACH_BASE" (shape input) (at 130.81 48.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "5c2c498e-3690-4527-8535-a90c925d8c13"))
+(symbol (lib_id "Transistor_BJT:Q_NPN_BEC") (at 171.45 39.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "40cbad58-781c-46df-bb19-dda4d3164d7d") (property "Reference" "Q120" (at 184.14999999999998 39.37 0) (effects (font (size 1 1)) (justify left)))(property "Value" "MMBT3904LT1G" (at 184.14999999999998 41.91 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 184.14999999999998 44.45 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C81464" (at 184.14999999999998 46.99 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "866b3818-de9a-434e-ab81-48adb8aecd1c"))(pin "2" (uuid "311595c6-6bce-4e83-beb6-e0c21d81915a"))(pin "3" (uuid "405e3dca-75e2-4a8b-bf3b-fe11955c44a9"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "Q120") (unit 1)))))
+(wire (pts (xy 166.37 39.37) (xy 161.29 39.37)) (stroke (width 0) (type default)) (uuid "cb84e38b-c05f-42ca-aa4d-56114c975e02"))
+(global_label "BATT_FAN_TACH_BASE" (shape input) (at 161.29 39.37 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a73ac44c-552f-4f2d-a05e-e6d4c319bf20"))
+(wire (pts (xy 173.99 44.45) (xy 173.99 49.53)) (stroke (width 0) (type default)) (uuid "e44d2a18-0c6a-4c80-b100-f3f5a20adb0c"))
+(global_label "GND" (shape input) (at 173.99 49.53 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6d544a18-0117-489a-8ce9-67df3408554e"))
+(wire (pts (xy 173.99 34.29) (xy 173.99 29.21)) (stroke (width 0) (type default)) (uuid "d426741d-c1b9-4d23-84f8-87e84be65c40"))
+(global_label "BATT_FAN_TACH_MCU" (shape input) (at 173.99 29.21 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "2882b9a4-7a2f-4406-adde-49890fdeb70b"))
+(symbol (lib_id "Device:R") (at 49.53 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a8bcb738-4ef0-4840-8848-2bdaea3583f6") (property "Reference" "R482" (at 62.230000000000004 80.01 0) (effects (font (size 1 1)) (justify left)))(property "Value" "100k" (at 62.230000000000004 82.55 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 62.230000000000004 85.09 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C25803" (at 62.230000000000004 87.63 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "1b94c73a-22c8-4d7d-8547-02e6edb303c2"))(pin "2" (uuid "f06d8893-4ef7-47d3-99ea-660a2c1734be"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R482") (unit 1)))))
+(wire (pts (xy 49.53 76.2) (xy 49.53 71.12)) (stroke (width 0) (type default)) (uuid "189fb36b-dc94-4961-a0e0-499952024343"))
+(global_label "BATT_FAN_TACH_BASE" (shape input) (at 49.53 71.12 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "c0b48ce1-aee4-402d-851f-29203fab7e02"))
+(wire (pts (xy 49.53 83.82) (xy 49.53 88.9)) (stroke (width 0) (type default)) (uuid "226ecb05-bbed-48e8-ba4b-a07dadc838f3"))
+(global_label "GND" (shape input) (at 49.53 88.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "426ef842-6a00-448e-a8d4-90221b82a968"))
+(symbol (lib_id "Device:R") (at 90.17 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "cf27265d-7bbe-439f-a672-ef3fa0c6d6c3") (property "Reference" "R483" (at 102.87 80.01 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 102.87 82.55 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 102.87 85.09 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 102.87 87.63 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "cc3b3f5d-4db5-4de9-b1a9-41a4b0ed69e9"))(pin "2" (uuid "e82e3bd7-b683-4d91-9e65-2996ca1ad09e"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R483") (unit 1)))))
+(wire (pts (xy 90.17 76.2) (xy 90.17 71.12)) (stroke (width 0) (type default)) (uuid "838d38a7-fcd8-495e-a9bf-267aacec0e53"))
+(global_label "+3V3" (shape input) (at 90.17 71.12 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "c45ffef7-a3d4-4db5-96dc-7c81c35323f7"))
+(wire (pts (xy 90.17 83.82) (xy 90.17 88.9)) (stroke (width 0) (type default)) (uuid "7d8536ab-69fd-47a1-85d2-fdbe71748f09"))
+(global_label "BATT_FAN_TACH_MCU" (shape input) (at 90.17 88.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e182c5cf-35e0-4d89-a3bc-2671e942a841"))
+(symbol (lib_id "Device:D") (at 130.81 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a6d671f9-6a3b-4ce2-ba07-6dcb5eeeaf6f") (property "Reference" "D141" (at 143.51 80.01 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1N4148W-7-F" (at 143.51 82.55 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-123" (at 143.51 85.09 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C83528" (at 143.51 87.63 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "15ec3bfb-4048-4ddb-8bcd-329a53e091fc"))(pin "2" (uuid "73462911-6a65-4521-a071-4778bc3d8fb6"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "D141") (unit 1)))))
+(wire (pts (xy 127.0 80.01) (xy 121.92 80.01)) (stroke (width 0) (type default)) (uuid "7a6a5b13-6472-463b-8e9b-dbd6d654835c"))
+(global_label "BATT_FAN_TACH_BASE" (shape input) (at 121.92 80.01 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "43630e61-9f13-4578-b59a-d5ecf61a9c59"))
+(wire (pts (xy 134.62 80.01) (xy 139.7 80.01)) (stroke (width 0) (type default)) (uuid "955fc8a6-9272-4a54-98a8-69af5e464980"))
+(global_label "GND" (shape input) (at 139.7 80.01 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "ef69f249-1b02-44aa-ae14-7b72318df731"))
+(symbol (lib_id "Device:C") (at 171.45 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1fbcbf02-a2a9-412b-8b3a-dc9bae80fcfb") (property "Reference" "C480" (at 184.14999999999998 80.01 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1n 50V C0G" (at 184.14999999999998 82.55 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 184.14999999999998 85.09 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C77026" (at 184.14999999999998 87.63 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "43e4cbba-c715-4021-9574-9fc57b46ffef"))(pin "2" (uuid "240ab965-c7bd-4f2c-9bf5-c8d792b58bd1"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "C480") (unit 1))))(property "LCSC" "C77026" (at 171.45 80.01 0) (effects (font (size 1 1)) (hide yes))))
+(wire (pts (xy 171.45 76.2) (xy 171.45 71.12)) (stroke (width 0) (type default)) (uuid "fa217781-c489-4e13-b5ad-e3a826db979a"))
+(global_label "BATT_FAN_TACH_BASE" (shape input) (at 171.45 71.12 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0e673f60-285e-4c0c-b7b4-cb8fa5dd8071"))
+(wire (pts (xy 171.45 83.82) (xy 171.45 88.9)) (stroke (width 0) (type default)) (uuid "dcd18824-279c-49a6-b376-a4c6725b4e56"))
+(global_label "GND" (shape input) (at 171.45 88.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "8972ef8e-7bc2-4597-b70f-f9e97ae4eead"))
+(text "BATT_FAN_TACH / INVERTED INPUT\nContact closed or tach low \u2192 MCU high.\nPull-up diode blocks external back-power into logic supply." (at 24.6 115 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "47446a90-d8a2-4725-8d8f-9b34bf42a095"))
+(symbol (lib_id "Device:D") (at 240.03 39.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "02bb8e73-3cda-4fa0-8d00-ab160c675daa") (property "Reference" "D142" (at 252.73 39.37 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1N4148W-7-F" (at 252.73 41.91 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-123" (at 252.73 44.45 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C83528" (at 252.73 46.99 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "7a13b336-18e8-463b-a414-c99430732ff8"))(pin "2" (uuid "ded6d5cd-f149-40b4-8a64-337170306006"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "D142") (unit 1)))))
+(wire (pts (xy 236.22 39.37) (xy 231.14 39.37)) (stroke (width 0) (type default)) (uuid "60dd7560-827e-4d9d-a6d7-f5546ba475dc"))
+(global_label "BATT_FAN2_TACH_PULLUP" (shape input) (at 231.14 39.37 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fb4fab3d-6bf3-4057-a15b-b11c1a266d61"))
+(wire (pts (xy 243.84 39.37) (xy 248.92 39.37)) (stroke (width 0) (type default)) (uuid "95043586-546b-46f9-b6d8-8f8912aa681b"))
+(global_label "+3V3" (shape input) (at 248.92 39.37 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "209b51fc-8a4f-4ee0-9d9a-1113d619b463"))
+(symbol (lib_id "Device:R") (at 280.67 39.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "082b68f4-4e4e-4d0b-a11f-daf97d3854b8") (property "Reference" "R484" (at 293.37 39.37 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 293.37 41.91 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 293.37 44.45 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 293.37 46.99 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "709dc861-1a0b-4393-9848-42c36edd3b89"))(pin "2" (uuid "f93f1011-1bc1-469c-b897-c51285601071"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R484") (unit 1)))))
+(wire (pts (xy 280.67 35.56) (xy 280.67 30.48)) (stroke (width 0) (type default)) (uuid "230d4be2-a325-4932-89e8-fec0fa36f9cf"))
+(global_label "BATT_FAN2_TACH_PULLUP" (shape input) (at 280.67 30.48 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "be961187-2b31-4f27-a658-4a59b3f0e515"))
+(wire (pts (xy 280.67 43.18) (xy 280.67 48.26)) (stroke (width 0) (type default)) (uuid "e730c4f3-7859-47ea-8de9-f68bc4fc41e2"))
+(global_label "BATT_FAN2_TACH_IN" (shape input) (at 280.67 48.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "c38eb2b2-aeb5-4cda-b8d1-20fe50f0b19c"))
+(symbol (lib_id "Device:R") (at 321.31 39.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "03369b22-95c6-4c87-86c4-a3e46c735f25") (property "Reference" "R485" (at 334.01 39.37 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 334.01 41.91 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 334.01 44.45 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 334.01 46.99 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "9009623f-5ad0-4883-ba3d-acbbef903de6"))(pin "2" (uuid "7ebc0b54-9073-4769-96ed-d394fb58d402"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R485") (unit 1)))))
+(wire (pts (xy 321.31 35.56) (xy 321.31 30.48)) (stroke (width 0) (type default)) (uuid "16dad065-fc25-47e1-8c7f-f8e6fcd43b0f"))
+(global_label "BATT_FAN2_TACH_IN" (shape input) (at 321.31 30.48 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "76791649-b644-4675-9b47-e627c4ede4b0"))
+(wire (pts (xy 321.31 43.18) (xy 321.31 48.26)) (stroke (width 0) (type default)) (uuid "ed241966-954e-487d-986f-73667e218409"))
+(global_label "BATT_FAN2_TACH_BASE" (shape input) (at 321.31 48.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b402a85b-62f7-4902-9b87-1b630f30f6d8"))
+(symbol (lib_id "Transistor_BJT:Q_NPN_BEC") (at 361.95 39.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1eb70906-de5f-4a52-a91b-fd21687ad91b") (property "Reference" "Q121" (at 374.65 39.37 0) (effects (font (size 1 1)) (justify left)))(property "Value" "MMBT3904LT1G" (at 374.65 41.91 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 374.65 44.45 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C81464" (at 374.65 46.99 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "b1dd4eee-b796-4adb-893e-6d9777d710ef"))(pin "2" (uuid "d00aa37b-f5ee-4507-a641-1056f73e2f7a"))(pin "3" (uuid "6d88bb69-dc84-46a3-82ae-11a12d0ba40a"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "Q121") (unit 1)))))
+(wire (pts (xy 356.87 39.37) (xy 351.79 39.37)) (stroke (width 0) (type default)) (uuid "e311594d-bd09-4daa-b76e-238e04c68545"))
+(global_label "BATT_FAN2_TACH_BASE" (shape input) (at 351.79 39.37 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fad29fb4-aa46-42ee-97d9-1905f8fcd200"))
+(wire (pts (xy 364.49 44.45) (xy 364.49 49.53)) (stroke (width 0) (type default)) (uuid "9f728415-2acd-4f71-b045-981268e1fbb9"))
+(global_label "GND" (shape input) (at 364.49 49.53 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "9f005b9c-4123-4c2d-aff6-85ce7b6a0d86"))
+(wire (pts (xy 364.49 34.29) (xy 364.49 29.21)) (stroke (width 0) (type default)) (uuid "e9ddf6c4-30e5-4daa-8a88-7a8dfb9aafba"))
+(global_label "BATT_FAN2_TACH_MCU" (shape input) (at 364.49 29.21 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "db5db622-eee4-4977-b9d3-96955843db27"))
+(symbol (lib_id "Device:R") (at 240.03 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "aa1bec50-2807-4cf2-8058-33ff772a1d02") (property "Reference" "R486" (at 252.73 80.01 0) (effects (font (size 1 1)) (justify left)))(property "Value" "100k" (at 252.73 82.55 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 252.73 85.09 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C25803" (at 252.73 87.63 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "a2ae448d-b9fd-40d1-b003-44d1c97bd50a"))(pin "2" (uuid "1c56bfe1-54c6-43ad-b712-8da7c51ed3c3"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R486") (unit 1)))))
+(wire (pts (xy 240.03 76.2) (xy 240.03 71.12)) (stroke (width 0) (type default)) (uuid "23232a47-738f-4446-ac48-20fe03ec7570"))
+(global_label "BATT_FAN2_TACH_BASE" (shape input) (at 240.03 71.12 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "d1b20a24-d571-4486-861c-9ba82fcef8a7"))
+(wire (pts (xy 240.03 83.82) (xy 240.03 88.9)) (stroke (width 0) (type default)) (uuid "4e098288-2287-4267-b0aa-dfb9eac9e6d8"))
+(global_label "GND" (shape input) (at 240.03 88.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "5b97fe33-91ba-400c-8bab-ec31ca000bbe"))
+(symbol (lib_id "Device:R") (at 280.67 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2fa55d1d-644f-45b2-bb78-4e4c44128751") (property "Reference" "R487" (at 293.37 80.01 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 293.37 82.55 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 293.37 85.09 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 293.37 87.63 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "357040dc-a586-48de-b9e1-add7de4663de"))(pin "2" (uuid "e573888e-cac9-4f69-8e24-e0a369f392f4"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R487") (unit 1)))))
+(wire (pts (xy 280.67 76.2) (xy 280.67 71.12)) (stroke (width 0) (type default)) (uuid "febc13f2-da4a-4531-820c-34fd8f761585"))
+(global_label "+3V3" (shape input) (at 280.67 71.12 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "3471367a-58ac-4d4a-9194-e793e5d2aead"))
+(wire (pts (xy 280.67 83.82) (xy 280.67 88.9)) (stroke (width 0) (type default)) (uuid "af520099-f2d4-4a38-a46d-6f6b7d86cb27"))
+(global_label "BATT_FAN2_TACH_MCU" (shape input) (at 280.67 88.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "efb8bc76-491b-40f0-b54c-42c094e7e5f2"))
+(symbol (lib_id "Device:D") (at 321.31 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "731ce0a2-1f7d-4f8e-ae8f-b7f399327487") (property "Reference" "D143" (at 334.01 80.01 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1N4148W-7-F" (at 334.01 82.55 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-123" (at 334.01 85.09 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C83528" (at 334.01 87.63 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "aa7f3d24-dbda-4443-817b-5bb260dd72ff"))(pin "2" (uuid "655e7328-93e3-40cf-bc76-39f2c9b97092"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "D143") (unit 1)))))
+(wire (pts (xy 317.5 80.01) (xy 312.42 80.01)) (stroke (width 0) (type default)) (uuid "744bd1ef-f0b6-4939-bccc-87198d27d48a"))
+(global_label "BATT_FAN2_TACH_BASE" (shape input) (at 312.42 80.01 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "355a422c-74b8-4e5b-b682-49c0eca310ef"))
+(wire (pts (xy 325.12 80.01) (xy 330.2 80.01)) (stroke (width 0) (type default)) (uuid "9b42f514-5157-4168-90b5-dc336635d754"))
+(global_label "GND" (shape input) (at 330.2 80.01 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6b7e7c29-d1a8-4eb5-b9b9-d2e59bbe88cb"))
+(symbol (lib_id "Device:C") (at 361.95 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a25c780c-3920-4e53-a444-84ec12431bc5") (property "Reference" "C481" (at 374.65 80.01 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1n 50V C0G" (at 374.65 82.55 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 374.65 85.09 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C77026" (at 374.65 87.63 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "3d88919c-453e-4498-b88b-24b74379eabe"))(pin "2" (uuid "f4961824-6a28-4c29-9f69-02ec7ec140a9"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "C481") (unit 1))))(property "LCSC" "C77026" (at 361.95 80.01 0) (effects (font (size 1 1)) (hide yes))))
+(wire (pts (xy 361.95 76.2) (xy 361.95 71.12)) (stroke (width 0) (type default)) (uuid "b70d79f6-e8f9-4ba4-8b29-d20d5c9fb680"))
+(global_label "BATT_FAN2_TACH_BASE" (shape input) (at 361.95 71.12 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "46df8f19-712d-495a-bccf-f9e56097f384"))
+(wire (pts (xy 361.95 83.82) (xy 361.95 88.9)) (stroke (width 0) (type default)) (uuid "b2814933-ee11-4366-9ae3-03744f809e47"))
+(global_label "GND" (shape input) (at 361.95 88.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b36064d5-47af-40e0-840f-4ae0a0d069ba"))
+(text "BATT_FAN2_TACH / INVERTED INPUT\nContact closed or tach low \u2192 MCU high.\nPull-up diode blocks external back-power into logic supply." (at 214.6 115 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "10eeb0c3-652f-42c6-ac29-f90f7ebb17ab"))
+(symbol (lib_id "Device:D") (at 49.53 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e2de8dcf-830e-4f6d-ab21-0deec9140c50") (property "Reference" "D144" (at 62.230000000000004 149.86 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1N4148W-7-F" (at 62.230000000000004 152.4 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-123" (at 62.230000000000004 154.94 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C83528" (at 62.230000000000004 157.48 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "f8295e4d-0940-4b2e-9292-308c673f3070"))(pin "2" (uuid "640d4bf6-d4c4-49f5-84db-f9867d8fe3f5"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "D144") (unit 1)))))
+(wire (pts (xy 45.72 149.86) (xy 40.64 149.86)) (stroke (width 0) (type default)) (uuid "190b473e-add9-441c-80da-79e2db723bc4"))
+(global_label "RAD_FAN_TACH_PULLUP" (shape input) (at 40.64 149.86 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "eae047e6-ca37-4871-89e8-20010e11d95c"))
+(wire (pts (xy 53.34 149.86) (xy 58.42 149.86)) (stroke (width 0) (type default)) (uuid "dc4cacad-cca7-4131-a477-20cd630e4827"))
+(global_label "+3V3" (shape input) (at 58.42 149.86 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0effa7a2-5852-4d3c-afb3-7fdd38a3635c"))
+(symbol (lib_id "Device:R") (at 90.17 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "47c7f4f0-439b-4765-9cf2-8fed3a2dbd50") (property "Reference" "R488" (at 102.87 149.86 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 102.87 152.4 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 102.87 154.94 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 102.87 157.48 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "57c1916d-3500-4984-b3bb-fa571bd5fced"))(pin "2" (uuid "8942ecbc-ca35-459b-9b05-b36543a31fc6"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R488") (unit 1)))))
+(wire (pts (xy 90.17 146.05) (xy 90.17 140.97)) (stroke (width 0) (type default)) (uuid "234a05c3-5276-4392-b0ae-bdd99f7e1283"))
+(global_label "RAD_FAN_TACH_PULLUP" (shape input) (at 90.17 140.97 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e832ab1f-07cc-45a4-8947-3fd84ba61f65"))
+(wire (pts (xy 90.17 153.67) (xy 90.17 158.75)) (stroke (width 0) (type default)) (uuid "b6d3801d-edb7-4534-acdd-389885f8d5bf"))
+(global_label "RAD_FAN_TACH_IN" (shape input) (at 90.17 158.75 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fb3c0e1b-3666-4ab2-aaf8-fc13dcc77f94"))
+(symbol (lib_id "Device:R") (at 130.81 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1a07eccc-fb94-45c6-9da2-bd9c89bcf193") (property "Reference" "R489" (at 143.51 149.86 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 143.51 152.4 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 143.51 154.94 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 143.51 157.48 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "43f3f17a-09b0-488a-9034-d68e12933407"))(pin "2" (uuid "6c74c2d4-7b5c-4694-8fc5-a8dc398c995d"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R489") (unit 1)))))
+(wire (pts (xy 130.81 146.05) (xy 130.81 140.97)) (stroke (width 0) (type default)) (uuid "cec4eae4-7889-4a5b-907c-183087d068b2"))
+(global_label "RAD_FAN_TACH_IN" (shape input) (at 130.81 140.97 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "57b2673f-01a4-4002-acbc-f4afbf17b2ae"))
+(wire (pts (xy 130.81 153.67) (xy 130.81 158.75)) (stroke (width 0) (type default)) (uuid "009e2342-2279-4197-a877-9e1e44eda5e9"))
+(global_label "RAD_FAN_TACH_BASE" (shape input) (at 130.81 158.75 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4f8c2220-877c-4050-8d32-bfc44509d09e"))
+(symbol (lib_id "Transistor_BJT:Q_NPN_BEC") (at 171.45 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6466c96d-f4e6-4567-bb4f-811f01eaec20") (property "Reference" "Q122" (at 184.14999999999998 149.86 0) (effects (font (size 1 1)) (justify left)))(property "Value" "MMBT3904LT1G" (at 184.14999999999998 152.4 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 184.14999999999998 154.94 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C81464" (at 184.14999999999998 157.48 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "50a176ba-1e38-4b82-93c0-f457762de906"))(pin "2" (uuid "9bcd1564-6d88-4eca-9941-806ce35137ae"))(pin "3" (uuid "2332ee61-9e99-465f-aa8d-93f7a5a5d091"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "Q122") (unit 1)))))
+(wire (pts (xy 166.37 149.86) (xy 161.29 149.86)) (stroke (width 0) (type default)) (uuid "c0b27b4c-e160-4724-a75d-7bf8ca5246fa"))
+(global_label "RAD_FAN_TACH_BASE" (shape input) (at 161.29 149.86 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e1cdffeb-00bb-423f-871a-97f6f44ef888"))
+(wire (pts (xy 173.99 154.94) (xy 173.99 160.02)) (stroke (width 0) (type default)) (uuid "1f0abacc-9263-4cf4-af38-2e72522b3ed6"))
+(global_label "GND" (shape input) (at 173.99 160.02 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "3b4060dd-a3f5-43a1-9a4b-08b956afc2d1"))
+(wire (pts (xy 173.99 144.78) (xy 173.99 139.7)) (stroke (width 0) (type default)) (uuid "87b2c145-8262-4427-8610-5c01222661d0"))
+(global_label "RAD_FAN_TACH_MCU" (shape input) (at 173.99 139.7 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "5ab8cd1f-118a-46f9-8676-377ac4a23f34"))
+(symbol (lib_id "Device:R") (at 49.53 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "30a5c2ed-473e-453b-b9d1-ef242294335c") (property "Reference" "R490" (at 62.230000000000004 190.5 0) (effects (font (size 1 1)) (justify left)))(property "Value" "100k" (at 62.230000000000004 193.04 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 62.230000000000004 195.58 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C25803" (at 62.230000000000004 198.12 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "89dc4497-eba2-40cc-9cca-75aedfa68cec"))(pin "2" (uuid "8b61cf69-59d3-4b6f-82b0-1087aecfc3dd"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R490") (unit 1)))))
+(wire (pts (xy 49.53 186.69) (xy 49.53 181.61)) (stroke (width 0) (type default)) (uuid "0cf28668-cf4d-4d60-99f4-e7e705093f26"))
+(global_label "RAD_FAN_TACH_BASE" (shape input) (at 49.53 181.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "c6afdc41-3bfa-45f4-9bf4-2edba1b9c567"))
+(wire (pts (xy 49.53 194.31) (xy 49.53 199.39)) (stroke (width 0) (type default)) (uuid "eb3536b2-6372-4be7-a2bc-07348873d0a4"))
+(global_label "GND" (shape input) (at 49.53 199.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "9a67dd5b-213a-4a31-929b-1a040b843ee4"))
+(symbol (lib_id "Device:R") (at 90.17 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c6bc766a-8145-4614-ad23-1535782a80c9") (property "Reference" "R491" (at 102.87 190.5 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 102.87 193.04 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 102.87 195.58 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 102.87 198.12 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "f7cb42a6-5996-443d-bd7e-7e8d4a84f18f"))(pin "2" (uuid "5c248cba-e820-4d75-9a01-f87ef52d60ec"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R491") (unit 1)))))
+(wire (pts (xy 90.17 186.69) (xy 90.17 181.61)) (stroke (width 0) (type default)) (uuid "1268e041-04e7-4f33-ba6a-4a499ea66ad6"))
+(global_label "+3V3" (shape input) (at 90.17 181.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0edb83e7-5979-4587-a6a6-3a80c27164e9"))
+(wire (pts (xy 90.17 194.31) (xy 90.17 199.39)) (stroke (width 0) (type default)) (uuid "ff949fe8-8697-46ac-b505-3f08ee37588e"))
+(global_label "RAD_FAN_TACH_MCU" (shape input) (at 90.17 199.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "486c8096-4309-438a-b635-35716f108bb4"))
+(symbol (lib_id "Device:D") (at 130.81 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e491c824-97c5-490b-889e-b544691a0d14") (property "Reference" "D145" (at 143.51 190.5 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1N4148W-7-F" (at 143.51 193.04 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-123" (at 143.51 195.58 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C83528" (at 143.51 198.12 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "587245a6-4cd0-49e3-8339-1901fbb67c56"))(pin "2" (uuid "af007d99-e610-4eba-ac0d-bffbe05f6442"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "D145") (unit 1)))))
+(wire (pts (xy 127.0 190.5) (xy 121.92 190.5)) (stroke (width 0) (type default)) (uuid "64c7a6a8-3924-42c7-9766-9e53cffda131"))
+(global_label "RAD_FAN_TACH_BASE" (shape input) (at 121.92 190.5 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "1b6b74df-187a-4944-b7e8-788da1b655a1"))
+(wire (pts (xy 134.62 190.5) (xy 139.7 190.5)) (stroke (width 0) (type default)) (uuid "6afb063b-b896-4299-b4f2-80a16659a5cf"))
+(global_label "GND" (shape input) (at 139.7 190.5 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0dc2aca8-f16f-413b-ac28-2b6d9185ec8d"))
+(symbol (lib_id "Device:C") (at 171.45 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "fc8166ec-aacb-4366-9ada-d82240e84cb2") (property "Reference" "C482" (at 184.14999999999998 190.5 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1n 50V C0G" (at 184.14999999999998 193.04 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 184.14999999999998 195.58 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C77026" (at 184.14999999999998 198.12 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "f26c84b9-0f00-4287-ad1b-0f73e75e7027"))(pin "2" (uuid "096cb545-86ef-4844-88f6-359df8d75ce2"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "C482") (unit 1))))(property "LCSC" "C77026" (at 171.45 190.5 0) (effects (font (size 1 1)) (hide yes))))
+(wire (pts (xy 171.45 186.69) (xy 171.45 181.61)) (stroke (width 0) (type default)) (uuid "ef691fdf-6901-46bd-8a56-5f79bc66824e"))
+(global_label "RAD_FAN_TACH_BASE" (shape input) (at 171.45 181.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0dfe3508-635e-48af-ae4c-7dbbb4e23584"))
+(wire (pts (xy 171.45 194.31) (xy 171.45 199.39)) (stroke (width 0) (type default)) (uuid "a356bd9c-5c2b-47e3-9463-24dd5ee23c9e"))
+(global_label "GND" (shape input) (at 171.45 199.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "297d191b-6e16-4f73-aac9-8a383475d980"))
+(text "RAD_FAN_TACH / INVERTED INPUT\nContact closed or tach low \u2192 MCU high.\nPull-up diode blocks external back-power into logic supply." (at 24.6 225 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "50649b30-7176-482f-a496-9b200ad75e3f"))
+(symbol (lib_id "Device:D") (at 240.03 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "de52a874-0ee5-43e3-97c8-b8b11b59f254") (property "Reference" "D146" (at 252.73 149.86 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1N4148W-7-F" (at 252.73 152.4 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-123" (at 252.73 154.94 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C83528" (at 252.73 157.48 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "e7c7cdf6-ddd8-4435-adb0-c11373e90237"))(pin "2" (uuid "951c200f-6d68-4e68-a553-ffc4c4fc1990"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "D146") (unit 1)))))
+(wire (pts (xy 236.22 149.86) (xy 231.14 149.86)) (stroke (width 0) (type default)) (uuid "6dcbe979-42d5-4b72-ad15-67a1cf5ed862"))
+(global_label "COOLANT_FLOW_PULLUP" (shape input) (at 231.14 149.86 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "d23c302f-240b-46a7-820d-2a51c3c797b2"))
+(wire (pts (xy 243.84 149.86) (xy 248.92 149.86)) (stroke (width 0) (type default)) (uuid "e5a2f8b5-f80a-474f-822a-5ba423cf41fd"))
+(global_label "+3V3" (shape input) (at 248.92 149.86 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "458a384e-e497-4670-b407-ecc01888d9b4"))
+(symbol (lib_id "Device:R") (at 280.67 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "cd09995f-73b7-4fd2-8bcd-c26751ba3743") (property "Reference" "R492" (at 293.37 149.86 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 293.37 152.4 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 293.37 154.94 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 293.37 157.48 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "73ec0226-43e8-4622-8522-c58fdcaf0249"))(pin "2" (uuid "ad8f2210-c10e-49e2-9093-55ace56c68f8"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R492") (unit 1)))))
+(wire (pts (xy 280.67 146.05) (xy 280.67 140.97)) (stroke (width 0) (type default)) (uuid "10bbe104-f5e1-4239-a85e-4066c2d97c47"))
+(global_label "COOLANT_FLOW_PULLUP" (shape input) (at 280.67 140.97 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "ee89e829-1722-46bf-92a7-b151acb964ff"))
+(wire (pts (xy 280.67 153.67) (xy 280.67 158.75)) (stroke (width 0) (type default)) (uuid "d500d304-4b7c-4a31-b21c-76fa6d8b5b9b"))
+(global_label "COOLANT_FLOW_IN" (shape input) (at 280.67 158.75 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "8b77303f-6c9d-4537-bc7c-0bb9e0baa11d"))
+(symbol (lib_id "Device:R") (at 321.31 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "62f70d53-0e63-4855-bc32-31e5dd6c149f") (property "Reference" "R493" (at 334.01 149.86 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 334.01 152.4 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 334.01 154.94 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 334.01 157.48 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "0d818562-5747-4bb3-b6a8-f08922376291"))(pin "2" (uuid "5caa6a38-9252-47ba-958e-a834e419c812"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R493") (unit 1)))))
+(wire (pts (xy 321.31 146.05) (xy 321.31 140.97)) (stroke (width 0) (type default)) (uuid "210588f1-2094-4dc5-9c3c-a8bc31928255"))
+(global_label "COOLANT_FLOW_IN" (shape input) (at 321.31 140.97 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "cda812ed-a1ac-404e-95e7-f8c227961dec"))
+(wire (pts (xy 321.31 153.67) (xy 321.31 158.75)) (stroke (width 0) (type default)) (uuid "ea23643d-05f6-4200-a965-91affb4d9bfa"))
+(global_label "COOLANT_FLOW_BASE" (shape input) (at 321.31 158.75 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "1ff18bb9-bc81-4d45-855f-621239103e0d"))
+(symbol (lib_id "Transistor_BJT:Q_NPN_BEC") (at 361.95 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c03c79d8-c350-4186-b17e-794f6f347df7") (property "Reference" "Q123" (at 374.65 149.86 0) (effects (font (size 1 1)) (justify left)))(property "Value" "MMBT3904LT1G" (at 374.65 152.4 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 374.65 154.94 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C81464" (at 374.65 157.48 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "e202b063-82df-4169-8bb3-4cbe07baa55b"))(pin "2" (uuid "9cbf7457-28c8-4f03-8355-940ed1eae665"))(pin "3" (uuid "ea95f3d9-2ec5-4644-84f3-09140b89560f"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "Q123") (unit 1)))))
+(wire (pts (xy 356.87 149.86) (xy 351.79 149.86)) (stroke (width 0) (type default)) (uuid "d9fa190f-f6e2-4c81-9f5a-0a82f5d14897"))
+(global_label "COOLANT_FLOW_BASE" (shape input) (at 351.79 149.86 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "1ac6a84d-8d7e-4118-b4cb-d659e04d56f0"))
+(wire (pts (xy 364.49 154.94) (xy 364.49 160.02)) (stroke (width 0) (type default)) (uuid "ca31adcf-b82c-4700-95e7-0c3ca1bc58f2"))
+(global_label "GND" (shape input) (at 364.49 160.02 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6cff6ca9-ff2b-4d99-8204-04588815fdab"))
+(wire (pts (xy 364.49 144.78) (xy 364.49 139.7)) (stroke (width 0) (type default)) (uuid "1717e4b8-8d3c-48d0-bbae-90aed6a19521"))
+(global_label "COOLANT_FLOW_MCU" (shape input) (at 364.49 139.7 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "61297d46-cec3-4e0c-93d5-9fb02d562ec5"))
+(symbol (lib_id "Device:R") (at 240.03 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "95060e80-d514-4cc9-94a4-8533ece8fddf") (property "Reference" "R494" (at 252.73 190.5 0) (effects (font (size 1 1)) (justify left)))(property "Value" "100k" (at 252.73 193.04 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 252.73 195.58 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C25803" (at 252.73 198.12 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "5e52037d-276d-4a6b-b2d5-1cc4fc3bfbe6"))(pin "2" (uuid "f914c4a0-8712-4637-8842-a12d2c709f72"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R494") (unit 1)))))
+(wire (pts (xy 240.03 186.69) (xy 240.03 181.61)) (stroke (width 0) (type default)) (uuid "3dcc149a-7bce-44fc-a06f-53dd5df5501b"))
+(global_label "COOLANT_FLOW_BASE" (shape input) (at 240.03 181.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "70315f6a-26f7-4e1f-8e4d-15b6bfa4b8e5"))
+(wire (pts (xy 240.03 194.31) (xy 240.03 199.39)) (stroke (width 0) (type default)) (uuid "2649de2c-bb0b-44df-8fbb-8a6afe731c64"))
+(global_label "GND" (shape input) (at 240.03 199.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "295262ee-1669-4319-b272-8cc00a1443cc"))
+(symbol (lib_id "Device:R") (at 280.67 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4664cf88-80b3-4a9b-be47-be374d5fc2cd") (property "Reference" "R495" (at 293.37 190.5 0) (effects (font (size 1 1)) (justify left)))(property "Value" "22k" (at 293.37 193.04 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 293.37 195.58 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C31850" (at 293.37 198.12 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "ec773eb3-afd1-450c-9f9a-9506853dc8a6"))(pin "2" (uuid "ee247960-a0f8-4742-be09-124199f869ff"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "R495") (unit 1)))))
+(wire (pts (xy 280.67 186.69) (xy 280.67 181.61)) (stroke (width 0) (type default)) (uuid "83e64e46-4d25-4447-8d26-7fd7cbb9da92"))
+(global_label "+3V3" (shape input) (at 280.67 181.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "30417b42-797d-4eb6-8412-b6acb5034082"))
+(wire (pts (xy 280.67 194.31) (xy 280.67 199.39)) (stroke (width 0) (type default)) (uuid "c915bdfc-90b2-4a5f-bf5e-48f1d8c750d6"))
+(global_label "COOLANT_FLOW_MCU" (shape input) (at 280.67 199.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "1c49568a-57ec-4d38-a74f-7543532c9286"))
+(symbol (lib_id "Device:D") (at 321.31 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6bf3e030-9769-4144-b1fe-6257c4c931db") (property "Reference" "D147" (at 334.01 190.5 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1N4148W-7-F" (at 334.01 193.04 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-123" (at 334.01 195.58 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C83528" (at 334.01 198.12 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "c8f7e4d0-3096-42f3-9c60-1824820ef95d"))(pin "2" (uuid "b2bdd564-a130-435e-82a9-a34a640f93ff"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "D147") (unit 1)))))
+(wire (pts (xy 317.5 190.5) (xy 312.42 190.5)) (stroke (width 0) (type default)) (uuid "0d4c910c-0759-4774-bc12-3a04ee938ec5"))
+(global_label "COOLANT_FLOW_BASE" (shape input) (at 312.42 190.5 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "9407431c-92e3-4be0-81e1-702c83e1d416"))
+(wire (pts (xy 325.12 190.5) (xy 330.2 190.5)) (stroke (width 0) (type default)) (uuid "d64374bd-1703-4222-b3e6-34db9731466a"))
+(global_label "GND" (shape input) (at 330.2 190.5 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "bbdcdcf9-b073-4fdc-9361-704a980db3da"))
+(symbol (lib_id "Device:C") (at 361.95 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a56783a8-bd44-4662-8983-9f46a42bc9b3") (property "Reference" "C483" (at 374.65 190.5 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1n 50V C0G" (at 374.65 193.04 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 374.65 195.58 0) (effects (font (size 1 1)) (justify left) (hide yes)))(property "JLCPCB #" "C77026" (at 374.65 198.12 0) (effects (font (size 1 1)) (justify left) (hide yes))) (pin "1" (uuid "5baed329-ae87-4fb2-b602-61be0cdbddd3"))(pin "2" (uuid "a8d67823-70dd-4d51-9ea1-0e9caea000fd"))(instances (project "Power Distribution Unit" (path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/651ed195-768b-4608-bd51-33d7af980ce4" (reference "C483") (unit 1))))(property "LCSC" "C77026" (at 361.95 190.5 0) (effects (font (size 1 1)) (hide yes))))
+(wire (pts (xy 361.95 186.69) (xy 361.95 181.61)) (stroke (width 0) (type default)) (uuid "76bb7770-9921-45fb-9663-c68f6d348313"))
+(global_label "COOLANT_FLOW_BASE" (shape input) (at 361.95 181.61 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "7595d468-0b9d-47d5-b6b3-a0a9c67179b5"))
+(wire (pts (xy 361.95 194.31) (xy 361.95 199.39)) (stroke (width 0) (type default)) (uuid "292a8d1f-21e2-4906-950e-980ea53e9159"))
+(global_label "GND" (shape input) (at 361.95 199.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "d25126d7-6bcc-4fcb-9fce-dc02c267d144"))
+(text "COOLANT_FLOW / INVERTED INPUT\nContact closed or tach low \u2192 MCU high.\nPull-up diode blocks external back-power into logic supply." (at 214.6 225 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f22023a6-d7b7-495e-997d-56cb733b762e"))
+(text "Three independent tach channels; never connect fan tach outputs together.\nFlow assumes a reed switch or open-collector output referenced to signal ground.\n22k input path limits \u00b128 V wiring faults to approximately 1.3 mA.\nReverse base-emitter clamp protects the transistor on negative input.\n22k output pull-up feeds MCU Schmitt GPIO; use software debounce for reed contacts.\nSignal cable EMC and pulse-rate behavior still require bench verification." (at 25 270 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bd62a133-0daf-475a-80ff-f0c34f57546e"))
+)
