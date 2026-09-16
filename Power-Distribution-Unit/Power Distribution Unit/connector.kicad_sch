@@ -1077,6 +1077,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GNDA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDA"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDA_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDA_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "HARNESS CONNECTOR"
 		(exclude_from_sim no)
@@ -1089,6 +1204,26 @@
 			)
 		)
 		(uuid "0e3160e0-d21c-4aeb-88cf-de9c10a63372")
+	)
+	(text "Inverter_Temp GND"
+		(exclude_from_sim no)
+		(at 70.866 72.644 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1c67f7c4-1c93-4c3b-aa21-5fa05b6ebb5c")
+	)
+	(text "Radiator_Temp GND"
+		(exclude_from_sim no)
+		(at 71.374 75.184 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "66144d91-aab8-4166-82ee-1ca333d40a85")
 	)
 	(text "molex microfit\nfootprint unassigned, waiting to be standardized across all boards\npinout also subject to change\n"
 		(exclude_from_sim no)
@@ -1124,6 +1259,16 @@
 		)
 		(uuid "c61570f9-9732-443f-9ba2-32913e347558")
 	)
+	(text "Moto_Temp GND"
+		(exclude_from_sim no)
+		(at 69.596 70.358 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c9303e17-1155-43f0-8ecf-03ec0766680e")
+	)
 	(text "SHUTDOWN INPUTS"
 		(exclude_from_sim no)
 		(at 115.57 91.186 0)
@@ -1136,41 +1281,85 @@
 		)
 		(uuid "ca205da8-fb1b-490d-8b48-78a63aa18ac9")
 	)
+	(text "Flow_SenseB"
+		(exclude_from_sim no)
+		(at 68.072 77.724 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e9f86dc3-6cae-4509-8278-b902dfc9be15")
+	)
+	(junction
+		(at 59.69 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b160c38-6d8b-4550-b056-ebbcbefea153")
+	)
+	(junction
+		(at 59.69 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "961eb5c4-9a8d-4b70-9b2f-5e758e80c15f")
+	)
+	(junction
+		(at 59.69 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e05dd4ea-9d2f-4f04-9d6f-29e41b74600f")
+	)
 	(no_connect
 		(at 106.68 116.84)
 		(uuid "33f8bc3f-6416-455c-9c69-54c6dcfaeb6a")
 	)
 	(no_connect
-		(at 41.91 50.8)
-		(uuid "5b9e596c-a662-46e7-a17a-556668b64b10")
+		(at 41.91 40.64)
+		(uuid "56aa52aa-8f4f-4f23-97b8-3858edfb4027")
 	)
 	(no_connect
-		(at 41.91 45.72)
-		(uuid "6814c4d6-b3e1-4124-917a-c39635e45219")
+		(at 41.91 82.55)
+		(uuid "6917c4ea-d610-420e-9c8c-51358aa6226b")
 	)
 	(no_connect
 		(at 106.68 121.92)
 		(uuid "6c40b741-7cf8-47b8-8e49-f1355e48209a")
 	)
 	(no_connect
+		(at 41.91 48.26)
+		(uuid "6e937ea5-7cff-4b69-bbf3-82e6d30c4023")
+	)
+	(no_connect
+		(at 41.91 45.72)
+		(uuid "a23a6f5e-5846-40b5-81b4-ef503814f57f")
+	)
+	(no_connect
+		(at 41.91 80.01)
+		(uuid "aa5704c4-c8ef-43a2-a0b4-a27645fa37d7")
+	)
+	(no_connect
 		(at 54.61 38.1)
 		(uuid "aaafcf87-32f5-43ff-9346-4b600dd7e3a6")
 	)
 	(no_connect
-		(at 41.91 40.64)
-		(uuid "b207788f-6772-4ae5-a164-2de470a01107")
+		(at 54.61 80.01)
+		(uuid "b335ccc5-bf79-4b1f-8a6f-d39f4bb311ce")
+	)
+	(no_connect
+		(at 41.91 43.18)
+		(uuid "b9506e90-5737-48fe-b255-48c736902ac4")
 	)
 	(no_connect
 		(at 106.68 119.38)
 		(uuid "eae12dec-8227-43df-bd71-abcbc8fefeda")
 	)
 	(no_connect
-		(at 41.91 43.18)
-		(uuid "ec94fb34-3497-47c2-bbf4-edc7db6ba74f")
+		(at 41.91 50.8)
+		(uuid "eaf694d5-74ab-4b23-b914-a229dc4f32a2")
 	)
 	(no_connect
-		(at 41.91 48.26)
-		(uuid "fe97e7d7-154e-4a45-bb77-e633335a1e8e")
+		(at 54.61 82.55)
+		(uuid "f261f9ee-5536-44cb-a27f-5a616e13f050")
 	)
 	(wire
 		(pts
@@ -1204,6 +1393,36 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 72.39) (xy 59.69 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "146dd585-e8ee-447a-a5fd-0b126710390d")
+	)
+	(wire
+		(pts
+			(xy 59.69 78.74) (xy 59.69 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f26face-4908-4a16-9b6f-26834ed5b813")
+	)
+	(wire
+		(pts
+			(xy 38.1 77.47) (xy 41.91 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2294c671-3c08-4eed-bdc1-497fa3dc7090")
+	)
+	(wire
+		(pts
 			(xy 106.68 63.5) (xy 115.57 63.5)
 		)
 		(stroke
@@ -1224,6 +1443,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 72.39) (xy 54.61 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39580bdc-cfa7-4bde-a974-71faa33b3b80")
+	)
+	(wire
+		(pts
 			(xy 63.5 50.8) (xy 54.61 50.8)
 		)
 		(stroke
@@ -1231,6 +1460,16 @@
 			(type default)
 		)
 		(uuid "3fb62948-7d4b-4e23-a908-a09e11be2e53")
+	)
+	(wire
+		(pts
+			(xy 59.69 74.93) (xy 59.69 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5686cd3e-386c-48aa-a272-e8f92a1b8fe2")
 	)
 	(wire
 		(pts
@@ -1244,6 +1483,46 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 69.85) (xy 41.91 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eba2c38-aa4c-4066-ad90-119049165af3")
+	)
+	(wire
+		(pts
+			(xy 59.69 77.47) (xy 59.69 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72cb16ec-892e-454b-a8d5-9c8fe4d87b37")
+	)
+	(wire
+		(pts
+			(xy 38.1 72.39) (xy 41.91 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72e53826-f8b7-431a-90f6-4bed3e8a9c06")
+	)
+	(wire
+		(pts
+			(xy 59.69 77.47) (xy 54.61 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77b373a6-24e3-4cbc-97c8-39c810bbac8d")
+	)
+	(wire
+		(pts
 			(xy 106.68 81.28) (xy 115.57 81.28)
 		)
 		(stroke
@@ -1251,6 +1530,16 @@
 			(type default)
 		)
 		(uuid "82e57dba-30d8-4878-a772-5bd628ef67e8")
+	)
+	(wire
+		(pts
+			(xy 59.69 69.85) (xy 54.61 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc425f9-f401-4302-8b41-c135d7b6643e")
 	)
 	(wire
 		(pts
@@ -1321,6 +1610,26 @@
 			(type default)
 		)
 		(uuid "c49055e8-19eb-42ff-baf9-864ebc1e0f18")
+	)
+	(wire
+		(pts
+			(xy 59.69 74.93) (xy 54.61 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7e6b309-344f-436a-807b-9f0b7d0b4052")
+	)
+	(wire
+		(pts
+			(xy 38.1 74.93) (xy 41.91 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9b29667-cd3c-4316-8aa5-7cb0a107684b")
 	)
 	(wire
 		(pts
@@ -1411,6 +1720,17 @@
 			(type default)
 		)
 		(uuid "fddb1f76-d16f-45a7-94ff-571485990df9")
+	)
+	(hierarchical_label "Motor_Temp"
+		(shape output)
+		(at 38.1 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "130caaaa-8028-4875-a1aa-6cb851101518")
 	)
 	(hierarchical_label "SHUTDOWN_0_IN"
 		(shape output)
@@ -1533,6 +1853,17 @@
 		)
 		(uuid "739ed0e3-36f2-4538-96a9-577feafc3260")
 	)
+	(hierarchical_label "Flow_SenseA"
+		(shape output)
+		(at 38.1 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "750a3295-d864-4615-bc0a-747fd3c2b5a2")
+	)
 	(hierarchical_label "E_METER_CANL"
 		(shape input)
 		(at 57.15 43.18 0)
@@ -1555,6 +1886,17 @@
 		)
 		(uuid "7ced3d44-6754-4b80-b5b4-bd83734a3883")
 	)
+	(hierarchical_label "Radiator_Temp"
+		(shape output)
+		(at 38.1 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9678a4d9-eb89-467f-ac65-997535c6439f")
+	)
 	(hierarchical_label "CRITICAL_CANL"
 		(shape input)
 		(at 57.15 48.26 0)
@@ -1576,6 +1918,17 @@
 			(justify left)
 		)
 		(uuid "ab90c2ee-54cf-4829-9709-7fda03bb011b")
+	)
+	(hierarchical_label "Inverter_Temp"
+		(shape output)
+		(at 38.1 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aeb81087-e312-4257-ae0c-0ea3047f3beb")
 	)
 	(hierarchical_label "RAD_FANS_24_OUT"
 		(shape input)
@@ -1653,6 +2006,84 @@
 			(justify left)
 		)
 		(uuid "eac2b398-e3d2-4ccc-80d9-8550090d4980")
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 59.69 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "386f8e7d-4672-4d3a-b124-9c855b8b90a9")
+		(property "Reference" "#PWR0100"
+			(at 59.69 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 59.69 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 59.69 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "344232cc-df11-4ab0-9d8d-58081f0efa14")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8dbc56c5-9f82-455e-806c-102e23206d79"
+					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x06_Top_Bottom")
@@ -2177,6 +2608,160 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8dbc56c5-9f82-455e-806c-102e23206d79"
 					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Top_Bottom")
+		(at 46.99 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc2ca10d-ef7d-43eb-8216-d54c24b78b01")
+		(property "Reference" "J7"
+			(at 48.26 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Top_Bottom"
+			(at 48.26 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Link" ""
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "575df7ba-eca9-4bcb-8d4a-91ebae55aed9")
+		)
+		(pin "1"
+			(uuid "64169a34-ebed-4e25-8aa3-3b9b5bd4fc5a")
+		)
+		(pin "2"
+			(uuid "964780c2-5d70-4319-81c2-9a1e4e695c72")
+		)
+		(pin "3"
+			(uuid "829540c3-ec4b-4e5f-a8c9-7129d15e6e5e")
+		)
+		(pin "4"
+			(uuid "bfe7d769-380e-4884-88bc-57663846d247")
+		)
+		(pin "5"
+			(uuid "a3ff4f5c-e3e7-4b84-9c7a-1b463380bd71")
+		)
+		(pin "9"
+			(uuid "8da1d4c9-9f40-4d63-ab7c-750587c8512b")
+		)
+		(pin "10"
+			(uuid "00160877-b448-4bd5-a260-b4750ce5b967")
+		)
+		(pin "11"
+			(uuid "ef3452f2-c040-4d10-96dd-3b0ce0e779fc")
+		)
+		(pin "7"
+			(uuid "05809a1f-8ae5-457b-8892-8200c40e8444")
+		)
+		(pin "12"
+			(uuid "1e648ed1-f08f-4d25-9c68-00f14008c236")
+		)
+		(pin "8"
+			(uuid "2a2c16d5-5293-412a-9ed8-946497508d9a")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8dbc56c5-9f82-455e-806c-102e23206d79"
+					(reference "J7")
 					(unit 1)
 				)
 			)
