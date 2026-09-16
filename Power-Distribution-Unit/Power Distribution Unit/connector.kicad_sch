@@ -1100,6 +1100,18 @@
 		)
 		(uuid "875d1630-2315-4795-9f0c-3eda89ecb35b")
 	)
+	(text "CAN"
+		(exclude_from_sim no)
+		(at 62.23 36.83 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "bb408dc7-2584-4cfa-9aca-750313ba76f2")
+	)
 	(text "POWER OUTPUTS"
 		(exclude_from_sim no)
 		(at 115.316 53.594 0)
@@ -1123,6 +1135,42 @@
 			)
 		)
 		(uuid "ca205da8-fb1b-490d-8b48-78a63aa18ac9")
+	)
+	(no_connect
+		(at 106.68 116.84)
+		(uuid "33f8bc3f-6416-455c-9c69-54c6dcfaeb6a")
+	)
+	(no_connect
+		(at 41.91 50.8)
+		(uuid "5b9e596c-a662-46e7-a17a-556668b64b10")
+	)
+	(no_connect
+		(at 41.91 45.72)
+		(uuid "6814c4d6-b3e1-4124-917a-c39635e45219")
+	)
+	(no_connect
+		(at 106.68 121.92)
+		(uuid "6c40b741-7cf8-47b8-8e49-f1355e48209a")
+	)
+	(no_connect
+		(at 54.61 38.1)
+		(uuid "aaafcf87-32f5-43ff-9346-4b600dd7e3a6")
+	)
+	(no_connect
+		(at 41.91 40.64)
+		(uuid "b207788f-6772-4ae5-a164-2de470a01107")
+	)
+	(no_connect
+		(at 106.68 119.38)
+		(uuid "eae12dec-8227-43df-bd71-abcbc8fefeda")
+	)
+	(no_connect
+		(at 41.91 43.18)
+		(uuid "ec94fb34-3497-47c2-bbf4-edc7db6ba74f")
+	)
+	(no_connect
+		(at 41.91 48.26)
+		(uuid "fe97e7d7-154e-4a45-bb77-e633335a1e8e")
 	)
 	(wire
 		(pts
@@ -1286,6 +1334,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 38.1) (xy 41.91 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2b0c06b-5d16-4947-9742-141af6c091bf")
+	)
+	(wire
+		(pts
 			(xy 106.68 114.3) (xy 115.57 114.3)
 		)
 		(stroke
@@ -1354,58 +1412,6 @@
 		)
 		(uuid "fddb1f76-d16f-45a7-94ff-571485990df9")
 	)
-	(no_connect
-		(at 41.91 38.1)
-		(uuid "6b02cd47-7974-4f59-af79-b87237596435")
-	)
-	(no_connect
-		(at 41.91 40.64)
-		(uuid "b207788f-6772-4ae5-a164-2de470a01107")
-	)
-	(no_connect
-		(at 41.91 43.18)
-		(uuid "ec94fb34-3497-47c2-bbf4-edc7db6ba74f")
-	)
-	(no_connect
-		(at 41.91 45.72)
-		(uuid "6814c4d6-b3e1-4124-917a-c39635e45219")
-	)
-	(no_connect
-		(at 41.91 48.26)
-		(uuid "fe97e7d7-154e-4a45-bb77-e633335a1e8e")
-	)
-	(no_connect
-		(at 41.91 50.8)
-		(uuid "5b9e596c-a662-46e7-a17a-556668b64b10")
-	)
-	(no_connect
-		(at 54.61 38.1)
-		(uuid "aaafcf87-32f5-43ff-9346-4b600dd7e3a6")
-	)
-	(no_connect
-		(at 106.68 116.84)
-		(uuid "33f8bc3f-6416-455c-9c69-54c6dcfaeb6a")
-	)
-	(no_connect
-		(at 106.68 119.38)
-		(uuid "eae12dec-8227-43df-bd71-abcbc8fefeda")
-	)
-	(no_connect
-		(at 106.68 121.92)
-		(uuid "6c40b741-7cf8-47b8-8e49-f1355e48209a")
-	)
-	(text "CAN"
-		(exclude_from_sim no)
-		(at 62.23 36.83 0)
-		(effects
-			(font
-				(size 1.905 1.905)
-				(thickness 0.381)
-				(bold yes)
-			)
-		)
-		(uuid "bb408dc7-2584-4cfa-9aca-750313ba76f2")
-	)
 	(hierarchical_label "SHUTDOWN_0_IN"
 		(shape output)
 		(at 115.57 99.06 0)
@@ -1438,6 +1444,17 @@
 			(justify left)
 		)
 		(uuid "367e89bc-ccac-46b6-8e3c-aaef2e70a67d")
+	)
+	(hierarchical_label "24V_In"
+		(shape input)
+		(at 36.83 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d59aab7-0871-4af1-ab79-7698363ddce2")
 	)
 	(hierarchical_label "BATT_FANS2_24_OUT"
 		(shape input)
@@ -1702,6 +1719,50 @@
 				)
 			)
 		)
+		(property "JLCPCB Link" ""
+			(at 46.99 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 46.99 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 46.99 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 46.99 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "2697f92a-7870-441e-95c7-df979e206851")
 		)
@@ -1802,6 +1863,50 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x10, script generated"
+			(at 101.6 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Link" ""
+			(at 101.6 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 101.6 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 101.6 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 101.6 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -1984,6 +2089,50 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x10, script generated"
+			(at 101.6 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Link" ""
+			(at 101.6 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 101.6 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 101.6 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 101.6 109.22 0)
 			(hide yes)
 			(show_name no)
