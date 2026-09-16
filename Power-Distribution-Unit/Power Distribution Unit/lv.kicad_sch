@@ -2947,6 +2947,168 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "lhre_passives:R_47k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "47k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB #" "C25819"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "303-0603WAF4702T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_47k_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_47k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "lhre_passives:R_5.1k"
 			(pin_numbers
 				(hide yes)
@@ -4879,7 +5041,7 @@
 	)
 	(text "Forward Voltage = 2.65V\nForward Current = 2mA\n"
 		(exclude_from_sim no)
-		(at 232.41 150.622 0)
+		(at 232.41 148.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4924,7 +5086,7 @@
 		)
 		(uuid "f97459ad-67a5-452b-951e-002daf3e6a4e")
 	)
-	(text "3.3 V rail: I = (3.3V−2.65V)/5.1kΩ = 0.13 mA\n5 V rail: I = (5V−2.65V)/15.1kΩ = 0.16 mA\n12 V rail: I = (12V-2.65V)/50kΩ =.19 mA\n24 V rail: I = (24V−2.65V)/100kΩ = 0.21 mA"
+	(text "3.3 V rail: I = (3.3V−2.65V)/5.1kΩ = 0.13 mA\n5 V rail: I = (5V−2.65V)/15.1kΩ = 0.16 mA\n10 V rail: I = (10V-2.65V)/47kΩ = .16 mA\n12 V rail: I = (12V-2.65V)/50kΩ =.19 mA\n24 V rail: I = (24V−2.65V)/100kΩ = 0.21 mA"
 		(exclude_from_sim no)
 		(at 232.41 156.464 0)
 		(effects
@@ -5605,7 +5767,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 124.46) (xy 223.52 127)
+			(xy 217.17 124.46) (xy 217.17 127)
 		)
 		(stroke
 			(width 0)
@@ -5702,6 +5864,16 @@
 			(type default)
 		)
 		(uuid "a1c4184d-66de-4be4-80d9-023190d57347")
+	)
+	(wire
+		(pts
+			(xy 233.68 115.57) (xy 233.68 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a383984a-dd64-430b-ab57-34e3af540e68")
 	)
 	(wire
 		(pts
@@ -6115,7 +6287,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 115.57) (xy 223.52 116.84)
+			(xy 217.17 115.57) (xy 217.17 116.84)
 		)
 		(stroke
 			(width 0)
@@ -7102,7 +7274,7 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:R_5.1k")
-		(at 223.52 120.65 0)
+		(at 217.17 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7113,7 +7285,7 @@
 		(fields_autoplaced yes)
 		(uuid "12dee8cc-5137-4216-a915-46fdae6a229e")
 		(property "Reference" "R33"
-			(at 226.06 119.3799 0)
+			(at 219.71 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7124,7 +7296,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 226.06 121.9199 0)
+			(at 219.71 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7135,7 +7307,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 221.742 120.65 90)
+			(at 215.392 120.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7146,7 +7318,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 120.65 0)
+			(at 217.17 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7157,7 +7329,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 223.52 120.65 0)
+			(at 217.17 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7168,7 +7340,7 @@
 			)
 		)
 		(property "JLCPCB #" "C23186"
-			(at 223.52 120.65 0)
+			(at 217.17 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7179,7 +7351,7 @@
 			)
 		)
 		(property "Mouser #" "303-0603WAF5101T5E"
-			(at 223.52 120.65 0)
+			(at 217.17 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7190,7 +7362,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 223.52 120.65 0)
+			(at 217.17 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7201,7 +7373,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 223.52 120.65 0)
+			(at 217.17 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7212,7 +7384,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 223.52 120.65 0)
+			(at 217.17 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7223,7 +7395,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 223.52 120.65 0)
+			(at 217.17 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9357,7 +9529,7 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:R_5.1k")
-		(at 223.52 130.81 0)
+		(at 217.17 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9368,7 +9540,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a800e1a-7091-4ac0-9c19-c3756115f963")
 		(property "Reference" "R36"
-			(at 226.06 129.5399 0)
+			(at 219.71 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9379,7 +9551,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 226.06 132.0799 0)
+			(at 219.71 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9390,7 +9562,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 221.742 130.81 90)
+			(at 215.392 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9401,7 +9573,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 130.81 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9412,7 +9584,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 223.52 130.81 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9423,7 +9595,7 @@
 			)
 		)
 		(property "JLCPCB #" "C23186"
-			(at 223.52 130.81 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9434,7 +9606,7 @@
 			)
 		)
 		(property "Mouser #" "303-0603WAF5101T5E"
-			(at 223.52 130.81 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9445,7 +9617,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 223.52 130.81 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9456,7 +9628,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 223.52 130.81 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9467,7 +9639,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 223.52 130.81 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9478,7 +9650,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 223.52 130.81 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10708,6 +10880,110 @@
 		)
 	)
 	(symbol
+		(lib_id "lhre_passives:R_47k")
+		(at 233.68 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b8b501c-775f-487a-af22-7f81938138d5")
+		(property "Reference" "R133"
+			(at 236.22 125.7299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 236.22 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 231.902 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 233.68 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C25819"
+			(at 233.68 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "303-0603WAF4702T5E"
+			(at 233.68 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "90415010-6146-490c-84ca-a9a4b0c3d296")
+		)
+		(pin "1"
+			(uuid "4f2b325a-a29a-4441-bc72-fc0a1ef82651")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/92015f4c-be64-4e83-8aea-285d60f6c31a"
+					(reference "R133")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 157.48 38.1 0)
 		(unit 1)
@@ -11466,6 +11742,154 @@
 		)
 	)
 	(symbol
+		(lib_id "lhre_passives:LED_Green")
+		(at 233.68 134.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "714e0287-f0c2-4885-b247-50237b958edc")
+		(property "Reference" "D46"
+			(at 237.49 134.9374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Green"
+			(at 237.49 137.4774 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
+			(at 233.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/308/1/APT1608LZGCK.pdf"
+			(at 233.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 233.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C5246833"
+			(at 233.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "604-APT1608LZGCK"
+			(at 233.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Link" ""
+			(at 233.68 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 233.68 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 233.68 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 233.68 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82baa9a3-3678-4126-bf5c-31c50883a97a")
+		)
+		(pin "2"
+			(uuid "f2cee622-86f0-4243-98a6-2352cbc7f946")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/92015f4c-be64-4e83-8aea-285d60f6c31a"
+					(reference "D46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 163.83 106.68 270)
 		(unit 1)
@@ -11905,7 +12329,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 142.24 0)
+		(at 217.17 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11916,7 +12340,7 @@
 		(fields_autoplaced yes)
 		(uuid "7696fcf0-000c-4811-8174-e3fd12d4a648")
 		(property "Reference" "#PWR057"
-			(at 223.52 148.59 0)
+			(at 217.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11927,7 +12351,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 223.52 147.32 0)
+			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11938,7 +12362,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 142.24 0)
+			(at 217.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11949,7 +12373,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 142.24 0)
+			(at 217.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11960,7 +12384,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 142.24 0)
+			(at 217.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15081,6 +15505,85 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 233.68 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b0d53589-0470-4ba3-a0d1-681ff76179f8")
+		(property "Reference" "#PWR0150"
+			(at 233.68 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 233.68 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e45f2f39-861b-4194-a1ce-df8c33a6b860")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/92015f4c-be64-4e83-8aea-285d60f6c31a"
+					(reference "#PWR0150")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 152.4 127 0)
 		(unit 1)
 		(body_style 1)
@@ -15305,7 +15808,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 223.52 115.57 0)
+		(at 217.17 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15316,7 +15819,7 @@
 		(fields_autoplaced yes)
 		(uuid "bdd5a6c0-6238-4a4d-9109-28adee0d9bf0")
 		(property "Reference" "#PWR048"
-			(at 223.52 119.38 0)
+			(at 217.17 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15327,7 +15830,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 223.52 110.49 0)
+			(at 217.17 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15337,7 +15840,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 115.57 0)
+			(at 217.17 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15348,7 +15851,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 115.57 0)
+			(at 217.17 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15359,7 +15862,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 223.52 115.57 0)
+			(at 217.17 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16129,6 +16632,84 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/92015f4c-be64-4e83-8aea-285d60f6c31a"
 					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+10V")
+		(at 233.68 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d47851ec-19e1-40af-b354-4fcc6f5f9007")
+		(property "Reference" "#PWR0144"
+			(at 233.68 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+10V"
+			(at 233.68 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+10V\""
+			(at 233.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0850a67b-3813-4276-bb35-2ec65f460ea1")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/92015f4c-be64-4e83-8aea-285d60f6c31a"
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -17452,7 +18033,7 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:LED_Green")
-		(at 223.52 138.43 90)
+		(at 217.17 138.43 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17463,7 +18044,7 @@
 		(fields_autoplaced yes)
 		(uuid "fee6ef6a-f5bb-4fa7-a344-f88f5748e4cb")
 		(property "Reference" "D22"
-			(at 227.33 138.7474 90)
+			(at 220.98 138.7474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17474,7 +18055,7 @@
 			)
 		)
 		(property "Value" "Green"
-			(at 227.33 141.2874 90)
+			(at 220.98 141.2874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17485,7 +18066,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
-			(at 223.52 138.43 0)
+			(at 217.17 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17496,7 +18077,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/308/1/APT1608LZGCK.pdf"
-			(at 223.52 138.43 0)
+			(at 217.17 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17507,7 +18088,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 223.52 138.43 0)
+			(at 217.17 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17518,7 +18099,7 @@
 			)
 		)
 		(property "JLCPCB #" "C5246833"
-			(at 223.52 138.43 0)
+			(at 217.17 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17529,7 +18110,7 @@
 			)
 		)
 		(property "Mouser #" "604-APT1608LZGCK"
-			(at 223.52 138.43 0)
+			(at 217.17 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17540,7 +18121,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 223.52 138.43 90)
+			(at 217.17 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17551,7 +18132,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 223.52 138.43 90)
+			(at 217.17 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17562,7 +18143,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 223.52 138.43 90)
+			(at 217.17 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17573,7 +18154,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 223.52 138.43 90)
+			(at 217.17 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
