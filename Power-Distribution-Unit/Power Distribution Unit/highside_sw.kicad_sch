@@ -2349,12 +2349,6 @@
 		(uuid "389b7f94-f709-48dd-a0ec-139225e0ba9b")
 	)
 	(junction
-		(at 172.72 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3ecc4e1a-1c3c-42d2-bd70-e9a5fb5bd141")
-	)
-	(junction
 		(at 124.46 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2371,12 +2365,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "771ca948-0b1e-43cd-904a-c5346160079f")
-	)
-	(junction
-		(at 168.91 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79247c5e-8c32-419b-80da-da2dfb990b08")
 	)
 	(junction
 		(at 134.62 96.52)
@@ -2409,6 +2397,12 @@
 		(uuid "ae7e9158-3ab3-4338-90b4-1ea21425945f")
 	)
 	(junction
+		(at 168.91 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2effa04-ce1a-4649-8a3e-9c1df8bb945e")
+	)
+	(junction
 		(at 143.51 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2419,12 +2413,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd9ea90d-1782-4442-b028-035df48a6538")
-	)
-	(junction
-		(at 168.91 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c1c0e44f-6666-4ecd-80a7-a783a16b2a2e")
 	)
 	(junction
 		(at 196.85 73.66)
@@ -2445,30 +2433,20 @@
 		(uuid "e114c5c4-62eb-48b2-8bc5-f34ba4543fa7")
 	)
 	(junction
-		(at 172.72 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f58cfd2d-f636-469d-a364-45e14371571d")
-	)
-	(junction
 		(at 118.11 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7fd3faf-6f89-4391-a760-84ce00d06fec")
 	)
+	(junction
+		(at 168.91 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc4a0f95-fe6e-4cf2-a08f-c060ad1a4a16")
+	)
 	(no_connect
 		(at 181.61 63.5)
 		(uuid "e7335a75-7ef8-4197-8d5b-d98fd9036b94")
-	)
-	(wire
-		(pts
-			(xy 172.72 96.52) (xy 182.88 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05946c44-4641-43a1-a6bc-cf12eb80cfbe")
 	)
 	(wire
 		(pts
@@ -2552,16 +2530,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 96.52) (xy 168.91 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e51a9a8-5242-4409-b35d-eaca51180307")
-	)
-	(wire
-		(pts
 			(xy 128.27 69.85) (xy 134.62 69.85)
 		)
 		(stroke
@@ -2632,7 +2600,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 96.52) (xy 172.72 96.52)
+			(xy 168.91 96.52) (xy 182.88 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2672,7 +2640,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 88.9) (xy 172.72 88.9)
+			(xy 168.91 88.9) (xy 182.88 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2819,16 +2787,6 @@
 			(type default)
 		)
 		(uuid "b0693759-26c5-4563-a3a6-ae57b4b7ea73")
-	)
-	(wire
-		(pts
-			(xy 172.72 88.9) (xy 182.88 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bda64f91-3395-4ebf-bb59-94720a3edfcf")
 	)
 	(wire
 		(pts
@@ -4799,7 +4757,7 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:R_1k")
-		(at 172.72 92.71 0)
+		(at 168.91 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4810,7 +4768,7 @@
 		(fields_autoplaced yes)
 		(uuid "87eea6c8-d543-4357-b0b6-5aa640b093bf")
 		(property "Reference" "R78"
-			(at 175.26 91.4399 0)
+			(at 171.45 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4821,7 +4779,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 175.26 93.9799 0)
+			(at 171.45 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4832,7 +4790,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 170.942 92.71 90)
+			(at 167.132 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4843,7 +4801,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 92.71 0)
+			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4854,7 +4812,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 172.72 92.71 0)
+			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4865,7 +4823,7 @@
 			)
 		)
 		(property "JLCPCB #" "C21190"
-			(at 172.72 92.71 0)
+			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4876,7 +4834,7 @@
 			)
 		)
 		(property "Mouser #" "303-0603WAF1001T5E"
-			(at 172.72 92.71 0)
+			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4887,7 +4845,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 172.72 92.71 0)
+			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4898,7 +4856,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 172.72 92.71 0)
+			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4909,7 +4867,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 172.72 92.71 0)
+			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4920,7 +4878,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 172.72 92.71 0)
+			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
