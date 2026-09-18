@@ -6382,7 +6382,7 @@
 	)
 	(text "+24V to +5.86V Buck Converter"
 		(exclude_from_sim no)
-		(at 220.218 94.742 0)
+		(at 204.978 94.234 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6392,16 +6392,27 @@
 		)
 		(uuid "48c6bd8e-9719-4732-89ff-5e1beb5b68e6")
 	)
-	(text "Buck needs to output 5.3V:\n-> Using R_{FBT} = (V_{OUT} - V_{REF})/V_{REF} * R_{FBB}\n-> R_{FBT} = (5.3V - 0.6V)/0.6V * (14kOhm) = 109.666kkOhm (~110kOhm)"
+	(text "Buck needs to output 5V:\n-> Using RFBT = (VOUT - VREF)/VREF * RFBB\n-> RFBT = (5V - 0.6V)/0.6V * (13.7kOhm) = 100.47kOhm (~100kOhm)"
 		(exclude_from_sim no)
-		(at 48.514 16.256 0)
+		(at 47.498 19.05 0)
 		(effects
 			(font
 				(size 1.016 1.016)
 			)
 			(justify left)
 		)
-		(uuid "8962043b-2ce0-43ef-88c9-996d662fb8c8")
+		(uuid "5d99a226-51c7-484d-b38f-c1871305cc20")
+	)
+	(text "Buck needs to output 5.86V:\n-> Using RFBT = (VOUT - VREF)/VREF * RFBB\n-> RFBT = (5.86V - 0.6V)/0.6V * (13.7kOhm) = 120.03kOhm (~120kOhm)"
+		(exclude_from_sim no)
+		(at 223.266 94.742 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "adaeec27-61df-4d81-b62c-241d81931914")
 	)
 	(text "LDO Steps Voltage Down\nfrom 5V to 3.3V"
 		(exclude_from_sim no)
