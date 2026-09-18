@@ -1907,10 +1907,6 @@
 		(uuid "9d3fb74f-d6d6-4baf-95de-392630774c1c")
 	)
 	(no_connect
-		(at 67.31 106.68)
-		(uuid "a05a5bb3-e34c-4d4e-9132-3bec02c8576c")
-	)
-	(no_connect
 		(at 67.31 109.22)
 		(uuid "a603a59f-ac62-47b4-8808-d878b2a5452d")
 	)
@@ -2233,6 +2229,16 @@
 			(type default)
 		)
 		(uuid "a7d6003c-74ec-4934-a192-a10e1f97d249")
+	)
+	(wire
+		(pts
+			(xy 109.22 130.81) (xy 125.73 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab52223e-e0fa-4dc2-ad5d-e3eff01582a4")
 	)
 	(wire
 		(pts
@@ -5928,6 +5934,16 @@
 				(justify right)
 			)
 		)
+		(pin "Lamp_Test" input
+			(at 125.73 130.81 180)
+			(uuid "921297d3-c8d9-45cf-ab39-e724f51043bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682"
@@ -6374,16 +6390,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "PA4" bidirectional
-			(at 67.31 106.68 180)
-			(uuid "2a039221-91fe-4942-859a-017c2e1a2250")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "PA5" bidirectional
@@ -6939,6 +6945,16 @@
 		(pin "SDS15" bidirectional
 			(at 109.22 153.67 0)
 			(uuid "8bebc4b5-4940-44fc-a85c-be0322f34743")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Lamp_Test" output
+			(at 109.22 130.81 0)
+			(uuid "3c2d66c7-5eda-4730-9aef-eef92ecd91c9")
 			(effects
 				(font
 					(size 1.27 1.27)
