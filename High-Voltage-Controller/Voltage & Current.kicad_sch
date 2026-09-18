@@ -5032,6 +5032,12 @@
 		(uuid "36a22e43-8b1d-45bb-8dda-d9ab314f6ecc")
 	)
 	(junction
+		(at 246.38 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c6db268-793c-4f2f-bfee-d52b2fff248d")
+	)
+	(junction
 		(at 129.54 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5909,7 +5915,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 105.41) (xy 255.27 99.06)
+			(xy 262.89 105.41) (xy 262.89 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6069,6 +6075,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 102.87) (xy 242.57 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae81c915-600f-46b3-a651-5d1f33477544")
+	)
+	(wire
+		(pts
 			(xy 29.21 78.74) (xy 39.37 78.74)
 		)
 		(stroke
@@ -6129,7 +6145,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 105.41) (xy 255.27 105.41)
+			(xy 242.57 105.41) (xy 262.89 105.41)
 		)
 		(stroke
 			(width 0)
@@ -6146,6 +6162,16 @@
 			(type default)
 		)
 		(uuid "bd08557d-df2f-44c1-b67c-7498b634546f")
+	)
+	(wire
+		(pts
+			(xy 250.19 102.87) (xy 246.38 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2f3aa94-c1aa-4242-bb25-4d3a144993a8")
 	)
 	(wire
 		(pts
@@ -6712,7 +6738,7 @@
 	)
 	(hierarchical_label "Lamp_Test"
 		(shape input)
-		(at 242.57 102.87 0)
+		(at 250.19 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11771,6 +11797,154 @@
 		)
 	)
 	(symbol
+		(lib_id "lhre_passives:R_10k")
+		(at 246.38 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67bfb4eb-657f-49e1-889a-a2dc3fdd2d73")
+		(property "Reference" "R93"
+			(at 248.92 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 248.92 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 244.602 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C25804"
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "303-0603WAF1002T5E"
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89f0cde9-b372-4ed7-8b77-f1b14e19bfa9")
+		)
+		(pin "2"
+			(uuid "d03728bc-6128-4540-b175-f4175718c0a5")
+		)
+		(instances
+			(project "HighVoltageController"
+				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
+					(reference "R93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 129.54 39.37 0)
 		(unit 1)
@@ -13085,6 +13259,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 246.38 95.25 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3d4d58a-ce7e-41b4-8360-cdfa0e51c4ec")
+		(property "Reference" "#PWR02"
+			(at 246.38 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88afda00-321d-4636-b714-1b49e644383d")
+		)
+		(instances
+			(project "HighVoltageController"
+				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/d1d846f5-d8b4-42c2-879a-8ea8cb6c8509"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 265.43 39.37 0)
 		(unit 1)
@@ -14258,7 +14510,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 255.27 99.06 0)
+		(at 262.89 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14269,7 +14521,7 @@
 		(fields_autoplaced yes)
 		(uuid "cda1c45d-cac2-4168-a580-54cc16ac83f1")
 		(property "Reference" "#PWR0131"
-			(at 255.27 102.87 0)
+			(at 262.89 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14280,7 +14532,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 255.27 93.98 0)
+			(at 262.89 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14290,7 +14542,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 99.06 0)
+			(at 262.89 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14301,7 +14553,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 99.06 0)
+			(at 262.89 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14312,7 +14564,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 255.27 99.06 0)
+			(at 262.89 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
