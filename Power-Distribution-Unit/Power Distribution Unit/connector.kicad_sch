@@ -1259,7 +1259,7 @@
 		)
 		(uuid "c61570f9-9732-443f-9ba2-32913e347558")
 	)
-	(text "Moto_Temp GND"
+	(text "Motor_Temp GND"
 		(exclude_from_sim no)
 		(at 69.596 70.358 0)
 		(effects
@@ -1314,10 +1314,6 @@
 		(uuid "33f8bc3f-6416-455c-9c69-54c6dcfaeb6a")
 	)
 	(no_connect
-		(at 41.91 40.64)
-		(uuid "56aa52aa-8f4f-4f23-97b8-3858edfb4027")
-	)
-	(no_connect
 		(at 41.91 82.55)
 		(uuid "6917c4ea-d610-420e-9c8c-51358aa6226b")
 	)
@@ -1330,10 +1326,6 @@
 		(uuid "6e937ea5-7cff-4b69-bbf3-82e6d30c4023")
 	)
 	(no_connect
-		(at 41.91 45.72)
-		(uuid "a23a6f5e-5846-40b5-81b4-ef503814f57f")
-	)
-	(no_connect
 		(at 41.91 80.01)
 		(uuid "aa5704c4-c8ef-43a2-a0b4-a27645fa37d7")
 	)
@@ -1344,10 +1336,6 @@
 	(no_connect
 		(at 54.61 80.01)
 		(uuid "b335ccc5-bf79-4b1f-8a6f-d39f4bb311ce")
-	)
-	(no_connect
-		(at 41.91 43.18)
-		(uuid "b9506e90-5737-48fe-b255-48c736902ac4")
 	)
 	(no_connect
 		(at 106.68 119.38)
@@ -1593,6 +1581,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 40.64) (xy 41.91 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beaa7c81-3db4-4cf3-b9a3-2e86b37ccf57")
+	)
+	(wire
+		(pts
 			(xy 54.61 48.26) (xy 57.15 48.26)
 		)
 		(stroke
@@ -1703,6 +1701,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 45.72) (xy 41.91 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4dac67e-1cd1-4ca7-9005-cfb1beba1b42")
+	)
+	(wire
+		(pts
 			(xy 106.68 60.96) (xy 115.57 60.96)
 		)
 		(stroke
@@ -1710,6 +1718,16 @@
 			(type default)
 		)
 		(uuid "f7377005-f156-446e-9c56-47a3cb14f2b3")
+	)
+	(wire
+		(pts
+			(xy 36.83 43.18) (xy 41.91 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f86a6c63-5510-42b4-8350-4c6a5412095b")
 	)
 	(wire
 		(pts
@@ -1842,6 +1860,17 @@
 		)
 		(uuid "6e7236a8-a070-4ebc-b24f-aa28a2568529")
 	)
+	(hierarchical_label "RAD_FANS_PWM_OUT"
+		(shape input)
+		(at 36.83 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7287c07c-cf9d-4537-9192-1c812ac8c2f4")
+	)
 	(hierarchical_label "SHUTDOWN_13_IN"
 		(shape output)
 		(at 115.57 109.22 0)
@@ -1919,6 +1948,17 @@
 		)
 		(uuid "ab90c2ee-54cf-4829-9709-7fda03bb011b")
 	)
+	(hierarchical_label "BATT_FANS2_PWM_OUT"
+		(shape input)
+		(at 36.83 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ac17b29a-2c1c-4dec-8ef1-ae3666a0d4b1")
+	)
 	(hierarchical_label "Inverter_Temp"
 		(shape output)
 		(at 38.1 72.39 180)
@@ -1951,6 +1991,17 @@
 			(justify left)
 		)
 		(uuid "b3d85bdb-f6a1-468d-8837-8de886d5d669")
+	)
+	(hierarchical_label "BATT_FANS1_PWM_OUT"
+		(shape input)
+		(at 36.83 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b8e09163-af81-4575-b2a5-3406be0c2421")
 	)
 	(hierarchical_label "E_METER_CANH"
 		(shape input)
