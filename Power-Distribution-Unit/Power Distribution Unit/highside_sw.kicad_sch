@@ -715,6 +715,24 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 15.24 16.51 180)
+					(length 5.08)
+					(name "GND_PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -2587,6 +2605,16 @@
 			(type default)
 		)
 		(uuid "4632dbaa-0726-4640-a687-1ab799e59789")
+	)
+	(wire
+		(pts
+			(xy 181.61 53.34) (xy 185.42 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f949249-c05d-4330-b5e4-adb6a7d9c5f8")
 	)
 	(wire
 		(pts
@@ -6285,6 +6313,9 @@
 		(pin "13"
 			(uuid "7021525f-1578-4606-b309-a5bcb9af06d5")
 		)
+		(pin "15"
+			(uuid "2b475451-8740-428a-9c86-bb7fa0ab840b")
+		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/3d3f5cea-7c44-49a2-b09c-39817c99f83f"
@@ -6578,6 +6609,120 @@
 				)
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/f3f27f60-d6d8-4967-a203-7dbb5267e206"
 					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3d9798d-307f-434f-a061-d51c50ecfa85")
+		(property "Reference" "#PWR0152"
+			(at 185.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 185.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c26a09d9-3f95-4b5a-adfd-4b53077fd542")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/3d3f5cea-7c44-49a2-b09c-39817c99f83f"
+					(reference "#PWR0153")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/5a879750-5d2f-4261-9673-07a90c9d97f3"
+					(reference "#PWR0161")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/66d21910-acc3-49c4-a457-98186e113980"
+					(reference "#PWR0179")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/8f2465dd-3707-4e46-81dc-9a0ca1036e2f"
+					(reference "#PWR0154")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/9b6182d0-f6e6-4654-a08f-cbd24d07c8d9"
+					(reference "#PWR0168")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/bdf01e0a-7fdb-4d6d-9c1b-18dbff46f420"
+					(reference "#PWR0190")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/be50ced5-bb51-4b0d-a44f-75279aba7a3d"
+					(reference "#PWR0162")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/e4dac67c-158a-4f7f-aa1b-7c105de27cd7"
+					(reference "#PWR0152")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/e562e7ce-55cb-485e-83a8-b84919d8d6ed"
+					(reference "#PWR0160")
+					(unit 1)
+				)
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/8a01439a-baa2-4a8a-bb55-8ecb354db240/f3f27f60-d6d8-4967-a203-7dbb5267e206"
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)

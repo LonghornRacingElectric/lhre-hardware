@@ -5782,6 +5782,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 154.94 152.4 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0165d1a2-f48e-44dd-b057-0a3d15b8ed2b")
+		(property "Reference" "D63"
+			(at 157.988 151.1299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF30A"
+			(at 157.988 153.6699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
+			(at 150.495 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at 154.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
+			(at 154.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b50ba53d-853d-4d82-8653-b01d9e061b02")
+		)
+		(pin "1"
+			(uuid "234ee363-a049-416e-af26-23fda94a8cf1")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
+					(reference "D63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 185.42 158.75 0)
 		(unit 1)
@@ -6095,7 +6199,7 @@
 	)
 	(symbol
 		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 53.34 157.48 270)
+		(at 53.34 115.57 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6104,9 +6208,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0b91ba14-f601-46fa-8416-de635dd71ab4")
-		(property "Reference" "D56"
-			(at 56.388 156.2099 90)
+		(uuid "0aa0262d-8cae-4403-8f73-490eef0c9d19")
+		(property "Reference" "D57"
+			(at 56.388 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6116,8 +6220,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
-			(at 56.388 158.7499 90)
+		(property "Value" "SMF30A"
+			(at 56.388 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6128,7 +6232,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 48.895 157.48 0)
+			(at 48.895 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6139,7 +6243,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 53.34 157.48 0)
+			(at 53.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6150,7 +6254,7 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 53.34 157.48 0)
+			(at 53.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6160,8 +6264,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
-			(at 53.34 157.48 0)
+		(property "Mouser #" "637-SMF30A"
+			(at 53.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6171,85 +6275,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 53.34 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 53.34 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 53.34 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 53.34 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 53.34 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 53.34 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 53.34 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 53.34 157.48 90)
+		(property "JLCPCB #" "C720060"
+			(at 53.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6260,15 +6287,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "4c26dab3-fad8-4a5b-9567-c91505dfff66")
+			(uuid "0b6f3af9-f251-45ea-bbf4-c709eb7c5194")
 		)
 		(pin "1"
-			(uuid "09fd2cde-96c9-4c4b-86e7-e9cb071b66f4")
+			(uuid "c6663b4a-ccde-4707-be8f-7048b52de956")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D56")
+					(reference "D57")
 					(unit 1)
 				)
 			)
@@ -6815,187 +6842,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 111.76 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "19895421-c750-4547-ad24-6b20801f730a")
-		(property "Reference" "D61"
-			(at 157.988 110.4899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF26A"
-			(at 157.988 113.0299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e848f29a-a177-483f-8ed8-14e2b7524266")
-		)
-		(pin "1"
-			(uuid "3239ce96-9cb8-46ac-8945-336bc9748d28")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "lhre_passives:R_1k")
 		(at 254 43.18 90)
 		(unit 1)
@@ -7164,7 +7010,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
+		(property "Value" "SMF30A"
 			(at 56.388 52.0699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7208,7 +7054,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
+		(property "Mouser #" "637-SMF30A"
 			(at 53.34 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7219,85 +7065,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
+		(property "JLCPCB #" "C720060"
 			(at 53.34 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 53.34 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 53.34 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 53.34 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 53.34 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 53.34 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 53.34 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 53.34 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7730,7 +7499,7 @@
 	)
 	(symbol
 		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 233.68 270)
+		(at 53.34 95.25 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7739,9 +7508,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "27ae55d2-7386-44b5-8282-96e02d635f51")
-		(property "Reference" "D67"
-			(at 157.988 232.4099 90)
+		(uuid "3045095b-588b-4edd-bf67-53d85743dc28")
+		(property "Reference" "D56"
+			(at 56.388 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7751,8 +7520,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
-			(at 157.988 234.9499 90)
+		(property "Value" "SMF30A"
+			(at 56.388 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7763,7 +7532,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 233.68 0)
+			(at 48.895 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7774,7 +7543,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 233.68 0)
+			(at 53.34 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7785,7 +7554,7 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 233.68 0)
+			(at 53.34 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7795,8 +7564,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 233.68 0)
+		(property "Mouser #" "637-SMF30A"
+			(at 53.34 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7806,85 +7575,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 233.68 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 233.68 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 233.68 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 233.68 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 233.68 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 233.68 90)
+		(property "JLCPCB #" "C720060"
+			(at 53.34 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7895,15 +7587,119 @@
 			)
 		)
 		(pin "2"
-			(uuid "cc60b717-e24d-417d-9f38-d20e1ee7d842")
+			(uuid "b33ddb35-00ec-46b8-a817-b86995e58a7f")
 		)
 		(pin "1"
-			(uuid "43a9e8e0-50d0-4bf9-af85-6ad1484780e9")
+			(uuid "9ccb3231-c6d8-41e9-8f27-46b7fd0fc505")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D67")
+					(reference "D56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 53.34 157.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "35d1003e-e324-4919-860d-e5f6fbf959c3")
+		(property "Reference" "D79"
+			(at 56.388 156.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF30A"
+			(at 56.388 158.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
+			(at 48.895 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at 53.34 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
+			(at 53.34 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "637-SMF30A"
+			(at 53.34 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C720060"
+			(at 53.34 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "78e89048-bca0-4677-b202-808ce393fbb8")
+		)
+		(pin "1"
+			(uuid "7a5f4b78-96cf-4d03-a87f-3fc5fed04a6c")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
+					(reference "D79")
 					(unit 1)
 				)
 			)
@@ -8270,187 +8066,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 53.34 177.8 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ee13212-1094-451a-a07e-138197be4bac")
-		(property "Reference" "D57"
-			(at 56.388 176.5299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF26A"
-			(at 56.388 179.0699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 48.895 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 53.34 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 53.34 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "637-SMF26A"
-			(at 53.34 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 53.34 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 53.34 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 53.34 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 53.34 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 53.34 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 53.34 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 53.34 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 53.34 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "91c2ccc4-fa61-406c-81b7-da44d0000030")
-		)
-		(pin "1"
-			(uuid "38da68cd-27f5-4d11-ac5e-db657a9e1578")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 269.24 104.14 0)
 		(unit 1)
@@ -8703,187 +8318,6 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
 					(reference "R197")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 193.04 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "41ce1882-6296-43a9-a859-c9e6d9d46868")
-		(property "Reference" "D65"
-			(at 157.988 191.7699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF26A"
-			(at 157.988 194.3099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 193.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 193.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 193.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 193.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 193.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 193.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1be3222e-c101-4db7-916e-3fceda7bb91b")
-		)
-		(pin "1"
-			(uuid "57bc459e-0118-44ff-bfbd-fad757f847d5")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D65")
 					(unit 1)
 				)
 			)
@@ -9227,187 +8661,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 152.4 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "47f937ba-008a-4695-bf95-e9ba3f3a9369")
-		(property "Reference" "D63"
-			(at 157.988 151.1299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF26A"
-			(at 157.988 153.6699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fb0545c1-fe8d-4298-b5d2-4ef90db4bf73")
-		)
-		(pin "1"
-			(uuid "92e4e10a-2aca-42f9-9391-33117f9fc885")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D63")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "lhre_passives:R_10k")
 		(at 347.98 101.6 0)
 		(unit 1)
@@ -9634,187 +8887,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 52.07 73.66 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4c568a37-f032-4d01-97ca-35662f7ffd1c")
-		(property "Reference" "D55"
-			(at 55.118 72.3899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF26A"
-			(at 55.118 74.9299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 47.625 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 52.07 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 52.07 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "637-SMF26A"
-			(at 52.07 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 52.07 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 52.07 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 52.07 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 52.07 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 52.07 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 52.07 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 52.07 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 52.07 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e3e303a1-ccad-487f-8acb-1ed7a6894728")
-		)
-		(pin "1"
-			(uuid "b21314be-8978-4eeb-94d9-dfda68430001")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D55")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "lhre_passives:R_1k")
 		(at 255.27 93.98 90)
 		(unit 1)
@@ -9955,6 +9027,110 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
 					(reference "R125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 154.94 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "508cdb69-03ad-4020-947b-dc49085c89c2")
+		(property "Reference" "D60"
+			(at 157.988 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF30A"
+			(at 157.988 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
+			(at 150.495 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at 154.94 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
+			(at 154.94 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6d9ce0c4-e2a9-4fc7-b92d-4b6577de1117")
+		)
+		(pin "1"
+			(uuid "548adbad-2bc0-4b78-ab76-d4bc97fae05f")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
+					(reference "D60")
 					(unit 1)
 				)
 			)
@@ -10443,368 +9619,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 50.8 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "630b8cab-630e-4724-b569-b51d3ae6f148")
-		(property "Reference" "D58"
-			(at 157.988 49.5299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF26A"
-			(at 157.988 52.0699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7570680e-02b0-4dc5-9308-f8513632aace")
-		)
-		(pin "1"
-			(uuid "591c44a6-ceb4-4477-96ef-f68f054c0c35")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 172.72 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "66752b7b-2108-45fc-8e11-33caeebb85f3")
-		(property "Reference" "D64"
-			(at 157.988 171.4499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF26A"
-			(at 157.988 173.9899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 172.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 172.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 172.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 172.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 172.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 172.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "932dfe57-8e6f-4859-b50c-9b0fed6576cd")
-		)
-		(pin "1"
-			(uuid "123f4234-1c3b-41d9-970b-85f3ffa0cd58")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 163.83 86.36 90)
 		(unit 1)
@@ -11064,7 +9878,7 @@
 	)
 	(symbol
 		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 71.12 270)
+		(at 52.07 135.89 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11073,9 +9887,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6cd19c07-268b-4cb8-9a1e-b0f3e2faa727")
-		(property "Reference" "D59"
-			(at 157.988 69.8499 90)
+		(uuid "70129d52-08e5-45a6-84a1-0ed814e0c59f")
+		(property "Reference" "D78"
+			(at 55.118 134.6199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11085,8 +9899,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
-			(at 157.988 72.3899 90)
+		(property "Value" "SMF30A"
+			(at 55.118 137.1599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11097,7 +9911,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 71.12 0)
+			(at 47.625 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11108,7 +9922,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 71.12 0)
+			(at 52.07 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11119,7 +9933,7 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 71.12 0)
+			(at 52.07 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11129,8 +9943,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 71.12 0)
+		(property "Mouser #" "637-SMF30A"
+			(at 52.07 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11140,85 +9954,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 71.12 90)
+		(property "JLCPCB #" "C720060"
+			(at 52.07 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11229,15 +9966,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "b3517fb3-dcc2-43a9-825e-e7d346b8d3f7")
+			(uuid "5c7f145b-7e7a-4dd8-b74a-cc95132cddd9")
 		)
 		(pin "1"
-			(uuid "784450c4-1fc6-4777-b148-d61876c773eb")
+			(uuid "b60fde18-17ca-4783-be95-f2d1e190c32b")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D59")
+					(reference "D78")
 					(unit 1)
 				)
 			)
@@ -12457,7 +11194,7 @@
 	)
 	(symbol
 		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 132.08 270)
+		(at 52.07 73.66 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12466,9 +11203,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "86f6df87-3854-4cb0-b16d-1d9bb982204a")
-		(property "Reference" "D62"
-			(at 157.988 130.8099 90)
+		(uuid "8934afe5-1b67-4843-9092-e169f5fbec2e")
+		(property "Reference" "D55"
+			(at 55.118 72.3899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12478,8 +11215,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
-			(at 157.988 133.3499 90)
+		(property "Value" "SMF30A"
+			(at 55.118 74.9299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12490,7 +11227,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 132.08 0)
+			(at 47.625 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12501,7 +11238,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 132.08 0)
+			(at 52.07 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12512,7 +11249,7 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 132.08 0)
+			(at 52.07 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12522,8 +11259,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 132.08 0)
+		(property "Mouser #" "637-SMF30A"
+			(at 52.07 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12533,85 +11270,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 132.08 90)
+		(property "JLCPCB #" "C720060"
+			(at 52.07 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12622,15 +11282,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "a2077b50-fc38-4d60-8c74-f0f34af8878c")
+			(uuid "0ef8c5db-c147-47b5-a7c9-1574c10aff0f")
 		)
 		(pin "1"
-			(uuid "c45f92ae-77a1-4743-b15c-48ef46cd6033")
+			(uuid "88012da3-5a99-4da8-b72e-3fc520cb3701")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D62")
+					(reference "D55")
 					(unit 1)
 				)
 			)
@@ -12998,7 +11658,7 @@
 	)
 	(symbol
 		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 53.34 115.57 270)
+		(at 53.34 177.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13007,9 +11667,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8e636f05-9978-4b1d-a927-a7d23bac6895")
-		(property "Reference" "D29"
-			(at 56.388 114.2999 90)
+		(uuid "8eff6894-e8f6-4405-8a85-8f19edf56742")
+		(property "Reference" "D80"
+			(at 56.388 176.5299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13019,8 +11679,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
-			(at 56.388 116.8399 90)
+		(property "Value" "SMF30A"
+			(at 56.388 179.0699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13031,7 +11691,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 48.895 115.57 0)
+			(at 48.895 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13042,7 +11702,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 53.34 115.57 0)
+			(at 53.34 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13053,7 +11713,7 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 53.34 115.57 0)
+			(at 53.34 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13063,8 +11723,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
-			(at 53.34 115.57 0)
+		(property "Mouser #" "637-SMF30A"
+			(at 53.34 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13074,85 +11734,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 53.34 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 53.34 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 53.34 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 53.34 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 53.34 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 53.34 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 53.34 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 53.34 115.57 90)
+		(property "JLCPCB #" "C720060"
+			(at 53.34 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13163,15 +11746,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "0bd3b001-fc2e-4ef2-8672-bc15f39b976b")
+			(uuid "67fafb40-4ff5-4667-a11c-317d298d7810")
 		)
 		(pin "1"
-			(uuid "4b3cbc7b-4b8c-41a9-96e5-eca2867331fa")
+			(uuid "7bb0cf25-0e6e-4c3c-a710-5bc56845e344")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D29")
+					(reference "D80")
 					(unit 1)
 				)
 			)
@@ -13797,7 +12380,7 @@
 	)
 	(symbol
 		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 91.44 270)
+		(at 154.94 213.36 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13806,9 +12389,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9e0d2915-cbcf-481c-a67b-950f1a79d2e8")
-		(property "Reference" "D60"
-			(at 157.988 90.1699 90)
+		(uuid "9bc39411-993b-4c6b-867e-bb29428281aa")
+		(property "Reference" "D66"
+			(at 157.988 212.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13818,8 +12401,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
-			(at 157.988 92.7099 90)
+		(property "Value" "SMF30A"
+			(at 157.988 214.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13830,7 +12413,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 91.44 0)
+			(at 150.495 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13841,7 +12424,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 91.44 0)
+			(at 154.94 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13852,7 +12435,7 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 91.44 0)
+			(at 154.94 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13862,8 +12445,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 91.44 0)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13873,85 +12456,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 91.44 90)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13962,15 +12468,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "2149897b-d1de-40fd-8928-244302c6dc7e")
+			(uuid "439741af-75d3-4213-b8dc-b3c672ce6f7f")
 		)
 		(pin "1"
-			(uuid "752b0abb-cdae-48df-a518-613e3a05950b")
+			(uuid "1d2f6f16-b16d-4741-8bdf-aad444af9c1b")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D60")
+					(reference "D66")
 					(unit 1)
 				)
 			)
@@ -15195,6 +13701,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 154.94 233.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1af6d4d-32f5-41d9-861e-98a9aff05eef")
+		(property "Reference" "D67"
+			(at 157.988 232.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF30A"
+			(at 157.988 234.9499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
+			(at 150.495 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at 154.94 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
+			(at 154.94 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e08c9e01-6de6-4ce2-9ece-e4c7e3635bf6")
+		)
+		(pin "1"
+			(uuid "5c8e96e4-0e7a-4641-88d9-e57380a15520")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
+					(reference "D67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 163.83 208.28 90)
 		(unit 1)
@@ -15751,7 +14361,7 @@
 	)
 	(symbol
 		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 154.94 213.36 270)
+		(at 154.94 172.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15760,9 +14370,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c30ebf15-b0d6-4526-b40e-3736256cbf2b")
-		(property "Reference" "D66"
-			(at 157.988 212.0899 90)
+		(uuid "c1de7ac8-c42c-4412-8431-6177c31ed71c")
+		(property "Reference" "D64"
+			(at 157.988 171.4499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15772,8 +14382,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
-			(at 157.988 214.6299 90)
+		(property "Value" "SMF30A"
+			(at 157.988 173.9899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15784,7 +14394,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 150.495 213.36 0)
+			(at 150.495 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15795,7 +14405,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 154.94 213.36 0)
+			(at 154.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15806,7 +14416,7 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 154.94 213.36 0)
+			(at 154.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15816,8 +14426,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
-			(at 154.94 213.36 0)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15827,85 +14437,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 154.94 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 154.94 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 154.94 213.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 154.94 213.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 154.94 213.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 154.94 213.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 213.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 213.36 90)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15916,15 +14449,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "c9f71c0a-4719-4f83-9a06-ba4cca8be1d6")
+			(uuid "2201baf2-dbe8-4496-bc80-4f251fe7c8ba")
 		)
 		(pin "1"
-			(uuid "fee5ec0d-a251-40d1-b1de-58e7e4e04ad3")
+			(uuid "2c0fb66e-58e2-4c39-b9b7-d1f474037e9d")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D66")
+					(reference "D64")
 					(unit 1)
 				)
 			)
@@ -17420,6 +15953,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 154.94 111.76 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d837b9bc-cb45-4d6f-80a5-2cd7a8755106")
+		(property "Reference" "D61"
+			(at 157.988 110.4899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF30A"
+			(at 157.988 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
+			(at 150.495 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at 154.94 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
+			(at 154.94 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e8f1a0e6-47a1-4701-a8e1-c42c189a69fc")
+		)
+		(pin "1"
+			(uuid "4d5ceb98-568b-4e12-8eef-2a8888e87280")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
+					(reference "D61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 185.42 97.79 0)
 		(unit 1)
@@ -17492,6 +16129,110 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
 					(reference "#PWR0215")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 154.94 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "de4582c2-729c-4793-931a-8a2a589c07f7")
+		(property "Reference" "D58"
+			(at 157.988 49.5299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF30A"
+			(at 157.988 52.0699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
+			(at 150.495 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d446c941-55c3-4456-a348-64ce4af2dbc7")
+		)
+		(pin "1"
+			(uuid "d94f18dd-6339-466e-91f0-1fbf10c496ac")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
+					(reference "D58")
 					(unit 1)
 				)
 			)
@@ -17859,6 +16600,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 154.94 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e1a8e884-5f6f-4255-aae4-b3d497de3060")
+		(property "Reference" "D62"
+			(at 157.988 130.8099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF30A"
+			(at 157.988 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
+			(at 150.495 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "318ea2d1-5abf-4f35-8949-40b30a12323a")
+		)
+		(pin "1"
+			(uuid "44777ef6-237e-46de-a5cb-0ab89b2104b5")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
+					(reference "D62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 185.42 138.43 0)
 		(unit 1)
@@ -18119,7 +16964,7 @@
 	)
 	(symbol
 		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 52.07 135.89 270)
+		(at 154.94 193.04 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18128,9 +16973,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ed3b392e-3b6d-4913-b5a4-a507a2f5f788")
-		(property "Reference" "D19"
-			(at 55.118 134.6199 90)
+		(uuid "e5de3dd6-0ab8-434f-b4f4-ba9dabe4c432")
+		(property "Reference" "D65"
+			(at 157.988 191.7699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18140,8 +16985,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF26A"
-			(at 55.118 137.1599 90)
+		(property "Value" "SMF30A"
+			(at 157.988 194.3099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18152,7 +16997,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 47.625 135.89 0)
+			(at 150.495 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18163,7 +17008,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 52.07 135.89 0)
+			(at 154.94 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18174,7 +17019,7 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 52.07 135.89 0)
+			(at 154.94 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18184,8 +17029,8 @@
 				)
 			)
 		)
-		(property "Mouser #" "637-SMF26A"
-			(at 52.07 135.89 0)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18195,85 +17040,8 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 52.07 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 52.07 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 52.07 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 52.07 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 52.07 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 52.07 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 52.07 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 52.07 135.89 90)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18284,15 +17052,119 @@
 			)
 		)
 		(pin "2"
-			(uuid "1a9f1840-01ed-4d98-b447-3663f9084ba9")
+			(uuid "562217bf-b4d7-49c3-a0bc-30a06e7a7e01")
 		)
 		(pin "1"
-			(uuid "0eca50d6-4673-47c5-b380-c9c5381b8055")
+			(uuid "6d62dab8-533c-453c-84f8-58fb9b866edf")
 		)
 		(instances
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D19")
+					(reference "D65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 154.94 71.12 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed6f3efd-6b45-4c85-b39b-14e97c00291f")
+		(property "Reference" "D59"
+			(at 157.988 69.8499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF30A"
+			(at 157.988 72.3899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
+			(at 150.495 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at 154.94 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
+			(at 154.94 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "637-SMF30A"
+			(at 154.94 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C720060"
+			(at 154.94 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fe9fac62-9826-496e-bf23-d6ee4abbedc7")
+		)
+		(pin "1"
+			(uuid "c5a43fbb-0d4c-4cd2-9df5-694a7fbc19d8")
+		)
+		(instances
+			(project "Power Distribution Unit"
+				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
+					(reference "D59")
 					(unit 1)
 				)
 			)
@@ -18551,187 +17423,6 @@
 			(project "Power Distribution Unit"
 				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
 					(reference "#PWR0216")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:PTVS5V0Z1USK")
-		(at 53.34 95.25 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f4cc4df7-003c-415c-b03f-2acf531a8851")
-		(property "Reference" "D28"
-			(at 56.388 93.9799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF26A"
-			(at 56.388 96.5199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:SOD-123FL"
-			(at 48.895 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
-			(at 53.34 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 7700W, 24V, Bidirectional, Super Clamp TVS, Automotive Qualified"
-			(at 53.34 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "637-SMF26A"
-			(at 53.34 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Diotec-Semiconductor/SMF26A?qs=OlC7AqGiEDn%2F0SaCHY6soA%3D%3D&srsltid=AfmBOoo9WVbljckezHNLOyhQUNPF7dsUO4xlipBTCjlr6QfSxOc5bAX2"
-			(at 53.34 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C7466397"
-			(at 53.34 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 53.34 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC #" "SMF26A"
-			(at 53.34 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Link" ""
-			(at 53.34 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 53.34 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 53.34 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 53.34 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "70298646-e848-4c7d-b03b-cd708fa84a6f")
-		)
-		(pin "1"
-			(uuid "7d162d4c-1fd7-4c2f-95b4-4171ca4c685a")
-		)
-		(instances
-			(project "Power Distribution Unit"
-				(path "/b17a16a8-b1ad-43ff-aed6-fd46d7e3c569/eed2d367-5ae9-4f2d-8b75-2b17e1680160"
-					(reference "D28")
 					(unit 1)
 				)
 			)
