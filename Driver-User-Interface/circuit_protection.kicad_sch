@@ -412,6 +412,206 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "lhre_passives:SMF26A"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 10.16 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "SMF26A"
+				(at 10.16 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "lhre_passives:SODFL3718X140N"
+				(at 10.16 -93.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+				(at 10.16 -193.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Description" "ESD Suppressors / TVS Diodes TVS, SOD-123FL,  150C,  200W, Unidir"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB #" "C7466397"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "821-SMF26A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMF26A_1_1"
+				(polyline
+					(pts
+						(xy 4.064 2.54) (xy 5.08 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 10.16 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.032) (xy 5.08 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.032) (xy 6.096 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 10.16 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -540,16 +740,6 @@
 		)
 		(uuid "5634d8b0-2801-4409-9778-60f093fd2146")
 	)
-	(text "TVS Diode Clamping to 2.6V when Overvoltage at 3.3V\n"
-		(exclude_from_sim no)
-		(at 106.934 90.678 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "ab63f0f3-b10d-4fa2-8e38-cfe538403fa8")
-	)
 	(text "Shutdown is +24V"
 		(exclude_from_sim no)
 		(at 48.26 24.384 0)
@@ -564,7 +754,7 @@
 	)
 	(text "Voltage Divider\nMax 30 -> 3.3\nMin 20 -> 2.2"
 		(exclude_from_sim no)
-		(at 54.61 40.386 0)
+		(at 81.28 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -584,28 +774,22 @@
 		(uuid "e18a5df6-3f9c-4321-84eb-91da001b5d5f")
 	)
 	(junction
-		(at 102.87 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ac8a3f4-0844-46b4-b551-65f58cdbdc04")
-	)
-	(junction
-		(at 107.95 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0c708ffc-f2b7-484d-92db-9fb718c64cb4")
-	)
-	(junction
 		(at 62.23 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "157bbd94-2493-44c2-a41e-d70f0f34e842")
 	)
 	(junction
-		(at 64.77 40.64)
+		(at 64.77 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "267c989a-b0ff-4cfd-9a38-d397d581e0de")
+		(uuid "28308909-a1b9-4e5f-85f1-24c60d5d5fdd")
+	)
+	(junction
+		(at 64.77 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31a6eced-6eda-448c-a27c-b49fb2408d74")
 	)
 	(junction
 		(at 153.67 118.11)
@@ -638,6 +822,12 @@
 		(uuid "6f550242-cf9c-472b-b548-88481c4fe6e0")
 	)
 	(junction
+		(at 64.77 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a72bb9d1-5a85-4461-91f9-5d68334f4db3")
+	)
+	(junction
 		(at 158.75 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -662,10 +852,32 @@
 		(uuid "c31d9154-b9d7-4d5d-b820-744f207e08e1")
 	)
 	(junction
-		(at 64.77 67.31)
+		(at 64.77 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ff2c3cd5-8418-4c1b-9d1a-8c9b82a30b68")
+		(uuid "c632284f-24ac-435d-9071-e2ace9e783da")
+	)
+	(junction
+		(at 53.34 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8573aae-09b6-4042-a1e5-8fe2c35543d6")
+	)
+	(junction
+		(at 52.07 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d599c8bc-d694-4b2a-adcc-8466a87e9ee9")
+	)
+	(wire
+		(pts
+			(xy 52.07 29.21) (xy 64.77 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "017a5305-796e-43b5-ac47-bdd5485d8f9c")
 	)
 	(wire
 		(pts
@@ -686,6 +898,16 @@
 			(type default)
 		)
 		(uuid "15bed35b-16bc-4d24-b658-ac619f204d8d")
+	)
+	(wire
+		(pts
+			(xy 53.34 58.42) (xy 64.77 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fbb66b2-90ca-4ba7-83dc-7d594329c091")
 	)
 	(wire
 		(pts
@@ -715,7 +937,17 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "37aa812f-1a1b-4fe2-8f8f-ff8aae897894")
+		(uuid "2842584b-18e4-49e5-a246-27285cab8931")
+	)
+	(wire
+		(pts
+			(xy 53.34 78.74) (xy 64.77 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33e7f776-0b78-4b7a-a267-0d1eb6f60774")
 	)
 	(wire
 		(pts
@@ -739,16 +971,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 67.31) (xy 107.95 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c137890-4a4d-4270-bb3f-c990a7840070")
-	)
-	(wire
-		(pts
 			(xy 45.72 152.4) (xy 54.61 152.4)
 		)
 		(stroke
@@ -769,33 +991,13 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 29.21) (xy 64.77 29.21)
+			(xy 49.53 29.21) (xy 52.07 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "54588ce3-5f0c-4ba1-b633-32525e9b5b35")
-	)
-	(wire
-		(pts
-			(xy 64.77 67.31) (xy 64.77 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "577ae8a3-0497-44dd-a421-e2aa8b4da082")
-	)
-	(wire
-		(pts
-			(xy 64.77 67.31) (xy 107.95 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57ac5bde-6b86-4a8e-b817-850ffc4f093a")
 	)
 	(wire
 		(pts
@@ -819,23 +1021,23 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 40.64) (xy 102.87 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b4a0a59-5c49-4bcd-afb4-21d46ac5f21f")
-	)
-	(wire
-		(pts
-			(xy 64.77 66.04) (xy 64.77 67.31)
+			(xy 64.77 66.04) (xy 64.77 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6bab8120-0384-4282-8331-3cc6c52c78fa")
+	)
+	(wire
+		(pts
+			(xy 64.77 68.58) (xy 64.77 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc6a74d-ca45-4a6b-8bd6-654ec2567194")
 	)
 	(wire
 		(pts
@@ -879,6 +1081,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 73.66) (xy 53.34 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8df563da-41f5-4330-9497-e4afb9f16477")
+	)
+	(wire
+		(pts
 			(xy 158.75 120.65) (xy 158.75 124.46)
 		)
 		(stroke
@@ -889,13 +1101,13 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 40.64) (xy 102.87 40.64)
+			(xy 68.58 40.64) (xy 64.77 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "99d081bc-49cc-4965-81d7-eade0cb2084e")
+		(uuid "97fb4ec3-639b-48b7-b674-a69d7a360d55")
 	)
 	(wire
 		(pts
@@ -909,13 +1121,13 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 81.28) (xy 105.41 82.55)
+			(xy 52.07 49.53) (xy 64.77 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a858f59f-85f6-444f-ac37-1c9ab89bd307")
+		(uuid "9db9c387-3318-4a3a-b754-ffef88efcc4d")
 	)
 	(wire
 		(pts
@@ -989,16 +1201,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 58.42) (xy 107.95 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d696d664-2af0-4b35-94c3-994935c1be04")
-	)
-	(wire
-		(pts
 			(xy 64.77 38.1) (xy 64.77 40.64)
 		)
 		(stroke
@@ -1016,6 +1218,16 @@
 			(type default)
 		)
 		(uuid "d8d94228-41a5-4c91-b2a8-1d188e8be5de")
+	)
+	(wire
+		(pts
+			(xy 68.58 68.58) (xy 64.77 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8e9681d-60a0-4c4d-8cd4-33fe4629d992")
 	)
 	(wire
 		(pts
@@ -1059,16 +1271,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 58.42) (xy 139.7 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5ceabd2-69c2-4798-bd42-566fe28bb0dc")
-	)
-	(wire
-		(pts
 			(xy 153.67 118.11) (xy 175.26 118.11)
 		)
 		(stroke
@@ -1099,6 +1301,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 44.45) (xy 52.07 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb85cf3d-b4dc-4875-9a2f-03422d0dd3b5")
+	)
+	(wire
+		(pts
 			(xy 157.48 154.94) (xy 157.48 158.75)
 		)
 		(stroke
@@ -1109,33 +1321,13 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 49.53) (xy 102.87 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9c293d0-840f-406a-b83c-699c08525c51")
-	)
-	(wire
-		(pts
-			(xy 50.8 58.42) (xy 64.77 58.42)
+			(xy 50.8 58.42) (xy 53.34 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fc2b338a-9170-4f17-9ce4-ff0105ce7b72")
-	)
-	(wire
-		(pts
-			(xy 102.87 49.53) (xy 139.7 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd805246-fdb3-41e6-a681-14f9525a7a1c")
 	)
 	(hierarchical_label "Driver_Button_1"
 		(shape input)
@@ -1150,7 +1342,7 @@
 	)
 	(hierarchical_label "Protected_Shutdown_Sense_Inertia_SW"
 		(shape output)
-		(at 139.7 49.53 0)
+		(at 68.58 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1272,7 +1464,7 @@
 	)
 	(hierarchical_label "Protected_Shutdown_Sense_EStop_SW"
 		(shape output)
-		(at 139.7 58.42 0)
+		(at 68.58 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1404,84 +1596,6 @@
 			(justify left)
 		)
 		(uuid "fe45a164-fe87-4988-ac32-6cd2c6750af8")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 105.41 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0818d652-f82f-4251-992b-7f365bb4cd92")
-		(property "Reference" "#PWR088"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 105.41 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 105.41 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89e96e40-ff82-439f-ba56-271a01ee5824")
-		)
-		(instances
-			(project "DUI"
-				(path "/c194d360-6970-4497-819b-94b554fb916b/5052034b-49c2-469f-bed7-b141b2aedd3e"
-					(reference "#PWR088")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Power_Protection:ESDA5V3L")
@@ -1674,6 +1788,112 @@
 			(project "DUI"
 				(path "/c194d360-6970-4497-819b-94b554fb916b/5052034b-49c2-469f-bed7-b141b2aedd3e"
 					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:SMF26A")
+		(at 52.07 29.21 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c7318d4-6e14-492c-9403-f4fabe847787")
+		(property "Reference" "D31"
+			(at 55.88 35.0519 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF26A"
+			(at 55.88 37.5919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lhre_passives:SODFL3718X140N"
+			(at -41.58 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at -141.58 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "ESD Suppressors / TVS Diodes TVS, SOD-123FL,  150C,  200W, Unidir"
+			(at 52.07 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C7466397"
+			(at 52.07 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "821-SMF26A"
+			(at 52.07 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1722c426-0311-458d-ad2e-d5a7de752ede")
+		)
+		(pin "1"
+			(uuid "c67204b0-8bc0-4999-bf16-cc5dae44f1bb")
+		)
+		(instances
+			(project "DUI"
+				(path "/c194d360-6970-4497-819b-94b554fb916b/5052034b-49c2-469f-bed7-b141b2aedd3e"
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -2080,124 +2300,6 @@
 			(project "DUI"
 				(path "/c194d360-6970-4497-819b-94b554fb916b/5052034b-49c2-469f-bed7-b141b2aedd3e"
 					(reference "D27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Protection:ESDA5V3L")
-		(at 105.41 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "77d69fce-f013-4e50-914d-6b7cae5f8353")
-		(property "Reference" "D30"
-			(at 111.76 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PESD2USB3UVT-QR"
-			(at 111.76 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 90.17 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD2USB3UVT-Q.pdf"
-			(at 105.41 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode, 3.7V Clamp, SOT23"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Nexperia/PESD2USB3UVT-QR?qs=3Rah4i%252BhyCFPJOQFghMZ%252BQ%3D%3D"
-			(at 105.41 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "771-PESD2USB3UVT-QR"
-			(at 105.41 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C20235770"
-			(at 105.41 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "756f3759-9e09-4d51-a450-97ec5ea3a7ea")
-		)
-		(pin "3"
-			(uuid "a78683fa-656a-4044-81a6-755bd2642525")
-		)
-		(pin "1"
-			(uuid "6ec1754f-061b-47c3-be7a-cea54a37e50f")
-		)
-		(instances
-			(project "DUI"
-				(path "/c194d360-6970-4497-819b-94b554fb916b/5052034b-49c2-469f-bed7-b141b2aedd3e"
-					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -2853,6 +2955,112 @@
 			(project "DUI"
 				(path "/c194d360-6970-4497-819b-94b554fb916b/5052034b-49c2-469f-bed7-b141b2aedd3e"
 					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:SMF26A")
+		(at 53.34 58.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c143dc32-c7ad-46ca-8108-0d72bf969fee")
+		(property "Reference" "D30"
+			(at 57.15 64.2619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF26A"
+			(at 57.15 66.8019 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lhre_passives:SODFL3718X140N"
+			(at -40.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/request/datasheet/smf50a.pdf"
+			(at -140.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "ESD Suppressors / TVS Diodes TVS, SOD-123FL,  150C,  200W, Unidir"
+			(at 53.34 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C7466397"
+			(at 53.34 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "821-SMF26A"
+			(at 53.34 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b20639d5-6f9b-48d0-87e1-9ed6e503fe94")
+		)
+		(pin "1"
+			(uuid "e6cfde88-c5fe-469e-b2d4-69c0849c954d")
+		)
+		(instances
+			(project "DUI"
+				(path "/c194d360-6970-4497-819b-94b554fb916b/5052034b-49c2-469f-bed7-b141b2aedd3e"
+					(reference "D30")
 					(unit 1)
 				)
 			)
