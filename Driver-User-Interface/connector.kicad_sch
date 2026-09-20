@@ -5,7 +5,7 @@
 	(uuid "daf60f18-37ff-462f-8c92-558d61bcf248")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_02x04_Counter_Clockwise"
+		(symbol "lhre-connectors:Conn_02x07_Odd_Even"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 1.27 5.08 0)
+				(at 1.27 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_02x04_Counter_Clockwise"
-				(at 1.27 -7.62 0)
+			(property "Value" "FTSH-10701LDVKA"
+				(at 1.27 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -35,7 +35,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "lhre_connectors:FTSH-107-XX-YYY-DV-K-A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -46,7 +46,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.mouser.com/datasheet/2/527/ftsh_smt-2932128.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -57,7 +57,29 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, double row, 02x04, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB #" "C5563894"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "200-FTSH10701LDVKA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,16 +112,38 @@
 					)
 				)
 			)
-			(symbol "Conn_02x04_Counter_Clockwise_1_1"
+			(symbol "Conn_02x07_Odd_Even_1_1"
 				(rectangle
-					(start -1.27 3.81)
-					(end 3.81 -6.35)
+					(start -1.27 8.89)
+					(end 3.81 -8.89)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -138,6 +182,39 @@
 				(rectangle
 					(start -1.27 -4.953)
 					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 7.747)
+					(end 2.54 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -190,8 +267,19 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start 3.81 -7.493)
+					(end 2.54 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 7.62 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -209,7 +297,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at 7.62 7.62 180)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -227,7 +315,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -245,7 +333,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
+					(at 7.62 5.08 180)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -263,7 +351,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -5.08 180)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_5"
 						(effects
@@ -281,7 +369,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -2.54 180)
+					(at 7.62 2.54 180)
 					(length 3.81)
 					(name "Pin_6"
 						(effects
@@ -299,7 +387,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 0 180)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_7"
 						(effects
@@ -317,7 +405,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 2.54 180)
+					(at 7.62 0 180)
 					(length 3.81)
 					(name "Pin_8"
 						(effects
@@ -327,6 +415,114 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 3.81)
+					(name "Pin_14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -453,96 +649,120 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 72.39 63.5)
+		(uuid "351d31ab-d58f-4061-ab57-b43f8bc1c4c8")
+	)
+	(no_connect
+		(at 72.39 60.96)
+		(uuid "7b8a653a-84ea-4d41-9ec8-c9b5d8cfdd78")
+	)
+	(no_connect
+		(at 59.69 58.42)
+		(uuid "7f06f6d8-9435-489b-aca3-c5f5c9b153d4")
+	)
+	(no_connect
+		(at 59.69 60.96)
+		(uuid "80e900a8-10e8-4ddc-a025-bcbc8af5b6c3")
+	)
+	(no_connect
+		(at 72.39 58.42)
+		(uuid "9d966792-6832-4e9c-af6e-c46bcd888b2e")
+	)
+	(no_connect
+		(at 59.69 63.5)
+		(uuid "e7239e2d-a506-4447-8607-e40772eb941a")
+	)
 	(wire
 		(pts
-			(xy 55.88 54.61) (xy 60.96 54.61)
+			(xy 54.61 55.88) (xy 59.69 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d8e41d44-5913-401c-810e-399177c04865")
-	)
-	(hierarchical_label "Shutdown_Sense_Inertia_SW"
-		(shape input)
-		(at 73.66 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2987cea5-09bb-4463-a593-010955d87e7d")
+		(uuid "a73edad8-df1d-4ed1-a5c4-ae4fcca48c3d")
 	)
 	(hierarchical_label "Screen_24V"
 		(shape output)
-		(at 60.96 52.07 180)
+		(at 59.69 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "4f176456-084b-415b-9f7e-abec902df605")
+		(uuid "1dfbb2b6-98b3-4887-856d-e7cae4934a01")
+	)
+	(hierarchical_label "Shutdown_Sense_Inertia_SW"
+		(shape input)
+		(at 72.39 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2da50ef1-5792-4cf7-a74a-fb18f57c8c2a")
 	)
 	(hierarchical_label "Data_CAN_H"
 		(shape bidirectional)
-		(at 73.66 46.99 0)
+		(at 72.39 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "508a8b28-5f48-4fdd-b7e0-849580469b7f")
-	)
-	(hierarchical_label "Data_CAN_L"
-		(shape bidirectional)
-		(at 60.96 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "610c5412-179e-4129-b0ff-40e32c7db3ef")
-	)
-	(hierarchical_label "Screen_5V"
-		(shape output)
-		(at 73.66 52.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6facfea3-87c6-4072-98ef-ae2410a5743c")
+		(uuid "73005d6f-8700-4fda-96a6-c42d09e5ba06")
 	)
 	(hierarchical_label "24V_Unprotected"
 		(shape input)
-		(at 73.66 54.61 0)
+		(at 72.39 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "7aedf6e9-8853-4113-acaa-e31b4ef057c6")
+		(uuid "8da5949e-9eaa-4f0c-bd11-cde3b83e7c73")
 	)
-	(hierarchical_label "Shutdown_Sense_Cockpit_ESTOP"
-		(shape input)
-		(at 60.96 49.53 180)
+	(hierarchical_label "Data_CAN_L"
+		(shape bidirectional)
+		(at 59.69 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "c93fb5d1-d533-4255-9498-47cdc90315cb")
+		(uuid "adecb7ae-723c-42f4-98db-b1f754ff4e19")
+	)
+	(hierarchical_label "Shutdown_Sense_Cockpit_ESTOP"
+		(shape input)
+		(at 59.69 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cbd73226-bd2e-4997-9c42-bc181fc21b00")
+	)
+	(hierarchical_label "Screen_5V"
+		(shape output)
+		(at 72.39 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3bb2da0-d765-4831-ba67-4bf183558dcd")
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x04_Counter_Clockwise")
-		(at 66.04 49.53 0)
+		(lib_id "lhre-connectors:Conn_02x07_Odd_Even")
+		(at 64.77 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -551,9 +771,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0b2140be-5356-4bff-bbf1-b6aad42b34ac")
-		(property "Reference" "J1"
-			(at 67.31 40.64 0)
+		(uuid "0083a25c-6562-4554-96b1-f5e0a1a45034")
+		(property "Reference" "J2"
+			(at 66.04 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -562,8 +782,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x04_Counter_Clockwise"
-			(at 67.31 43.18 0)
+		(property "Value" "FTSH-10701LDVKA"
+			(at 66.04 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -572,8 +792,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 66.04 49.53 0)
+		(property "Footprint" "lhre_connectors:FTSH-107-XX-YYY-DV-K-A"
+			(at 64.77 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -583,8 +803,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 66.04 49.53 0)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/527/ftsh_smt-2932128.pdf"
+			(at 64.77 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -594,8 +814,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x04, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 66.04 49.53 0)
+		(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 64.77 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -605,34 +825,74 @@
 				)
 			)
 		)
-		(pin "3"
-			(uuid "49cb0466-506d-443f-aa16-7ae4aac21d7b")
+		(property "JLCPCB #" "C5563894"
+			(at 64.77 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "4"
-			(uuid "575ae989-3c68-4c2f-b6ab-5b0fbf80fc70")
-		)
-		(pin "7"
-			(uuid "4446e41c-b1b3-4c5b-aa00-177ca0aff611")
-		)
-		(pin "1"
-			(uuid "42fa4863-3a97-41de-b2a5-5e62aafc925c")
-		)
-		(pin "2"
-			(uuid "38cdb407-8966-4a97-8ac2-60aca7490e50")
+		(property "Mouser #" "200-FTSH10701LDVKA"
+			(at 64.77 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "8"
-			(uuid "d42a41d3-1c60-4604-a98f-829dba8c9305")
+			(uuid "79c50c14-692a-4b79-9db4-5da1e48d5d92")
+		)
+		(pin "14"
+			(uuid "f9298039-3e09-432a-805c-b2b2cc193c51")
 		)
 		(pin "6"
-			(uuid "f61ba7f1-bb0c-41d3-b1da-2d48ca201f72")
+			(uuid "2dd75be7-592d-47ca-82c3-80455523be9a")
+		)
+		(pin "13"
+			(uuid "06497806-5ab6-4b73-a1a4-9b0ea28b9a68")
+		)
+		(pin "3"
+			(uuid "015c00f2-3e44-453c-8206-5e83e7400f91")
+		)
+		(pin "9"
+			(uuid "e2896337-3042-4b1b-98cc-f3bfc8d30bfe")
+		)
+		(pin "11"
+			(uuid "38d87b85-2bc4-43a9-9804-e4e2c8785f56")
+		)
+		(pin "12"
+			(uuid "246769c4-04ed-4393-9455-eb2f9011939f")
 		)
 		(pin "5"
-			(uuid "60507b98-4c5c-432a-9348-ebecd06aea96")
+			(uuid "bfa735a1-96bd-461e-9b97-f0146767f885")
+		)
+		(pin "2"
+			(uuid "0f3a93e9-8b30-4145-9f3f-b083af5aef41")
+		)
+		(pin "1"
+			(uuid "34bb87ca-c7c2-4dfb-afd7-6efeaeb76e2e")
+		)
+		(pin "4"
+			(uuid "529d05d0-4771-4be1-93c9-9801e139b7a1")
+		)
+		(pin "7"
+			(uuid "27f03721-4969-496c-9ab2-51d2a9356acb")
+		)
+		(pin "10"
+			(uuid "90c699a2-64f2-4427-8077-fc4e328bc502")
 		)
 		(instances
 			(project "DUI"
 				(path "/c194d360-6970-4497-819b-94b554fb916b/ff54dbcb-c5b3-417a-a32a-b5e137b4d6bd"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -640,7 +900,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 55.88 54.61 0)
+		(at 54.61 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -649,9 +909,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "be51d6b3-c0bf-421a-a229-a38649bc714b")
-		(property "Reference" "#PWR04"
-			(at 55.88 60.96 0)
+		(uuid "04a75451-e6a8-4443-b2ca-b89502cb3803")
+		(property "Reference" "#PWR05"
+			(at 54.61 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -662,7 +922,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 59.69 0)
+			(at 54.61 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -672,7 +932,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 54.61 0)
+			(at 54.61 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -683,7 +943,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 54.61 0)
+			(at 54.61 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -694,7 +954,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 54.61 0)
+			(at 54.61 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -705,12 +965,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2a197538-497e-41a6-b329-27e4a221d3d6")
+			(uuid "e4da433d-0342-4751-9496-fc55f7a00344")
 		)
 		(instances
 			(project "DUI"
 				(path "/c194d360-6970-4497-819b-94b554fb916b/ff54dbcb-c5b3-417a-a32a-b5e137b4d6bd"
-					(reference "#PWR04")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
