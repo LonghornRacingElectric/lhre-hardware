@@ -8402,6 +8402,16 @@
 		)
 		(uuid "36525d52-16e6-4f0f-a8db-28b59bde0391")
 	)
+	(label "LED_R"
+		(at 43.18 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3885b180-cc60-40e7-8e3f-b4d2444c8ced")
+	)
 	(label "~{RST}"
 		(at 139.7 123.19 0)
 		(effects
@@ -8411,6 +8421,16 @@
 			(justify left bottom)
 		)
 		(uuid "422abb62-f226-4dca-a64f-35cf8e3a2b48")
+	)
+	(label "LED_B"
+		(at 43.18 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e47678c-4ea0-45d4-9ec8-4e4584f68cfb")
 	)
 	(label "USB_DN"
 		(at 242.57 129.54 0)
@@ -8453,7 +8473,7 @@
 		(uuid "77092976-3506-47b8-8b6c-c0685d87b94b")
 	)
 	(label "VCP_TX"
-		(at 78.74 97.79 0)
+		(at 78.74 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8501,16 +8521,6 @@
 			(justify left bottom)
 		)
 		(uuid "a9df516c-f1d2-4b08-b4d9-e70bbea38687")
-	)
-	(label "LED_B"
-		(at 78.74 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aba91438-063b-4505-94f1-82a926425f52")
 	)
 	(label "LED_B"
 		(at 257.81 74.93 0)
@@ -8603,7 +8613,7 @@
 		(uuid "d7f9e1df-130f-4253-9ecb-bf5d1830b12c")
 	)
 	(label "VCP_RX"
-		(at 78.74 100.33 0)
+		(at 78.74 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8622,15 +8632,15 @@
 		)
 		(uuid "d9160df4-c3a2-4684-b2a4-fa34c95f5190")
 	)
-	(label "LED_R"
-		(at 78.74 77.47 0)
+	(label "LED_G"
+		(at 78.74 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "e14f4b09-35e0-4ec5-ba0d-00d2c2f118fd")
+		(uuid "e1537176-c3a8-46e1-92d3-2cd883a3c532")
 	)
 	(label "USB_DP"
 		(at 78.74 105.41 0)
@@ -8641,16 +8651,6 @@
 			(justify left bottom)
 		)
 		(uuid "e19ae503-4c16-426a-8517-ae6daf2a910b")
-	)
-	(label "LED_G"
-		(at 78.74 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e7d7825e-30a9-46d6-aa54-b46787b8bf5c")
 	)
 	(label "~{RST}"
 		(at 128.27 180.34 180)
@@ -8787,6 +8787,17 @@
 		)
 		(uuid "2514e4a7-6273-4645-a9d1-73295d05899b")
 	)
+	(hierarchical_label "PA10"
+		(shape bidirectional)
+		(at 78.74 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "25a9ff7c-7d3a-49e6-9c35-9ee87fce7fa6")
+	)
 	(hierarchical_label "USB_5V"
 		(shape output)
 		(at 250.19 114.3 0)
@@ -8819,17 +8830,6 @@
 			(justify right)
 		)
 		(uuid "49979d4b-c080-4ad4-86cf-3eeb9249644b")
-	)
-	(hierarchical_label "PA3"
-		(shape bidirectional)
-		(at 78.74 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5b6b2374-537d-4d76-a83f-2518229f4e3e")
 	)
 	(hierarchical_label "PA6"
 		(shape bidirectional)
@@ -8864,16 +8864,16 @@
 		)
 		(uuid "6f11dc8a-30b6-4e6a-95fd-1e910f6fe08c")
 	)
-	(hierarchical_label "PA7"
+	(hierarchical_label "PA1"
 		(shape bidirectional)
-		(at 78.74 92.71 0)
+		(at 78.74 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "84bac6ff-3cf0-408e-9348-bb8a1f357d14")
+		(uuid "79edfa16-91e2-41cc-b570-b9ac0dd495df")
 	)
 	(hierarchical_label "PA5"
 		(shape bidirectional)
@@ -8930,27 +8930,16 @@
 		)
 		(uuid "a0254c10-bf32-46fc-b29d-1d036c2c4951")
 	)
-	(hierarchical_label "PB0"
+	(hierarchical_label "PA9"
 		(shape bidirectional)
-		(at 43.18 102.87 180)
+		(at 78.74 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "b00aa52f-a501-43ee-98aa-c5c47945701b")
-	)
-	(hierarchical_label "PB1"
-		(shape bidirectional)
-		(at 43.18 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c4197c8e-3ad9-4c37-b140-622223d43267")
+		(uuid "c70bfa2b-5f07-44ae-b9a8-3692bbac8018")
 	)
 	(hierarchical_label "PB11"
 		(shape bidirectional)
@@ -11436,6 +11425,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 60.96 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Link" ""
 			(at 60.96 107.95 0)
 			(hide yes)
 			(show_name no)
