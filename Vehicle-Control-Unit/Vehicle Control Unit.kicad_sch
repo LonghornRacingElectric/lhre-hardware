@@ -381,7 +381,7 @@
 		)
 		(uuid "0019fc20-d7da-4f1f-b29f-d9f776103c7d")
 	)
-	(label "Data_CanRX"
+	(label "Data_Can_P"
 		(at 270.51 21.59 0)
 		(effects
 			(font
@@ -531,17 +531,7 @@
 		)
 		(uuid "11eb3c8c-c71e-4180-893f-b738261c7ed7")
 	)
-	(label "Data_CanRX"
-		(at 35.56 25.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "14877006-9bb6-481b-9122-d9ac27fc6df1")
-	)
-	(label "latch_state_mcu"
+	(label "fault_confirmed_mcu"
 		(at 35.56 92.71 180)
 		(effects
 			(font
@@ -549,7 +539,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "1487c5b1-62bb-487f-9239-d18e6a244db2")
+		(uuid "145d7bd3-38ef-4c6d-a746-4ed0fc233f54")
 	)
 	(label "Crit_CANH"
 		(at 85.09 146.05 0)
@@ -671,7 +661,7 @@
 		)
 		(uuid "28ff1607-bc59-4f17-8935-23fe2a870600")
 	)
-	(label "Crit_CanRX"
+	(label "Crit_Can_P"
 		(at 237.49 21.59 180)
 		(effects
 			(font
@@ -771,16 +761,6 @@
 		)
 		(uuid "40c68111-855e-4db2-8a9f-24cd43820f90")
 	)
-	(label "fault_confirmed_mcu"
-		(at 35.56 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "40e3c079-897b-4a99-b87b-4984e7098fcb")
-	)
 	(label "BMS_LED_In"
 		(at 134.62 54.61 180)
 		(effects
@@ -871,7 +851,7 @@
 		)
 		(uuid "5436cd2b-f13b-45f9-bb8b-e843d64fde08")
 	)
-	(label "Data_CanTX"
+	(label "Data_Can_N"
 		(at 270.51 24.13 0)
 		(effects
 			(font
@@ -911,16 +891,6 @@
 		)
 		(uuid "634ce858-eda0-4847-9c92-196c5f2435f0")
 	)
-	(label "Crit_CanRX"
-		(at 35.56 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "66b1283a-cb6d-4f6d-92d3-3cd1a0423ac1")
-	)
 	(label "B2_Overvoltage"
 		(at 203.2 114.3 180)
 		(effects
@@ -940,16 +910,6 @@
 			(justify right bottom)
 		)
 		(uuid "6ced7ddb-79cc-4701-a3ec-e0e304f9d0c2")
-	)
-	(label "Crit_CanTX"
-		(at 35.56 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6d5cbeb8-381c-4900-9f57-92d3644d6f71")
 	)
 	(label "BSE2_Filtered"
 		(at 162.56 23.495 0)
@@ -1051,7 +1011,7 @@
 		)
 		(uuid "7d6cf0c1-4146-4722-b8d9-987ea45cd45c")
 	)
-	(label "Crit_CanTX"
+	(label "Crit_Can_N"
 		(at 237.49 24.13 180)
 		(effects
 			(font
@@ -1090,6 +1050,16 @@
 			(justify left bottom)
 		)
 		(uuid "878c301e-8037-4ddf-9691-ec885e475889")
+	)
+	(label "Data_Can_N"
+		(at 35.56 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8885c93f-aec9-4bc8-823a-1085b7d38c5b")
 	)
 	(label "Data_STB"
 		(at 82.55 97.79 0)
@@ -1230,6 +1200,16 @@
 			(justify right bottom)
 		)
 		(uuid "a84ed6af-2d21-40e6-aea7-e93f357240f4")
+	)
+	(label "Crit_Can_N"
+		(at 35.56 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b1271094-521e-4716-a8de-9d9106e7cf85")
 	)
 	(label "Speaker-"
 		(at 173.99 76.2 0)
@@ -1401,6 +1381,16 @@
 		)
 		(uuid "d19dd01c-7ce6-4505-91e6-e1143d2d8930")
 	)
+	(label "latch_state_mcu"
+		(at 35.56 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d39f05dd-bad4-4b38-ac27-d774599109c7")
+	)
 	(label "BSE1_Raw"
 		(at 135.89 27.94 180)
 		(effects
@@ -1431,6 +1421,16 @@
 		)
 		(uuid "db51dba8-63a6-4b82-8a08-e226664b0fb3")
 	)
+	(label "Crit_Can_P"
+		(at 35.56 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dc3b41b5-93e0-4c75-8dd8-b81f4fdc8125")
+	)
 	(label "BMS_Error_Sw"
 		(at 134.62 52.07 180)
 		(effects
@@ -1441,15 +1441,15 @@
 		)
 		(uuid "df135443-2f6e-484f-86f5-f24576690312")
 	)
-	(label "Data_CanTX"
-		(at 35.56 27.94 180)
+	(label "Data_Can_P"
+		(at 35.56 25.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "e0768482-663d-4899-ace1-c1a651497118")
+		(uuid "e5bfb962-a93a-4207-85f2-908c93703c7b")
 	)
 	(label "Shutdown_out_S"
 		(at 144.78 102.87 180)
