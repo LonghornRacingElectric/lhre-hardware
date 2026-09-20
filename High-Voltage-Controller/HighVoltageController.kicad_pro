@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 1.0,
+          "height": 1.7,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,16 +60,22 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,13 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.4,
+        1.0,
+        2.25
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +242,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -749,7 +766,7 @@
         "uuid": "8bc4c3e9-41d2-4108-a07c-6564b172d682"
       }
     ],
-    "used_designators": "T1,#PWR1-181,#PWR190,#PWR192-194,D1-40,C1-89,K1-3,LED1-3,FB1-8,J1-20,R1-107,JP1-11,SW1-3,U1-12,Y1,F1-12,L1-4,TP1-8,TP11,IC1-11,PS1-2,Q1-10",
+    "used_designators": "T1,#PWR1-181,#PWR190,#PWR192-194,D1-40,C1-89,K1-3,LED1-3,FB1-8,J1-20,R1-107,JP1-11,SW1-3,U1-12,Y1,F1-12,L1-4,TP1-9,TP11,IC1-11,PS1-2,Q1-10",
     "variants": []
   },
   "sheets": [
