@@ -55,20 +55,12 @@
 		(uuid "052d952c-bfda-474e-8c33-9a5ef8044aab")
 	)
 	(no_connect
-		(at 63.5 200.66)
-		(uuid "22e4b7b7-c8c9-4534-894f-4d39a96dfc01")
-	)
-	(no_connect
 		(at 91.44 200.66)
 		(uuid "520c2121-a005-4a1a-b216-9d3a5f4c987c")
 	)
 	(no_connect
 		(at 63.5 60.96)
 		(uuid "59d731f0-317c-44da-959b-6b86f02e48cd")
-	)
-	(no_connect
-		(at 63.5 198.12)
-		(uuid "63562d58-0f45-4365-ae48-08581979a1df")
 	)
 	(no_connect
 		(at 63.5 110.49)
@@ -87,8 +79,16 @@
 		(uuid "93911690-ba1c-4ea4-8269-1c355e4f8455")
 	)
 	(no_connect
-		(at 63.5 203.2)
-		(uuid "a00735dd-44ec-4e7c-a698-d8a4e5a5a86a")
+		(at 63.5 129.54)
+		(uuid "949f8868-976e-4ee2-8bf6-ac0c210cdb16")
+	)
+	(no_connect
+		(at 63.5 127)
+		(uuid "a214eef4-2861-4470-ac77-34646cb37ce0")
+	)
+	(no_connect
+		(at 63.5 124.46)
+		(uuid "b29b92d5-8899-4b76-a542-6320e72d4684")
 	)
 	(no_connect
 		(at 63.5 81.28)
@@ -366,16 +366,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 129.54) (xy 63.5 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a0c0045-5690-4c11-b576-b6749fedb0f8")
-	)
-	(wire
-		(pts
 			(xy 264.16 82.55) (xy 270.51 82.55)
 		)
 		(stroke
@@ -386,13 +376,13 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 127) (xy 63.5 127)
+			(xy 40.64 203.2) (xy 63.5 203.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2f2342ab-7777-43c2-9411-7a9f14b4a0da")
+		(uuid "2f14052b-e657-4695-b2dd-dc740afc53a0")
 	)
 	(wire
 		(pts
@@ -463,6 +453,16 @@
 			(type default)
 		)
 		(uuid "36430b56-c965-412d-a314-aa8e639c6a39")
+	)
+	(wire
+		(pts
+			(xy 40.64 200.66) (xy 63.5 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37288a04-e90d-4156-8129-ebafcc5c0b35")
 	)
 	(wire
 		(pts
@@ -1636,16 +1636,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 124.46) (xy 63.5 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9744e24-f0f2-4b74-8228-689b7aa4b029")
-	)
-	(wire
-		(pts
 			(xy 170.18 181.61) (xy 190.5 181.61)
 		)
 		(stroke
@@ -1723,6 +1713,16 @@
 			(type default)
 		)
 		(uuid "e1dfbe8f-52d7-4661-8586-3eb414fd1bb7")
+	)
+	(wire
+		(pts
+			(xy 40.64 198.12) (xy 63.5 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7a74729-2e36-4144-b7ea-a1980e4e0ce0")
 	)
 	(wire
 		(pts
@@ -1933,16 +1933,6 @@
 			(justify left bottom)
 		)
 		(uuid "04f5613f-9702-41d2-a18b-7873c292f8b6")
-	)
-	(label "MOTOR_TEMP_SNS"
-		(at 41.91 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "05bd1772-c0c7-455f-bc84-9c5b0a8942e6")
 	)
 	(label "E_METER_STB"
 		(at 19.05 76.2 180)
@@ -2184,6 +2174,16 @@
 		)
 		(uuid "3553414e-c3e5-4e8a-aecf-64345f65fb6d")
 	)
+	(label "RADIATOR_TEMP_SNS"
+		(at 40.64 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "359ee77e-8f43-4905-9705-e48b2e86d892")
+	)
 	(label "SHUTDOWN_12_IN"
 		(at 184.785 137.16 180)
 		(effects
@@ -2423,6 +2423,16 @@
 			(justify left bottom)
 		)
 		(uuid "54798413-9d30-4519-b14a-b8bdd28c48a8")
+	)
+	(label "INVERTER_TEMP_SNS"
+		(at 40.64 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "54d67221-4eff-4efb-879c-eae3feaddb0e")
 	)
 	(label "24V_Unprotected"
 		(at 41.91 33.02 0)
@@ -3154,16 +3164,6 @@
 		)
 		(uuid "b8bc2093-e867-488d-8532-dce9e011b614")
 	)
-	(label "INVERTER_TEMP_SNS"
-		(at 41.91 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ba09d4bb-4204-415f-a6aa-13bebf09834a")
-	)
 	(label "BATT_FANS2_PWM_OUT"
 		(at 266.7 187.96 0)
 		(effects
@@ -3353,16 +3353,6 @@
 			(justify left bottom)
 		)
 		(uuid "d62c0d87-8790-4a58-aa2b-d14f8d57bd95")
-	)
-	(label "RADIATOR_TEMP_SNS"
-		(at 41.91 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d7a02229-b74b-446e-ae62-bc00a63ce067")
 	)
 	(label "BATT_FAN1_FAULT"
 		(at 186.69 26.67 0)
@@ -3613,6 +3603,16 @@
 			(justify left bottom)
 		)
 		(uuid "fb6f4438-c63b-4241-8c6c-f913c1c2b589")
+	)
+	(label "MOTOR_TEMP_SNS"
+		(at 40.64 200.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd8d48e9-320f-4629-a3bc-fab59580ea7d")
 	)
 	(label "RADIATOR_TEMP"
 		(at 170.18 181.61 0)
