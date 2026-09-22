@@ -61,15 +61,21 @@
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
           "min_clearance": 0.5,
-          "min_island_area": 10.0,
+          "min_island_area": 0.0013161349,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,14 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.5,
+        0.8,
+        1.5,
+        2.5
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +243,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -608,7 +626,7 @@
           "group_by": false,
           "label": "JLCPCB #",
           "name": "JLCPCB #",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -644,13 +662,13 @@
           "group_by": false,
           "label": "Mouser #",
           "name": "Mouser #",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Mouser Link",
           "name": "Mouser Link",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -701,7 +719,7 @@
           "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "R",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -757,7 +775,7 @@
         "uuid": "b17a16a8-b1ad-43ff-aed6-fd46d7e3c569"
       }
     ],
-    "used_designators": "D1-16,D18-29,D31-39,D41-80,#PWR1-100,#PWR102-103,#PWR106-107,#PWR109-116,#PWR118-122,#PWR124-134,#PWR136-156,#PWR159-196,#PWR206-212,C1-18,C21,C23-60,C67-95,C106-116,FB1,F1-4,F6-16,J1-5,J7,IC1-4,IC7-16,IC18,IC20,IC22,JP1-9,JP13-18,JP22-30,L1-2,PS1,R1-27,R32-70,R75-127,R132-148,R150-174,R182-191,SW1-2,TP1-13,TP27-28,TP39-42,TP53-56,U1-2,U5-7,Y1,LED5,R0603WAF0000T5E1",
+    "used_designators": "R45-46,R65-67,R69,R71,R126,R128-131,J3,J8-12,D23,D76,D78,#PWR27,#PWR43,#PWR65,#PWR70-71,#PWR81-83,#PWR162,#PWR167-168,#PWR179,#PWR223-225,F8,F11,F18-19,Q2,C36",
     "variants": []
   },
   "sheets": [
