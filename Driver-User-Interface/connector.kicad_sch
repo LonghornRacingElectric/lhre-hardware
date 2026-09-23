@@ -649,6 +649,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "- change connector from surface mount to through hole\n- more GND pins?\n- "
+		(exclude_from_sim no)
+		(at 68.58 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4575474b-aaf8-48d0-95e1-d56a7abac4dc")
+	)
 	(no_connect
 		(at 72.39 63.5)
 		(uuid "351d31ab-d58f-4061-ab57-b43f8bc1c4c8")
@@ -658,20 +668,26 @@
 		(uuid "7b8a653a-84ea-4d41-9ec8-c9b5d8cfdd78")
 	)
 	(no_connect
-		(at 59.69 58.42)
-		(uuid "7f06f6d8-9435-489b-aca3-c5f5c9b153d4")
-	)
-	(no_connect
 		(at 59.69 60.96)
 		(uuid "80e900a8-10e8-4ddc-a025-bcbc8af5b6c3")
 	)
 	(no_connect
-		(at 72.39 58.42)
-		(uuid "9d966792-6832-4e9c-af6e-c46bcd888b2e")
+		(at 59.69 58.42)
+		(uuid "cbe05c7f-f781-4c38-9998-130586cc8222")
 	)
 	(no_connect
 		(at 59.69 63.5)
 		(uuid "e7239e2d-a506-4447-8607-e40772eb941a")
+	)
+	(wire
+		(pts
+			(xy 72.39 58.42) (xy 76.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bcc86d0-7b59-40b0-b540-6a6794caf8af")
 	)
 	(wire
 		(pts
@@ -893,6 +909,84 @@
 			(project "DUI"
 				(path "/c194d360-6970-4497-819b-94b554fb916b/ff54dbcb-c5b3-417a-a32a-b5e137b4d6bd"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02818e54-a25f-4581-bf2f-c5a9ca89724e")
+		(property "Reference" "#PWR03"
+			(at 76.2 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec15d35b-fd92-4b08-968d-fab4146d6146")
+		)
+		(instances
+			(project "DUI"
+				(path "/c194d360-6970-4497-819b-94b554fb916b/ff54dbcb-c5b3-417a-a32a-b5e137b4d6bd"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
