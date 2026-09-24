@@ -2077,7 +2077,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "P6KE440A:P6KE440A"
+		(symbol "lhre_power:TPSMB650CA-A"
 			(pin_names
 				(hide yes)
 			)
@@ -2087,7 +2087,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 10.16 8.89 0)
+				(at 12.7 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2097,8 +2097,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "P6KE440A"
-				(at 10.16 6.35 0)
+			(property "Value" "TPSMB650CA-A"
+				(at 12.7 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2108,20 +2108,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "DIOAD1910W86L670D310"
-				(at 10.16 -93.65 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Datasheet" "https://www.panjit.com.tw/en/Product/downloadPDF/P6KE440A"
-				(at 10.16 -193.65 0)
+			(property "Footprint" "lhre_passives:TPSMB2818CA"
+				(at 12.7 -93.65 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2132,7 +2120,19 @@
 					(justify left bottom)
 				)
 			)
-			(property "Description" "Transient Voltage Suppressors - P6KE440A , UNI, 600W, Min.376V, Max.462V, DO-15"
+			(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-tpsmb-datasheet?assetguid=e7a196a8-a225-4724-ab76-7c22e0d48557"
+				(at 12.7 -193.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Description" "ESD Suppressors / TVS Diodes 600W 650V AEC-Q101 5% Bi-Directional"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2143,8 +2143,19 @@
 					)
 				)
 			)
-			(property "Height" ""
-				(at 10.16 -393.65 0)
+			(property "JLCPCB #" "C3705948"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser #" "576-TPSMB650CA-A"
+				(at 12.7 -493.65 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2155,82 +2166,10 @@
 					(justify left bottom)
 				)
 			)
-			(property "Manufacturer_Name" "PANJIT"
-				(at 10.16 -493.65 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Manufacturer_Part_Number" "P6KE440A"
-				(at 10.16 -593.65 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Mouser Part Number" ""
-				(at 10.16 -693.65 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Mouser Price/Stock" ""
-				(at 10.16 -793.65 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Arrow Part Number" ""
-				(at 10.16 -893.65 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Arrow Price/Stock" ""
-				(at 10.16 -993.65 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(symbol "P6KE440A_1_1"
+			(symbol "TPSMB650CA-A_1_1"
 				(polyline
 					(pts
-						(xy 4.064 2.54) (xy 5.08 2.032)
+						(xy 5.08 2.54) (xy 5.08 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2242,7 +2181,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 0) (xy 10.16 2.54)
+						(xy 5.08 2.54) (xy 10.16 0)
 					)
 					(stroke
 						(width 0.254)
@@ -2254,7 +2193,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 -2.032) (xy 5.08 2.032)
+						(xy 9.144 2.54) (xy 10.16 2.032)
 					)
 					(stroke
 						(width 0.254)
@@ -2266,7 +2205,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 -2.032) (xy 6.096 -2.54)
+						(xy 10.16 0) (xy 5.08 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2278,7 +2217,7 @@
 				)
 				(polyline
 					(pts
-						(xy 10.16 -2.54) (xy 5.08 0)
+						(xy 10.16 0) (xy 15.24 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2290,7 +2229,43 @@
 				)
 				(polyline
 					(pts
-						(xy 10.16 -2.54) (xy 10.16 2.54)
+						(xy 10.16 -2.032) (xy 10.16 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.032) (xy 11.176 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 15.24 2.54) (xy 10.16 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 15.24 2.54) (xy 15.24 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2303,7 +2278,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 5.08)
-					(name "K"
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2319,9 +2294,9 @@
 					)
 				)
 				(pin passive line
-					(at 15.24 0 180)
+					(at 20.32 0 180)
 					(length 5.08)
-					(name "A"
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2786,6 +2761,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 66.04) (xy 64.77 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a14fd6e-d7cb-4bea-aac8-38e41d272f5a")
+	)
+	(wire
+		(pts
 			(xy 214.63 73.66) (xy 227.33 73.66)
 		)
 		(stroke
@@ -2876,16 +2861,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 63.5) (xy 64.77 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3aa46aaa-de16-40ff-8015-2e145082d0e0")
-	)
-	(wire
-		(pts
 			(xy 107.95 80.01) (xy 115.57 80.01)
 		)
 		(stroke
@@ -2906,13 +2881,13 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 48.26) (xy 64.77 43.18)
+			(xy 64.77 45.72) (xy 64.77 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4670bb46-06a9-4960-9d42-6e06fba18256")
+		(uuid "493f7519-3909-4d10-a011-d3f26e84adc0")
 	)
 	(wire
 		(pts
@@ -8783,6 +8758,113 @@
 		)
 	)
 	(symbol
+		(lib_id "lhre_power:TPSMB650CA-A")
+		(at 64.77 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b85e9ae1-e772-4cf7-8320-8a20c178abb8")
+		(property "Reference" "D9"
+			(at 68.58 54.6099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TPSMB650CA-A"
+			(at 68.58 57.1499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "lhre_passives:TPSMB2818CA"
+			(at 158.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-tpsmb-datasheet?assetguid=e7a196a8-a225-4724-ab76-7c22e0d48557"
+			(at 258.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "ESD Suppressors / TVS Diodes 600W 650V AEC-Q101 5% Bi-Directional"
+			(at 64.77 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C3705948"
+			(at 64.77 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "576-TPSMB650CA-A"
+			(at 558.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "22d560c6-6d75-4434-bb07-786f82d92e9e")
+		)
+		(pin "2"
+			(uuid "59f3f8dd-5769-400d-b4d8-dbb59d121a52")
+		)
+		(instances
+			(project "HighVoltageController"
+				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/2ac825ce-e410-484f-b5c4-a7fb7612706a"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 199.39 91.44 0)
 		(unit 1)
@@ -9529,200 +9611,6 @@
 			(project "HighVoltageController"
 				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/2ac825ce-e410-484f-b5c4-a7fb7612706a"
 					(reference "C67")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "P6KE440A:P6KE440A")
-		(at 64.77 48.26 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d12bd251-5362-4cf6-bbc6-da9f3ee91a40")
-		(property "Reference" "D19"
-			(at 65.278 51.308 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "P6KE510A"
-			(at 69.85 55.3719 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:DIOAD1910W86L670D310"
-			(at -28.88 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-p6ke-datasheet?assetguid=620A3CB5-3282-4670-8B03-66F21BC75523"
-			(at -128.88 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes 434Vr 600W 0.9A 5% Uni-Directional"
-			(at 64.77 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "576-P6KE510A "
-			(at -628.88 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/576-P6KE510A"
-			(at 64.77 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C20618169"
-			(at 64.77 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 64.77 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 64.77 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 64.77 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 64.77 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" ""
-			(at 64.77 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 64.77 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 64.77 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4f232382-cc3b-49d8-8def-13cc38d85721")
-		)
-		(pin "1"
-			(uuid "bb744631-0933-4ad5-bd57-197f8e817449")
-		)
-		(instances
-			(project "HighVoltageController"
-				(path "/8bc4c3e9-41d2-4108-a07c-6564b172d682/2ac825ce-e410-484f-b5c4-a7fb7612706a"
-					(reference "D19")
 					(unit 1)
 				)
 			)
