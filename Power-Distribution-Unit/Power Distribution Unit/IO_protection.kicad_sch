@@ -2612,18 +2612,6 @@
 		)
 		(uuid "dced2626-9068-4c30-a776-cdf5a3aec83f")
 	)
-	(text "BSE Output"
-		(exclude_from_sim no)
-		(at 322.834 200.152 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-				(thickness 0.8)
-				(bold yes)
-			)
-		)
-		(uuid "10fb1639-6953-479c-9add-9f40981b5227")
-	)
 	(text "24V to 3V3:\n(24V * 1.3kΩ)/11.3kΩ = 2.76V\n\nRC Filtering:\nτ ≈ 115µs\n"
 		(exclude_from_sim no)
 		(at 27.178 32.766 0)
@@ -2634,16 +2622,6 @@
 			(justify left)
 		)
 		(uuid "28ce6b07-2745-4458-8e74-bab602f517f3")
-	)
-	(text "Fill in whenever part confirmed"
-		(exclude_from_sim no)
-		(at 351.79 209.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "37f4d44d-3a93-4cd5-92e5-b14269e2e03e")
 	)
 	(text "Temp + Flow Sense"
 		(exclude_from_sim no)
@@ -9709,6 +9687,7 @@
 	(symbol
 		(lib_id "power:GNDA")
 		(at 269.24 104.14 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9716,7 +9695,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "419c33a7-1230-4bcd-aa07-c858fffe75d4")
 		(property "Reference" "#PWR096"
 			(at 269.24 110.49 0)
