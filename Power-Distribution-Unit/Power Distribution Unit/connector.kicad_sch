@@ -2643,12 +2643,6 @@
 		(uuid "7c026aba-c961-4e05-a88d-ab77df0f6064")
 	)
 	(junction
-		(at 133.35 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a4e0cb3a-cbc0-408b-bf95-c27c04820314")
-	)
-	(junction
 		(at 77.47 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2660,11 +2654,9 @@
 		(color 0 0 0 0)
 		(uuid "b3ce1b54-8a13-448c-bcfd-32db3cdd2137")
 	)
-	(junction
-		(at 133.35 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f37d89c0-9337-4dfe-9ca0-3cdd7157f072")
+	(no_connect
+		(at 133.35 133.35)
+		(uuid "0b95dd43-4ab2-4ffd-aa3e-2e9336b5ff4e")
 	)
 	(no_connect
 		(at 133.35 156.21)
@@ -2677,20 +2669,6 @@
 	(no_connect
 		(at 133.35 151.13)
 		(uuid "96812a22-3241-4f0a-893b-b38d5862b58e")
-	)
-	(no_connect
-		(at 133.35 148.59)
-		(uuid "ee8beed7-9c6a-4875-91b8-0bc9488a9de6")
-	)
-	(wire
-		(pts
-			(xy 165.1 146.05) (xy 133.35 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0827a93d-b4ad-4565-869a-0b7b9b81b2fb")
 	)
 	(wire
 		(pts
@@ -2864,26 +2842,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 140.97) (xy 133.35 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39cdddac-4b9f-45f0-9f55-317a23eda272")
-	)
-	(wire
-		(pts
-			(xy 165.1 144.78) (xy 165.1 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d18e762-de91-47be-8aaa-19c384591915")
-	)
-	(wire
-		(pts
 			(xy 53.34 83.82) (xy 53.34 86.36)
 		)
 		(stroke
@@ -3054,16 +3012,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 138.43) (xy 142.24 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8444515-66b4-4b52-8de6-a246f601ee5d")
-	)
-	(wire
-		(pts
 			(xy 67.31 58.42) (xy 77.47 58.42)
 		)
 		(stroke
@@ -3091,16 +3039,6 @@
 			(type default)
 		)
 		(uuid "c49055e8-19eb-42ff-baf9-864ebc1e0f18")
-	)
-	(wire
-		(pts
-			(xy 133.35 138.43) (xy 133.35 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd0c60e0-6068-42eb-9974-c2c1671bacd8")
 	)
 	(wire
 		(pts
@@ -3134,16 +3072,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 133.35) (xy 142.24 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eca55f95-06b1-4802-a607-7617fa92cc24")
-	)
-	(wire
-		(pts
 			(xy 132.08 96.52) (xy 140.97 96.52)
 		)
 		(stroke
@@ -3161,16 +3089,6 @@
 			(type default)
 		)
 		(uuid "ee58838d-1dbd-4f45-95ca-293d56728f46")
-	)
-	(wire
-		(pts
-			(xy 133.35 135.89) (xy 142.24 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eee536cd-e083-4455-8457-7255ab1904bd")
 	)
 	(wire
 		(pts
@@ -3201,17 +3119,6 @@
 			(type default)
 		)
 		(uuid "fade7dae-5a2f-4d9e-b029-48252227fcf1")
-	)
-	(hierarchical_label "SHUTDOWN_14_IN"
-		(shape output)
-		(at 142.24 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "07178d7b-44ef-4e20-844e-5b8f891c5f5a")
 	)
 	(hierarchical_label "BOARDS_24_OUT"
 		(shape input)
@@ -3268,6 +3175,17 @@
 		)
 		(uuid "32e9ee1a-6cbe-48b2-b478-149308ae7506")
 	)
+	(hierarchical_label "SHUTDOWN_1_IN"
+		(shape output)
+		(at 133.35 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b0a6b49-0128-4b53-b4f8-80eedb1b55d2")
+	)
 	(hierarchical_label "TSSI_GREEN_24_OUT"
 		(shape input)
 		(at 140.97 96.52 0)
@@ -3301,6 +3219,17 @@
 		)
 		(uuid "7e99eaa0-fe28-4eaa-9120-9064e4af1e38")
 	)
+	(hierarchical_label "SHUTDOWN_15_IN"
+		(shape output)
+		(at 133.35 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8054e0b4-c467-4a17-8f13-f948561a02d6")
+	)
 	(hierarchical_label "Flow_SenseA"
 		(shape output)
 		(at 50.8 58.42 180)
@@ -3322,17 +3251,6 @@
 			(justify left)
 		)
 		(uuid "8ecc93ed-1540-4f99-bebc-751750f3c5c8")
-	)
-	(hierarchical_label "SHUTDOWN_15_IN"
-		(shape output)
-		(at 142.24 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "92f85a78-3f5e-466b-9c35-ca2e230d550b")
 	)
 	(hierarchical_label "BATT_FANS1_TACH"
 		(shape input)
@@ -3444,16 +3362,16 @@
 		)
 		(uuid "b310311f-29d5-474f-8d54-3bed156196bc")
 	)
-	(hierarchical_label "SHUTDOWN_1_IN"
+	(hierarchical_label "SHUTDOWN_14_IN"
 		(shape output)
-		(at 142.24 133.35 0)
+		(at 133.35 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "d28fe1c7-c89b-4cee-8638-5a1a24aab218")
+		(uuid "b9139b70-04cf-4733-a980-48d9b64c45a2")
 	)
 	(hierarchical_label "BRAKE_LIGHT_24_OUT"
 		(shape input)
@@ -3653,7 +3571,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "lhre_connectors:CONN_43045-10_MOL"
 			(at 59.69 81.28 0)
 			(hide yes)
 			(show_name no)
