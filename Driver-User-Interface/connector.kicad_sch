@@ -5,7 +5,7 @@
 	(uuid "daf60f18-37ff-462f-8c92-558d61bcf248")
 	(paper "A4")
 	(lib_symbols
-		(symbol "lhre-connectors:Conn_02x07_Odd_Even"
+		(symbol "Connector_Generic:Conn_02x06_Top_Bottom"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 1.27 10.16 0)
+				(at 1.27 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,7 +25,7 @@
 					)
 				)
 			)
-			(property "Value" "FTSH-10701LDVKA"
+			(property "Value" "Conn_02x06_Top_Bottom"
 				(at 1.27 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -35,7 +35,7 @@
 					)
 				)
 			)
-			(property "Footprint" "lhre_connectors:FTSH-107-XX-YYY-DV-K-A"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -46,7 +46,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/datasheet/2/527/ftsh_smt-2932128.pdf"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -57,29 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB #" "C5563894"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser #" "200-FTSH10701LDVKA"
+			(property "Description" "Generic connector, double row, 02x06, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -112,9 +90,9 @@
 					)
 				)
 			)
-			(symbol "Conn_02x07_Odd_Even_1_1"
+			(symbol "Conn_02x06_Top_Bottom_1_1"
 				(rectangle
-					(start -1.27 8.89)
+					(start -1.27 6.35)
 					(end 3.81 -8.89)
 					(stroke
 						(width 0.254)
@@ -122,17 +100,6 @@
 					)
 					(fill
 						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 				(rectangle
@@ -193,17 +160,6 @@
 				(rectangle
 					(start -1.27 -7.493)
 					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 7.747)
-					(end 2.54 7.493)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -279,7 +235,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 7.62 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -297,7 +253,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 7.62 180)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -315,7 +271,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -333,7 +289,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 5.08 180)
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -351,7 +307,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 -5.08 0)
 					(length 3.81)
 					(name "Pin_5"
 						(effects
@@ -369,7 +325,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 2.54 180)
+					(at -5.08 -7.62 0)
 					(length 3.81)
 					(name "Pin_6"
 						(effects
@@ -387,7 +343,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at 7.62 5.08 180)
 					(length 3.81)
 					(name "Pin_7"
 						(effects
@@ -405,7 +361,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 0 180)
+					(at 7.62 2.54 180)
 					(length 3.81)
 					(name "Pin_8"
 						(effects
@@ -423,7 +379,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at 7.62 0 180)
 					(length 3.81)
 					(name "Pin_9"
 						(effects
@@ -459,7 +415,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
+					(at 7.62 -5.08 180)
 					(length 3.81)
 					(name "Pin_11"
 						(effects
@@ -477,7 +433,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -5.08 180)
+					(at 7.62 -7.62 180)
 					(length 3.81)
 					(name "Pin_12"
 						(effects
@@ -487,42 +443,6 @@
 						)
 					)
 					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -7.62 180)
-					(length 3.81)
-					(name "Pin_14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -649,59 +569,111 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "- change connector from surface mount to through hole\n- more GND pins?\n- "
-		(exclude_from_sim no)
-		(at 68.58 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "4575474b-aaf8-48d0-95e1-d56a7abac4dc")
+	(no_connect
+		(at 88.9 50.8)
+		(uuid "17bd546e-f08a-4bae-8ec7-e6e6123dfe7c")
 	)
 	(no_connect
-		(at 72.39 63.5)
-		(uuid "351d31ab-d58f-4061-ab57-b43f8bc1c4c8")
+		(at 76.2 50.8)
+		(uuid "35fdace7-50a7-4e41-b066-9054c2f1c3b1")
 	)
 	(no_connect
-		(at 72.39 60.96)
-		(uuid "7b8a653a-84ea-4d41-9ec8-c9b5d8cfdd78")
-	)
-	(no_connect
-		(at 59.69 60.96)
-		(uuid "80e900a8-10e8-4ddc-a025-bcbc8af5b6c3")
-	)
-	(no_connect
-		(at 59.69 58.42)
-		(uuid "cbe05c7f-f781-4c38-9998-130586cc8222")
-	)
-	(no_connect
-		(at 59.69 63.5)
-		(uuid "e7239e2d-a506-4447-8607-e40772eb941a")
+		(at 76.2 60.96)
+		(uuid "9dfdcda4-8921-4c60-832c-1567c573c484")
 	)
 	(wire
 		(pts
-			(xy 72.39 58.42) (xy 76.2 58.42)
+			(xy 72.39 55.88) (xy 76.2 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3bcc86d0-7b59-40b0-b540-6a6794caf8af")
+		(uuid "01823eea-9a9a-42d7-9369-f0b9fc1a383a")
 	)
 	(wire
 		(pts
-			(xy 54.61 55.88) (xy 59.69 55.88)
+			(xy 88.9 63.5) (xy 91.44 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a73edad8-df1d-4ed1-a5c4-ae4fcca48c3d")
+		(uuid "0db12f7b-3861-41e1-8d76-2ad2e0dde759")
+	)
+	(wire
+		(pts
+			(xy 88.9 58.42) (xy 91.44 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eb43faf-ec05-4f0f-b3d7-8abe3caa1e1b")
+	)
+	(wire
+		(pts
+			(xy 88.9 55.88) (xy 91.44 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b6d4ba2-9267-4808-9372-f6967ef03584")
+	)
+	(wire
+		(pts
+			(xy 88.9 53.34) (xy 91.44 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95111dce-593e-4343-ab72-048e198db3a1")
+	)
+	(wire
+		(pts
+			(xy 72.39 53.34) (xy 76.2 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2ac17bf-5e8e-4912-a2ba-25c7cfbf9439")
+	)
+	(wire
+		(pts
+			(xy 88.9 60.96) (xy 110.49 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3c39609-e3a6-4206-99bc-b39d690da686")
+	)
+	(wire
+		(pts
+			(xy 45.72 58.42) (xy 76.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb64aeab-e2ad-43b7-99db-333dc2dc7cd5")
+	)
+	(wire
+		(pts
+			(xy 72.39 63.5) (xy 76.2 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f09963d8-8e2b-476e-9f52-66ef44f8990e")
 	)
 	(hierarchical_label "Screen_24V"
 		(shape output)
-		(at 59.69 53.34 180)
+		(at 72.39 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -712,7 +684,7 @@
 	)
 	(hierarchical_label "Shutdown_Sense_Inertia_SW"
 		(shape input)
-		(at 72.39 50.8 0)
+		(at 91.44 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -723,18 +695,29 @@
 	)
 	(hierarchical_label "Data_CAN_H"
 		(shape bidirectional)
-		(at 72.39 48.26 0)
+		(at 91.44 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "73005d6f-8700-4fda-96a6-c42d09e5ba06")
+		(uuid "35dc7ede-b977-47e7-b455-531de15b67ff")
+	)
+	(hierarchical_label "Data_CAN_L"
+		(shape bidirectional)
+		(at 72.39 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7cec81b4-1930-4444-91b5-f72aca0400c5")
 	)
 	(hierarchical_label "24V_Unprotected"
 		(shape input)
-		(at 72.39 55.88 0)
+		(at 91.44 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -743,20 +726,9 @@
 		)
 		(uuid "8da5949e-9eaa-4f0c-bd11-cde3b83e7c73")
 	)
-	(hierarchical_label "Data_CAN_L"
-		(shape bidirectional)
-		(at 59.69 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "adecb7ae-723c-42f4-98db-b1f754ff4e19")
-	)
 	(hierarchical_label "Shutdown_Sense_Cockpit_ESTOP"
 		(shape input)
-		(at 59.69 50.8 180)
+		(at 72.39 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -767,7 +739,7 @@
 	)
 	(hierarchical_label "Screen_5V"
 		(shape output)
-		(at 72.39 53.34 0)
+		(at 91.44 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -777,146 +749,8 @@
 		(uuid "e3bb2da0-d765-4831-ba67-4bf183558dcd")
 	)
 	(symbol
-		(lib_id "lhre-connectors:Conn_02x07_Odd_Even")
-		(at 64.77 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0083a25c-6562-4554-96b1-f5e0a1a45034")
-		(property "Reference" "J2"
-			(at 66.04 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FTSH-10701LDVKA"
-			(at 66.04 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lhre_connectors:FTSH-107-XX-YYY-DV-K-A"
-			(at 64.77 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/527/ftsh_smt-2932128.pdf"
-			(at 64.77 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 64.77 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C5563894"
-			(at 64.77 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "200-FTSH10701LDVKA"
-			(at 64.77 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "79c50c14-692a-4b79-9db4-5da1e48d5d92")
-		)
-		(pin "14"
-			(uuid "f9298039-3e09-432a-805c-b2b2cc193c51")
-		)
-		(pin "6"
-			(uuid "2dd75be7-592d-47ca-82c3-80455523be9a")
-		)
-		(pin "13"
-			(uuid "06497806-5ab6-4b73-a1a4-9b0ea28b9a68")
-		)
-		(pin "3"
-			(uuid "015c00f2-3e44-453c-8206-5e83e7400f91")
-		)
-		(pin "9"
-			(uuid "e2896337-3042-4b1b-98cc-f3bfc8d30bfe")
-		)
-		(pin "11"
-			(uuid "38d87b85-2bc4-43a9-9804-e4e2c8785f56")
-		)
-		(pin "12"
-			(uuid "246769c4-04ed-4393-9455-eb2f9011939f")
-		)
-		(pin "5"
-			(uuid "bfa735a1-96bd-461e-9b97-f0146767f885")
-		)
-		(pin "2"
-			(uuid "0f3a93e9-8b30-4145-9f3f-b083af5aef41")
-		)
-		(pin "1"
-			(uuid "34bb87ca-c7c2-4dfb-afd7-6efeaeb76e2e")
-		)
-		(pin "4"
-			(uuid "529d05d0-4771-4be1-93c9-9801e139b7a1")
-		)
-		(pin "7"
-			(uuid "27f03721-4969-496c-9ab2-51d2a9356acb")
-		)
-		(pin "10"
-			(uuid "90c699a2-64f2-4427-8077-fc4e328bc502")
-		)
-		(instances
-			(project "DUI"
-				(path "/c194d360-6970-4497-819b-94b554fb916b/ff54dbcb-c5b3-417a-a32a-b5e137b4d6bd"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 76.2 58.42 0)
+		(at 110.49 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -927,7 +761,7 @@
 		(fields_autoplaced yes)
 		(uuid "02818e54-a25f-4581-bf2f-c5a9ca89724e")
 		(property "Reference" "#PWR03"
-			(at 76.2 64.77 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -938,7 +772,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 63.5 0)
+			(at 110.49 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -948,7 +782,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 58.42 0)
+			(at 110.49 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -959,7 +793,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 58.42 0)
+			(at 110.49 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -970,7 +804,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 58.42 0)
+			(at 110.49 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -994,7 +828,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 54.61 55.88 0)
+		(at 45.72 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1005,7 +839,7 @@
 		(fields_autoplaced yes)
 		(uuid "04a75451-e6a8-4443-b2ca-b89502cb3803")
 		(property "Reference" "#PWR05"
-			(at 54.61 62.23 0)
+			(at 45.72 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1016,7 +850,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 54.61 60.96 0)
+			(at 45.72 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1026,7 +860,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 54.61 55.88 0)
+			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1037,7 +871,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 55.88 0)
+			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1048,7 +882,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 54.61 55.88 0)
+			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1065,6 +899,138 @@
 			(project "DUI"
 				(path "/c194d360-6970-4497-819b-94b554fb916b/ff54dbcb-c5b3-417a-a32a-b5e137b4d6bd"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Top_Bottom")
+		(at 81.28 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a39f586f-0694-4860-9f52-9fcc974d8535")
+		(property "Reference" "J2"
+			(at 82.55 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Molex_Microfit_3.0_12pin"
+			(at 82.55 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-1212_2x06_P3.00mm_Vertical"
+			(at 81.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/430451227?display=pdf&utm_source=M2X&utm_medium=api&utm_campaign=api&utm_id=M2X_API?utm_source=M2X&utm_medium=api&utm_campaign=api&utm_id=M2X_API"
+			(at 81.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Microfit 3.0, vertical, through hole, 12 pin, PCB header"
+			(at 81.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "538-43045-1227"
+			(at 81.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C587603"
+			(at 81.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "1cfdbbf3-f60e-402b-941c-ceb9996d6c6a")
+		)
+		(pin "8"
+			(uuid "90a1278b-cfa2-4667-94b2-628977a18dc7")
+		)
+		(pin "5"
+			(uuid "75fa0273-5280-4fb3-991a-c7e6d2da157a")
+		)
+		(pin "6"
+			(uuid "abb0d057-7d1f-4d3d-9690-5b7088b7c91a")
+		)
+		(pin "3"
+			(uuid "7381454c-801c-4d0c-932b-58dac30e033e")
+		)
+		(pin "7"
+			(uuid "1a7861da-2d14-44df-87cd-fa24322b3d6d")
+		)
+		(pin "12"
+			(uuid "8a91a14e-3606-4088-b914-3379638b2fe6")
+		)
+		(pin "11"
+			(uuid "431532bc-c83c-48e3-a0fc-84df5fa37944")
+		)
+		(pin "9"
+			(uuid "af621d44-cf53-4f66-8980-242a778dd762")
+		)
+		(pin "10"
+			(uuid "ce16f253-2afa-44f3-85b4-d302e3919b34")
+		)
+		(pin "2"
+			(uuid "b3790994-4e9f-4c0a-9822-b64a1a234bd4")
+		)
+		(pin "1"
+			(uuid "e38c0e21-056c-4855-b279-4601d332097c")
+		)
+		(instances
+			(project "DUI"
+				(path "/c194d360-6970-4497-819b-94b554fb916b/ff54dbcb-c5b3-417a-a32a-b5e137b4d6bd"
+					(reference "J2")
 					(unit 1)
 				)
 			)
