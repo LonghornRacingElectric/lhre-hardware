@@ -2477,7 +2477,7 @@
 	)
 	(text "SHUTDOWN_15_HVC_OUT\nSHUTDOWN_15_HVJB_OUT\nSHUTDOWN_15_LINELOCK_OUT"
 		(exclude_from_sim no)
-		(at 135.128 143.256 0)
+		(at 135.636 153.924 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2625,6 +2625,12 @@
 		(uuid "eb8438fb-8ff3-4bb2-b0b3-3f9ebe74467f")
 	)
 	(junction
+		(at 133.35 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "086d8d74-f15d-4edc-99aa-dae59b228030")
+	)
+	(junction
 		(at 53.34 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2665,16 +2671,16 @@
 		(uuid "0b95dd43-4ab2-4ffd-aa3e-2e9336b5ff4e")
 	)
 	(no_connect
-		(at 133.35 156.21)
-		(uuid "2280e7bd-b2da-4982-bbfe-b4a041957ca2")
+		(at 133.35 138.43)
+		(uuid "4f5d1a38-cfd0-48d5-a136-4c25fd4c9557")
 	)
 	(no_connect
-		(at 133.35 153.67)
-		(uuid "7d4f6432-ac10-4041-ba05-5d7d849bbdcb")
+		(at 133.35 143.51)
+		(uuid "50227dfe-3719-4056-a693-94c3ee16ee3a")
 	)
 	(no_connect
-		(at 133.35 151.13)
-		(uuid "96812a22-3241-4f0a-893b-b38d5862b58e")
+		(at 133.35 140.97)
+		(uuid "6377fa2d-eafb-4292-bbff-57ea63bab528")
 	)
 	(wire
 		(pts
@@ -2775,6 +2781,26 @@
 			(type default)
 		)
 		(uuid "20beab03-78f8-4c9f-9552-2daab0e56cb5")
+	)
+	(wire
+		(pts
+			(xy 133.35 151.13) (xy 133.35 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2121abf7-ce69-4ed8-b831-ea80e90789b9")
+	)
+	(wire
+		(pts
+			(xy 133.35 148.59) (xy 133.35 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21325d40-3e7e-4c17-a4e9-262ed63df6ea")
 	)
 	(wire
 		(pts
@@ -2888,6 +2914,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 153.67) (xy 165.1 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b46ec91-e2c9-4c72-a192-2bd9178dceff")
+	)
+	(wire
+		(pts
 			(xy 67.31 76.2) (xy 69.85 76.2)
 		)
 		(stroke
@@ -2925,6 +2961,16 @@
 			(type default)
 		)
 		(uuid "7f48f22e-b060-400b-9b10-965181d411ba")
+	)
+	(wire
+		(pts
+			(xy 165.1 156.21) (xy 133.35 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80f9e432-702e-4d09-9e51-a6093ea39bc4")
 	)
 	(wire
 		(pts
@@ -3135,6 +3181,16 @@
 			(type default)
 		)
 		(uuid "fade7dae-5a2f-4d9e-b029-48252227fcf1")
+	)
+	(label "BSE_OUT"
+		(at 50.8 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d0506f9a-3982-4120-a9f2-4ac2509594f3")
 	)
 	(hierarchical_label "BOARDS_24_OUT"
 		(shape input)
@@ -3355,17 +3411,6 @@
 			(justify left)
 		)
 		(uuid "af70eaa2-1919-4940-9683-521829c59a5d")
-	)
-	(hierarchical_label "BSE_OUT"
-		(shape input)
-		(at 50.8 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b1bc91c8-0535-4a40-8359-3a998f57b52a")
 	)
 	(hierarchical_label "BATT_FANS1_PWM_OUT"
 		(shape input)
@@ -3653,6 +3698,39 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 59.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 59.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 59.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "83827276-edff-49b1-969d-4aee968737b8")
 		)
@@ -3850,7 +3928,7 @@
 	)
 	(symbol
 		(lib_id "power:+10V")
-		(at 165.1 144.78 0)
+		(at 165.1 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3861,7 +3939,7 @@
 		(fields_autoplaced yes)
 		(uuid "42edf0b7-3f0f-462e-8ba8-ec6ccd6d82ba")
 		(property "Reference" "#PWR041"
-			(at 165.1 148.59 0)
+			(at 165.1 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3872,7 +3950,7 @@
 			)
 		)
 		(property "Value" "+10V"
-			(at 165.1 139.7 0)
+			(at 165.1 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3882,7 +3960,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 144.78 0)
+			(at 165.1 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3893,7 +3971,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 144.78 0)
+			(at 165.1 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3904,7 +3982,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+10V\""
-			(at 165.1 144.78 0)
+			(at 165.1 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4104,6 +4182,39 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 120.65 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 120.65 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 120.65 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b71c71c3-5e91-42a5-88ca-829724e5ba88")
 		)
@@ -4259,40 +4370,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Link" ""
-			(at 127 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Tolerance" ""
-			(at 127 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 127 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
 			(at 127 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4326,6 +4404,39 @@
 			)
 		)
 		(property "Package" ""
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 127 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4518,40 +4629,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Link" ""
-			(at 128.27 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Tolerance" ""
-			(at 128.27 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 128.27 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
 			(at 128.27 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4585,6 +4663,39 @@
 			)
 		)
 		(property "Package" ""
+			(at 128.27 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 128.27 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 128.27 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 128.27 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4724,6 +4835,39 @@
 			)
 		)
 		(property "Package" ""
+			(at 120.65 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 120.65 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 120.65 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 120.65 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4889,40 +5033,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Link" ""
-			(at 59.69 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Tolerance" ""
-			(at 59.69 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 59.69 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
 			(at 59.69 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4956,6 +5067,39 @@
 			)
 		)
 		(property "Package" ""
+			(at 59.69 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 59.69 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 59.69 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 59.69 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5109,17 +5253,6 @@
 				)
 			)
 		)
-		(property "JLCPCB Link" ""
-			(at 151.13 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" ""
 			(at 151.13 52.07 0)
 			(hide yes)
@@ -5143,6 +5276,39 @@
 			)
 		)
 		(property "Package" ""
+			(at 151.13 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 151.13 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 151.13 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 151.13 52.07 0)
 			(hide yes)
 			(show_name no)
