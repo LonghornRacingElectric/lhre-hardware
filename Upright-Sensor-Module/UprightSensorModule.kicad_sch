@@ -795,121 +795,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GNDA"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GNDA"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GNDA_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GNDA_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 209.55 64.77)
@@ -924,6 +809,14 @@
 	(no_connect
 		(at 224.79 36.83)
 		(uuid "18131109-ca5d-4016-8222-a0c203d9ed34")
+	)
+	(no_connect
+		(at 36.83 43.18)
+		(uuid "22a431d8-5a85-4d75-ada9-69b85b235072")
+	)
+	(no_connect
+		(at 49.53 45.72)
+		(uuid "87fc60b2-9e57-42cd-8446-1ae58636f1e8")
 	)
 	(no_connect
 		(at 224.79 52.07)
@@ -983,13 +876,13 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 48.26) (xy 57.15 52.07)
+			(xy 22.86 40.64) (xy 36.83 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "11d080ff-4d77-42e4-bfc0-53b0d9ea17b6")
+		(uuid "1bd28c06-f927-4597-ab29-3252dc8a2a78")
 	)
 	(wire
 		(pts
@@ -1000,16 +893,6 @@
 			(type default)
 		)
 		(uuid "1cb9f692-51d6-4613-b5b1-2c814b2ebb70")
-	)
-	(wire
-		(pts
-			(xy 22.86 43.18) (xy 36.83 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d124756-2b23-4c58-99a2-60265a027bbc")
 	)
 	(wire
 		(pts
@@ -1043,7 +926,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 52.07) (xy 63.5 45.72)
+			(xy 63.5 52.07) (xy 63.5 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1073,6 +956,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 48.26) (xy 63.5 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4051bc6a-8c53-45a8-bb25-07eaf7ee77f4")
+	)
+	(wire
+		(pts
 			(xy 31.75 66.04) (xy 41.91 66.04)
 		)
 		(stroke
@@ -1093,16 +986,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 40.64) (xy 36.83 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54ece362-d6bc-4cac-b1d9-b2d6ddcb8d1f")
-	)
-	(wire
-		(pts
 			(xy 200.66 26.67) (xy 224.79 26.67)
 		)
 		(stroke
@@ -1120,16 +1003,6 @@
 			(type default)
 		)
 		(uuid "5fadf947-8b4e-4c68-97d3-b96af02d93ee")
-	)
-	(wire
-		(pts
-			(xy 49.53 48.26) (xy 57.15 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66f92d1b-d44f-4e99-a7ba-c0d8e67dfd33")
 	)
 	(wire
 		(pts
@@ -1260,16 +1133,6 @@
 			(type default)
 		)
 		(uuid "ab7cce49-551d-4581-b8a8-4f75d87e33a1")
-	)
-	(wire
-		(pts
-			(xy 49.53 45.72) (xy 63.5 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac4c03be-77b8-431c-87ee-3040fad5d810")
 	)
 	(wire
 		(pts
@@ -1551,16 +1414,6 @@
 		)
 		(uuid "2faa6183-6c23-4f0b-ad3b-4e05b589a052")
 	)
-	(label "Sus_Pot_Signal"
-		(at 22.86 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "31b05228-2f7b-4882-bd22-4897a9601559")
-	)
 	(label "CAN_RX"
 		(at 214.63 67.31 0)
 		(effects
@@ -1642,7 +1495,7 @@
 		(uuid "4146ef27-b3b0-42a3-9d62-5a8e4ac14257")
 	)
 	(label "GND"
-		(at 63.5 45.72 0)
+		(at 63.5 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1671,16 +1524,6 @@
 		)
 		(uuid "4a47f7a1-169e-4512-af95-37991285c8a1")
 	)
-	(label "GNDA"
-		(at 57.15 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4bceca70-c1e2-44c0-8e4e-a35f16c62ca4")
-	)
 	(label "IMU_CS"
 		(at 31.75 66.04 0)
 		(effects
@@ -1690,16 +1533,6 @@
 			(justify left bottom)
 		)
 		(uuid "5114be82-6bf0-41ae-8aaf-f53946c2dc7a")
-	)
-	(label "5V_A"
-		(at 22.86 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6748f541-ae9e-4ff3-9efe-c03df1a449c5")
 	)
 	(label "M_CLK"
 		(at 91.44 44.45 0)
@@ -1910,6 +1743,16 @@
 			(justify left bottom)
 		)
 		(uuid "e8590ddf-4b99-4ec2-bc09-d7789d2f2545")
+	)
+	(label "Sus_Pot_Signal"
+		(at 22.86 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea93144c-47f4-4feb-a86a-c48bf7378879")
 	)
 	(label "M2_CS"
 		(at 214.63 39.37 0)
@@ -2170,84 +2013,6 @@
 			(project "UprightSensorModule"
 				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 57.15 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8eb9f51f-61fd-4ed6-9e17-1097f171352a")
-		(property "Reference" "#PWR019"
-			(at 57.15 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 57.15 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 57.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "28dfc00f-73bd-4ffc-b59e-77639850ca4a")
-		)
-		(instances
-			(project "UprightSensorModule"
-				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff"
-					(reference "#PWR019")
 					(unit 1)
 				)
 			)
