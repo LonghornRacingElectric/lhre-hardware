@@ -1,0 +1,18 @@
+(version 1)
+
+# JLCPCB manufacturing constraints for BEVO.
+# Rules here cover limits that have no global field in Board Setup.
+# Everything else (0.1mm track width, 0.1mm spacing, 0.1mm pad-to-track,
+# 0.2mm via-hole-to-copper, 0.2mm copper-to-edge) is set in Board Setup.
+
+# JLCPCB: SMD pad to SMD pad on different nets, 0.15mm minimum.
+# Stricter than the 0.1mm global spacing, so it needs its own rule.
+(rule "JLC SMD pad to pad"
+	(constraint clearance (min 0.15mm))
+	(condition "A.Type == 'SMD Pad' && B.Type == 'SMD Pad' && A.Net != B.Net"))
+
+# JLCPCB: plated through-hole pad hole to copper, 0.3mm minimum.
+# The global hole clearance is 0.2mm, which is the via figure.
+(rule "JLC PTH hole to copper"
+	(constraint hole_clearance (min 0.3mm))
+	(condition "A.Type == 'PTH Pad'"))
