@@ -5,164 +5,6 @@
 	(uuid "41c73384-a8c6-4d61-9ce9-d5a556fe8401")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
@@ -656,6 +498,10 @@
 		)
 		(uuid "d35e0860-506c-4b99-8566-6b8408a3e235")
 	)
+	(no_connect
+		(at 38.1 185.42)
+		(uuid "85178b98-f87c-4477-8869-8057e5197961")
+	)
 	(wire
 		(pts
 			(xy 173.99 86.36) (xy 180.34 86.36)
@@ -728,7 +574,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 83.82) (xy 143.51 83.82)
+			(xy 135.89 83.82) (xy 143.51 83.82)
 		)
 		(stroke
 			(width 0)
@@ -738,13 +584,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 93.98) (xy 92.71 93.98)
+			(xy 83.82 88.9) (xy 93.98 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aa26ab18-a5ea-4856-98c3-ae36eb84b336")
+		(uuid "a940d058-f821-4196-9317-98a91c6ad2af")
 	)
 	(wire
 		(pts
@@ -768,7 +614,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 83.82) (xy 92.71 83.82)
+			(xy 83.82 83.82) (xy 93.98 83.82)
 		)
 		(stroke
 			(width 0)
@@ -786,16 +632,6 @@
 		)
 		(uuid "fb834e5c-bfd4-4b53-ba5e-8cb42f2074c9")
 	)
-	(label "MotorDisconnect"
-		(at 83.82 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0826a06f-c7ca-4049-bbe5-6230e264afb1")
-	)
 	(label "HV+"
 		(at 76.2 161.29 180)
 		(effects
@@ -806,15 +642,15 @@
 		)
 		(uuid "135c9e92-40d8-4a0c-b969-f6a5d8bb31f9")
 	)
-	(label "Buck24V"
-		(at 36.83 182.88 180)
+	(label "MotorDisconnect"
+		(at 38.1 182.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "1ab5ab71-c936-47be-9e29-e0c85983fc5e")
+		(uuid "2be50a00-5b7f-4e19-ab4c-6de514049a3a")
 	)
 	(label "5VHallEffect"
 		(at 38.1 168.91 180)
@@ -845,6 +681,16 @@
 			(justify right bottom)
 		)
 		(uuid "3cb02bb9-0ff8-437a-bf99-db44755ada96")
+	)
+	(label "LVGND"
+		(at 38.1 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5030d14e-a48d-49ac-9665-7b7216c0630f")
 	)
 	(label "TSMP-"
 		(at 76.2 163.83 180)
@@ -916,6 +762,16 @@
 		)
 		(uuid "84886f7e-227b-439a-8620-f3dd46145b53")
 	)
+	(label "MotorDisconnect"
+		(at 83.82 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a73d55b-5e4d-4cef-840c-3c81644745f5")
+	)
 	(label "HallEffectInput"
 		(at 83.82 83.82 180)
 		(effects
@@ -976,16 +832,6 @@
 		)
 		(uuid "b21380d5-a85c-4761-9ee1-4e9f058ef07f")
 	)
-	(label "LVGND"
-		(at 36.83 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b32529a8-8210-47b9-b579-4dc5d09dbc4a")
-	)
 	(label "HV+"
 		(at 173.99 45.72 180)
 		(effects
@@ -995,6 +841,16 @@
 			(justify right bottom)
 		)
 		(uuid "c255b4cc-0999-4a33-bbdb-210d483eb518")
+	)
+	(label "Unprotected24V"
+		(at 38.1 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cb0d552c-b805-47ec-9129-5906bf0c8606")
 	)
 	(label "HV-"
 		(at 81.28 43.18 0)
@@ -1033,7 +889,7 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 21.59 139.7) (xy 110.49 139.7) (xy 110.49 190.5) (xy 21.59 190.5)
+				(xy 17.78 139.7) (xy 110.49 139.7) (xy 110.49 190.5) (xy 17.78 190.5)
 			)
 			(stroke
 				(width 0.1)
@@ -1044,121 +900,6 @@
 				(type none)
 			)
 			(uuid "67a62878-027a-4779-b74d-626fe78474aa")
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 41.91 185.42 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5de8bff5-c32c-4a45-8efe-0be78603c2f1")
-		(property "Reference" "J3"
-			(at 40.64 175.768 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MicroFit 43650-0210 01x02"
-			(at 29.718 178.562 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal"
-			(at 41.91 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 41.91 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" ""
-			(at 41.91 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" ""
-			(at 41.91 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" ""
-			(at 41.91 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fba1938f-c48f-4028-b346-839eddf2465c")
-		)
-		(pin "1"
-			(uuid "c64b6ada-31dc-43e7-8217-2dd819155e55")
-		)
-		(instances
-			(project "dischargeboard"
-				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401"
-					(reference "J3")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -1192,7 +933,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_4-G-5,08_1x04_P5.08mm_Horizontal"
 			(at 81.28 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -1396,6 +1137,94 @@
 			(project "dischargeboard"
 				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 43.18 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac2b9a9a-370b-41e3-897d-e8194c680532")
+		(property "Reference" "J3"
+			(at 45.72 180.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 45.72 182.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "0688bcf9-9965-4915-ad91-16af86fecce9")
+		)
+		(pin "1"
+			(uuid "f50c4276-262c-4f01-a98f-1348e73d639e")
+		)
+		(pin "4"
+			(uuid "8166e707-09fc-442f-acc5-d69e43bdca77")
+		)
+		(pin "2"
+			(uuid "0bc2b3ae-486f-4dfd-91e9-c92ba509e23d")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1640,7 +1469,7 @@
 		)
 	)
 	(sheet
-		(at 92.71 77.47)
+		(at 93.98 77.47)
 		(size 41.91 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1656,7 +1485,7 @@
 		)
 		(uuid "df5a9af4-da5f-4afc-9582-16c70fca83c0")
 		(property "Sheetname" "BSPD"
-			(at 92.71 76.7584 0)
+			(at 93.98 76.7584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1667,7 +1496,7 @@
 			)
 		)
 		(property "Sheetfile" "BSPD_sch.kicad_sch"
-			(at 92.71 102.1846 0)
+			(at 93.98 102.1846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1677,18 +1506,8 @@
 				(justify left top)
 			)
 		)
-		(pin "MotorDisconnect" output
-			(at 92.71 93.98 180)
-			(uuid "751a21e8-753e-48f0-b2bb-d146e3b80982")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "HallEffectInput" input
-			(at 92.71 83.82 180)
+			(at 93.98 83.82 180)
 			(uuid "03224e19-98f8-44e0-84a9-0886efff37b0")
 			(effects
 				(font
@@ -1698,13 +1517,23 @@
 			)
 		)
 		(pin "BSPDlatch" output
-			(at 134.62 83.82 0)
+			(at 135.89 83.82 0)
 			(uuid "b9e9099a-9fe4-4b94-8036-fd0012ff94f5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "MotorDisconnect" output
+			(at 93.98 88.9 180)
+			(uuid "fac71b2e-b7d5-4772-86df-71fa60c19a80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
