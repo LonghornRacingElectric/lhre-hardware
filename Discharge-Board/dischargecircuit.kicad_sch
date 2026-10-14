@@ -585,6 +585,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Max TS voltage for 15 s:\n5.625 W per resistor\nEnergy absorbed by each resistor = (5.625W)(15s) = 84.375J\n2 resistors per heatsink, so E = 168.75J\nHeat change = (168.75) / (3.2*.385) = 137 degrees Celsius\nHeatsink max operating temp = 155 degrees Celsius"
+		(exclude_from_sim no)
+		(at 165.354 134.112 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b6b1d94-4dc2-47c9-8c55-29ee06e861eb")
+	)
 	(text_box "V(t)= (V_{0})*e^(-t/(R*C))\nwhere,\nR = Total value of resistor bank needed to discharge capacitors (value trying to solve for)\nC = max capacitance in inverter that needs to be drained\n\n0.1 = e^(-5/(R*255e-6)\nR = -5/(ln(0.1) * 255e-6)\nR = 8515 ohms (exactly 5s)"
 		(exclude_from_sim no)
 		(at 46.99 26.67 0)
@@ -626,513 +637,677 @@
 		(uuid "ce628ad8-3cbc-411c-b084-c89db76345c2")
 	)
 	(junction
-		(at 149.86 107.95)
+		(at 140.97 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0010a517-8604-431d-8f7e-a161f6553d8d")
+		(uuid "0ed73068-6b21-4828-afd4-f9eaa53baa7a")
 	)
 	(junction
-		(at 220.98 107.95)
+		(at 172.72 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "05e568da-d653-4ce4-90ae-1a91984617c8")
+		(uuid "0eeda69e-c615-4912-b14c-55f9f63789e7")
 	)
 	(junction
-		(at 223.52 107.95)
+		(at 237.49 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0c8189a0-2a97-4978-a587-b08000cc012c")
+		(uuid "218de32f-e3fe-4d8f-98a8-456d4d79363c")
 	)
 	(junction
-		(at 243.84 107.95)
+		(at 220.98 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "10821325-2eb5-4a0b-8b7a-d3be7cdbf8ec")
+		(uuid "23217f4e-967b-462c-a460-9ca74cd3dea0")
 	)
 	(junction
-		(at 226.06 107.95)
+		(at 102.87 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1142d5b1-2193-4b25-9703-cd01f364a9d6")
+		(uuid "2fc08e43-267a-4301-8ec9-5bd37faf8a60")
 	)
 	(junction
-		(at 194.31 107.95)
+		(at 179.07 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "13548145-68e2-42d0-905b-99106e7d8518")
+		(uuid "3d4803e0-a3bd-47fe-ae23-d2c3b94db63e")
 	)
 	(junction
-		(at 219.71 107.95)
+		(at 229.87 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "23069c3a-af8f-468c-b470-75b4d613dfff")
+		(uuid "63894976-02f5-4636-8845-57448227744c")
 	)
 	(junction
-		(at 123.19 107.95)
+		(at 129.54 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3cd535af-cd33-4210-b7a8-b0e75370db14")
+		(uuid "7caff715-7303-45ee-8732-6179d8695af0")
 	)
 	(junction
-		(at 199.39 107.95)
+		(at 135.89 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8003147b-35eb-47fa-a172-1dabafbafa23")
+		(uuid "7d4b1c28-8e48-47da-a3c4-cc92f21d13e3")
 	)
 	(junction
-		(at 121.92 107.95)
+		(at 148.59 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "926785dc-5562-4995-8696-edba1e96bb97")
+		(uuid "8d54748d-b257-42e3-859c-d2d997845d10")
 	)
 	(junction
-		(at 125.73 107.95)
+		(at 83.82 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "944fc96c-2c54-42b5-9f3a-a1273000602d")
+		(uuid "a4afb7d9-cc88-43cc-9787-999c5f9448d5")
 	)
 	(junction
-		(at 247.65 107.95)
+		(at 224.79 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a62fcb37-6365-41f5-8526-92f1575c7b8d")
+		(uuid "a9437e45-2ecc-4417-9f56-d6c5429ec7b1")
 	)
 	(junction
-		(at 101.6 107.95)
+		(at 86.36 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b9e11c86-fe32-4b67-bff5-9b9eaf5b90a1")
+		(uuid "aae6d775-2b96-4d65-bad8-79cc6191033f")
 	)
 	(junction
-		(at 146.05 107.95)
+		(at 218.44 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d193605a-3f45-4eff-ac98-c11fd0338f06")
+		(uuid "c1ee9ba8-4a65-4a19-8eee-4dd600740c87")
 	)
 	(junction
-		(at 97.79 107.95)
+		(at 90.17 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d73e26cd-920f-4ccf-a4de-298335429a9a")
+		(uuid "c4b076e3-aa94-4443-a730-f23e475c53ce")
 	)
 	(junction
-		(at 128.27 107.95)
+		(at 175.26 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d8cba8c7-ab52-49f0-bad0-eb82799b8f3d")
+		(uuid "cb006443-bc5d-43f4-9cf0-c1fb4182e780")
+	)
+	(junction
+		(at 184.15 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d57e1e79-a418-427c-8738-b117edf29348")
+	)
+	(junction
+		(at 132.08 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d662ceea-7cda-4064-9947-9186059a5533")
+	)
+	(junction
+		(at 191.77 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1a01c5c-9c84-4c6f-934a-0fde595fe558")
+	)
+	(junction
+		(at 95.25 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe65e112-5c5f-47bf-b0dd-8729f7124082")
 	)
 	(wire
 		(pts
-			(xy 97.79 95.25) (xy 97.79 107.95)
+			(xy 129.54 82.55) (xy 148.59 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "08e8d169-c280-4e23-86d4-ee1ff35e4101")
+		(uuid "0781615c-a7f0-40d6-bdbe-919708fc1000")
 	)
 	(wire
 		(pts
-			(xy 170.18 107.95) (xy 170.18 95.25)
+			(xy 83.82 106.68) (xy 86.36 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "12621292-8bb5-49bd-971e-6750fe823bbb")
+		(uuid "1a855c3e-a153-40dd-900f-6d40336ffc6c")
 	)
 	(wire
 		(pts
-			(xy 77.47 95.25) (xy 77.47 107.95)
+			(xy 170.18 102.87) (xy 170.18 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1864bc07-a6f8-4aaf-9ff1-df989066200f")
+		(uuid "1bf5a28c-d9ca-4142-baff-8c2a7b23e062")
 	)
 	(wire
 		(pts
-			(xy 78.74 120.65) (xy 82.55 120.65)
+			(xy 59.69 82.55) (xy 81.28 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "19937988-368b-495a-ac98-2c944a0d7709")
+		(uuid "1f0d5000-a11f-4956-8c8c-0dfd0622df2e")
 	)
 	(wire
 		(pts
-			(xy 194.31 95.25) (xy 194.31 107.95)
+			(xy 179.07 106.68) (xy 179.07 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1de336f8-3625-481a-ad79-240087aa8e09")
+		(uuid "2426b2b5-ff79-4fda-97ba-d4f180dfbb99")
 	)
 	(wire
 		(pts
-			(xy 60.96 92.71) (xy 77.47 92.71)
+			(xy 105.41 102.87) (xy 105.41 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1f94ede5-ac99-4916-b169-408bdd38a0b4")
+		(uuid "249991e9-9106-427c-93d7-9a9654662e82")
 	)
 	(wire
 		(pts
-			(xy 194.31 107.95) (xy 199.39 107.95)
+			(xy 220.98 105.41) (xy 220.98 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "21162fb9-a20e-4671-aaf6-dedc24ea2380")
+		(uuid "2b26493c-655c-4b5d-a3fd-e60dc638e806")
 	)
 	(wire
 		(pts
-			(xy 101.6 95.25) (xy 101.6 107.95)
+			(xy 218.44 102.87) (xy 218.44 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2b847464-19ae-427d-b34b-6cc4e216f80d")
+		(uuid "2da76d30-2556-4050-9619-d88aa5da3499")
 	)
 	(wire
 		(pts
-			(xy 223.52 107.95) (xy 226.06 107.95)
+			(xy 184.15 106.68) (xy 184.15 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "31940dac-dcbe-4360-a4e4-ff893eff1860")
+		(uuid "350eaf36-8b6e-4351-88ee-448b1fe73f9d")
 	)
 	(wire
 		(pts
-			(xy 199.39 95.25) (xy 199.39 107.95)
+			(xy 127 102.87) (xy 127 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "32b2ed28-3225-4b0b-aa8d-c772e1155a0c")
+		(uuid "3d08f238-18b0-475f-89be-b228ab28c308")
 	)
 	(wire
 		(pts
-			(xy 243.84 92.71) (xy 247.65 92.71)
+			(xy 102.87 102.87) (xy 102.87 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "343cb55a-a329-4817-9c9d-9b9e22af4e06")
+		(uuid "3d768e11-3807-4a97-a4a3-2e60bb66469b")
 	)
 	(wire
 		(pts
-			(xy 125.73 95.25) (xy 125.73 107.95)
+			(xy 218.44 106.68) (xy 220.98 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3a07dd53-4b79-499c-b18b-62292dc25965")
+		(uuid "42307a53-de8f-4882-a9c7-fb71082fc396")
 	)
 	(wire
 		(pts
-			(xy 247.65 95.25) (xy 247.65 107.95)
+			(xy 129.54 106.68) (xy 132.08 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "48e6ad5d-4c25-4a28-9531-53e76df6e98a")
+		(uuid "44795a2c-f9fb-4c0d-852f-f0ebdc447e2c")
 	)
 	(wire
 		(pts
-			(xy 121.92 92.71) (xy 125.73 92.71)
+			(xy 191.77 106.68) (xy 194.31 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "546c65ae-f455-4143-9a0a-b8ee0834022d")
+		(uuid "458ca520-38f8-4d97-a79f-4d8dd3816083")
 	)
 	(wire
 		(pts
-			(xy 243.84 95.25) (xy 243.84 107.95)
+			(xy 83.82 102.87) (xy 83.82 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "59372ae8-1575-4cc2-bc4c-43ff454a04bc")
+		(uuid "50d9c157-d937-48e6-901e-1ffa1df7456d")
 	)
 	(wire
 		(pts
-			(xy 146.05 92.71) (xy 149.86 92.71)
+			(xy 132.08 106.68) (xy 148.59 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5b814147-c152-4466-a0de-9ce5d807a39e")
+		(uuid "51c8bf45-b277-4f46-9b75-7d6d2549163c")
 	)
 	(wire
 		(pts
-			(xy 219.71 95.25) (xy 219.71 107.95)
+			(xy 81.28 106.68) (xy 83.82 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5e1f4184-0e6f-4a15-a54f-42a159dc1a36")
+		(uuid "545ade94-ff8e-470b-81b4-1664651d5499")
 	)
 	(wire
 		(pts
-			(xy 223.52 95.25) (xy 223.52 107.95)
+			(xy 148.59 102.87) (xy 148.59 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "83bac22c-b1da-4ad3-89bb-295412c167d3")
+		(uuid "5eee24be-7af5-41a5-831b-ba777453d962")
 	)
 	(wire
 		(pts
-			(xy 97.79 92.71) (xy 101.6 92.71)
+			(xy 240.03 102.87) (xy 240.03 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "87d7ed49-c3b5-40e8-b15b-95ea7e2b1701")
+		(uuid "619619c0-00e6-446d-8683-342766b9a648")
 	)
 	(wire
 		(pts
-			(xy 173.99 95.25) (xy 173.99 107.95)
+			(xy 90.17 106.68) (xy 90.17 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8c7de2df-0561-4f2f-b795-9b04c7957fe3")
+		(uuid "6c9c7afc-d108-4fe6-87ad-266a8d212343")
 	)
 	(wire
 		(pts
-			(xy 243.84 107.95) (xy 247.65 107.95)
+			(xy 215.9 102.87) (xy 215.9 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8cfa1007-461a-43da-b146-3085ac1ea244")
+		(uuid "72b04891-4128-449a-b243-e4aa7a06e9af")
 	)
 	(wire
 		(pts
-			(xy 123.19 107.95) (xy 123.19 110.49)
+			(xy 191.77 102.87) (xy 191.77 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "980f30a6-3d37-4583-b6c4-390e63b4ecbd")
+		(uuid "78e35688-b5ce-486e-a72a-39a2f1e4289a")
 	)
 	(wire
 		(pts
-			(xy 220.98 107.95) (xy 220.98 110.49)
+			(xy 151.13 82.55) (xy 170.18 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9d9df34a-5364-4be0-b294-f50956ac3825")
+		(uuid "7e0c1cca-abf9-4555-a772-d9cdb33b5726")
 	)
 	(wire
 		(pts
-			(xy 128.27 107.95) (xy 128.27 110.49)
+			(xy 59.69 96.52) (xy 59.69 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9edf7aaa-c26b-43c6-9675-3a78a7bb5b37")
+		(uuid "7ede9a10-d4e4-440f-bb85-146fcc79b6c1")
 	)
 	(wire
 		(pts
-			(xy 267.97 107.95) (xy 267.97 95.25)
+			(xy 240.03 82.55) (xy 251.46 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a8730584-6aa7-4613-a809-5d173d09f2cf")
+		(uuid "84e3729a-da55-4241-bdba-f78e65e00fac")
 	)
 	(wire
 		(pts
-			(xy 149.86 95.25) (xy 149.86 107.95)
+			(xy 218.44 82.55) (xy 237.49 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a9750f51-35c2-41bb-a7bf-2c4c6ff04b07")
+		(uuid "871011a1-4c41-4e42-afdb-404594aad525")
 	)
 	(wire
 		(pts
-			(xy 38.1 120.65) (xy 43.18 120.65)
+			(xy 95.25 106.68) (xy 95.25 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a9992e90-64cf-4fa1-a9a9-896f2ff75cea")
+		(uuid "8a130b3c-349e-4874-90f8-1ab28716612b")
 	)
 	(wire
 		(pts
-			(xy 226.06 107.95) (xy 226.06 110.49)
+			(xy 140.97 106.68) (xy 140.97 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b62da56c-6aa1-4039-9aff-7c0563ef1317")
+		(uuid "8fbde357-0fab-48f7-ace9-05c19839903b")
 	)
 	(wire
 		(pts
-			(xy 170.18 92.71) (xy 173.99 92.71)
+			(xy 86.36 105.41) (xy 86.36 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ba862ba9-da5e-4f7d-8b55-cbc941aa6153")
+		(uuid "8fd5b549-e2e2-4de8-8469-ce1219147260")
 	)
 	(wire
 		(pts
-			(xy 194.31 92.71) (xy 199.39 92.71)
+			(xy 105.41 82.55) (xy 127 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bd563984-e422-483c-b51c-7b366603dfb8")
+		(uuid "922dd7f2-853d-4b78-9ea6-ac03f654d2a4")
 	)
 	(wire
 		(pts
-			(xy 60.96 107.95) (xy 60.96 92.71)
+			(xy 224.79 106.68) (xy 224.79 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cdda80b5-8a4b-4697-85b4-f60b739c6749")
+		(uuid "9253edad-99d5-4b1e-b05a-5e097d24b470")
 	)
 	(wire
 		(pts
-			(xy 220.98 107.95) (xy 223.52 107.95)
+			(xy 237.49 106.68) (xy 240.03 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cf8d8ed8-7dee-4e15-ae9a-789cca158122")
+		(uuid "974fd607-b9b3-4eba-9bcc-beeeb03622f4")
 	)
 	(wire
 		(pts
-			(xy 173.99 107.95) (xy 194.31 107.95)
+			(xy 170.18 106.68) (xy 172.72 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cfa0ddb7-8aee-43e1-b385-421cf4fb4609")
+		(uuid "a2e7a8c6-3d31-48ff-946b-34ed230a042c")
 	)
 	(wire
 		(pts
-			(xy 121.92 95.25) (xy 121.92 107.95)
+			(xy 148.59 106.68) (xy 151.13 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d5fac6fd-37b1-4079-a14b-c7c2ffdc8423")
+		(uuid "a516f428-3f11-4d9f-8eb6-49f4cdbd2cda")
 	)
 	(wire
 		(pts
-			(xy 219.71 92.71) (xy 223.52 92.71)
+			(xy 132.08 105.41) (xy 132.08 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d6652da9-6813-4886-9ccf-8d379e5599d4")
+		(uuid "a68f1f20-e8c2-45a9-a852-e5ecdc31d68f")
 	)
 	(wire
 		(pts
-			(xy 226.06 107.95) (xy 243.84 107.95)
+			(xy 175.26 105.41) (xy 175.26 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "de3ff403-296a-4e1c-b546-6ac437025b5d")
+		(uuid "a6ac14fc-f453-4f4e-b909-d79e1026aec8")
 	)
 	(wire
 		(pts
-			(xy 219.71 107.95) (xy 220.98 107.95)
+			(xy 81.28 102.87) (xy 81.28 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "df6abba1-1c4b-4ca8-bf46-7e9e338b681c")
+		(uuid "b51e108b-cd38-43dd-b55f-f9fe23ed1f96")
 	)
 	(wire
 		(pts
-			(xy 77.47 107.95) (xy 170.18 107.95)
+			(xy 172.72 82.55) (xy 191.77 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e08ca355-4377-4a47-8a8e-c04d0a8bc0a9")
+		(uuid "b69f206d-d1bf-493e-91ff-46a04036acc6")
 	)
 	(wire
 		(pts
-			(xy 146.05 95.25) (xy 146.05 107.95)
+			(xy 194.31 102.87) (xy 194.31 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e658ab20-a0de-462d-aaf1-7b4a67e48f52")
+		(uuid "b7f33dcc-e446-413b-a836-3e6ef225b779")
 	)
 	(wire
 		(pts
-			(xy 247.65 107.95) (xy 267.97 107.95)
+			(xy 229.87 106.68) (xy 229.87 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ebef19ca-4497-4948-bc14-33d262c140fe")
+		(uuid "b8d64103-5270-45b8-9cbf-96a96b785772")
 	)
 	(wire
 		(pts
-			(xy 199.39 107.95) (xy 219.71 107.95)
+			(xy 135.89 106.68) (xy 135.89 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec5cd075-aa60-4231-9802-803c08efc162")
+		(uuid "bd12f28c-31ed-4491-ad8d-bbe4279a3e23")
+	)
+	(wire
+		(pts
+			(xy 151.13 102.87) (xy 151.13 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c522016e-6cd7-4cbb-b9e4-3959ce286763")
+	)
+	(wire
+		(pts
+			(xy 215.9 106.68) (xy 218.44 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc9b2956-700e-4e4f-a445-a8cafada0d44")
+	)
+	(wire
+		(pts
+			(xy 127 106.68) (xy 129.54 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d15aea3a-86f5-42bb-909e-45efb5b1ce91")
+	)
+	(wire
+		(pts
+			(xy 86.36 106.68) (xy 102.87 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d15da496-e096-4dd3-853a-1f6eae39b07b")
+	)
+	(wire
+		(pts
+			(xy 175.26 106.68) (xy 191.77 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6f496bf-d183-4a3f-aace-da394664a474")
+	)
+	(wire
+		(pts
+			(xy 102.87 106.68) (xy 105.41 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7cd4701-aeaf-47be-a668-c06345de7bf7")
+	)
+	(wire
+		(pts
+			(xy 129.54 102.87) (xy 129.54 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da3e9e35-c50f-4074-8e1a-4cbb8c8eb3d6")
+	)
+	(wire
+		(pts
+			(xy 194.31 82.55) (xy 215.9 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0bb3529-bd01-4755-a199-ab94fbe155d8")
+	)
+	(wire
+		(pts
+			(xy 220.98 106.68) (xy 237.49 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f15ec44a-506c-4cba-b580-35cd4b881d7c")
+	)
+	(wire
+		(pts
+			(xy 172.72 106.68) (xy 175.26 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f666e39a-18a4-4c2a-abf2-8cf6181cc40f")
+	)
+	(wire
+		(pts
+			(xy 172.72 102.87) (xy 172.72 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9ef15f8-0875-48c2-b258-34386ef9bdaa")
+	)
+	(wire
+		(pts
+			(xy 83.82 82.55) (xy 102.87 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbc9f082-9326-4489-a214-168e1effdcba")
+	)
+	(wire
+		(pts
+			(xy 237.49 102.87) (xy 237.49 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbe2d381-0506-469f-a2c7-179954641f90")
+	)
+	(label "Copper Pad 4"
+		(at 220.98 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40ef79ea-3ee5-4319-9a17-7bf05fc43649")
 	)
 	(label "Copper Pad 1"
-		(at 80.01 107.95 0)
+		(at 86.36 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1141,64 +1316,74 @@
 		)
 		(uuid "9b2807c9-611c-45ff-92f4-97b3eb894a52")
 	)
-	(label "Copper Pad 2"
-		(at 176.53 107.95 0)
+	(label "Copper Pad 3"
+		(at 175.26 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "9cbbf032-d4cc-4ca9-a121-5f117107bd6b")
+		(uuid "b3818ee3-453e-4f62-a72e-c4297b390fe4")
 	)
-	(hierarchical_label "HV-"
-		(shape output)
-		(at 267.97 92.71 0)
+	(label "Copper Pad 2"
+		(at 132.08 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "70612e24-3434-431b-a0c3-628791b08b84")
-	)
-	(hierarchical_label "LVGND"
-		(shape input)
-		(at 82.55 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "89ece8e3-3165-4f95-8f30-401ff73fd166")
-	)
-	(hierarchical_label "24V_Shutdown"
-		(shape input)
-		(at 38.1 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ce402e4f-5b18-4228-8a6e-d22293c9b78e")
+		(uuid "b8f352c6-adbf-47ed-a7d2-3efd79a5d432")
 	)
 	(hierarchical_label "HV+"
 		(shape input)
-		(at 60.96 133.35 270)
+		(at 34.29 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "f1bcd8d8-dc9c-427a-a262-e6739034ebca")
+		(uuid "19f8157c-70c1-48a8-bc0e-8446217996f6")
+	)
+	(hierarchical_label "LVGND"
+		(shape input)
+		(at 46.99 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "89ece8e3-3165-4f95-8f30-401ff73fd166")
+	)
+	(hierarchical_label "HV-"
+		(shape output)
+		(at 251.46 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a58d10ca-5eba-47ea-8987-039086ba7227")
+	)
+	(hierarchical_label "24V_Shutdown"
+		(shape input)
+		(at 46.99 78.74 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ce402e4f-5b18-4228-8a6e-d22293c9b78e")
 	)
 	(symbol
 		(lib_name "PWR263S-35-1000J_1")
 		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
-		(at 101.6 92.71 0)
+		(at 194.31 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1207,235 +1392,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "00088877-0d3c-4196-bf0a-e4047bc510e9")
-		(property "Reference" "R2"
-			(at 111.76 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1000"
-			(at 111.76 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:PrechargeDischargeResistor"
-			(at 118.11 187.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
-			(at 118.11 287.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
-			(at 101.6 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "652-PWR263S351001F"
-			(at 118.11 787.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
-			(at 118.11 887.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "JLCPCB #" "N/A"
-			(at 101.6 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "80ecd8f0-ff5d-4a57-86cf-70a3e425da73")
-		)
-		(pin "2"
-			(uuid "19ff80e9-aee5-4659-9f1b-d0290bf2583a")
-		)
-		(pin "3"
-			(uuid "934cdbf4-633c-4685-a5a8-b57089f88f35")
-		)
-		(pin "4"
-			(uuid "6715da70-e2c1-47c3-8618-186d78d0da31")
-		)
-		(instances
-			(project "dischargeboard"
-				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:Heatsink_Pad_2Pin")
-		(at 223.52 113.03 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "11ec9d6e-16cf-4e59-b44d-64163d1f19a9")
-		(property "Reference" "HS2"
-			(at 227.33 112.3949 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Heatsink"
-			(at 227.33 114.9349 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:Heatsink_573300D00010G"
-			(at 223.2152 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.2152 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Heatsink with electrical connection, 2 pin"
-			(at 223.52 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "28ee94ce-8135-426c-8ccd-9ae5bc807c05")
-		)
-		(pin "1"
-			(uuid "c885d8bf-e70d-45dc-9491-5735f6e9b38a")
-		)
-		(instances
-			(project "dischargeboard"
-				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
-					(reference "HS2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "PWR263S-35-1000J_1")
-		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
-		(at 199.39 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e09a627-1f18-4de8-a9e0-4c640ee2a4ad")
+		(uuid "0fa31e8a-f502-40c5-b574-14ed3b0c48b9")
 		(property "Reference" "R6"
-			(at 209.55 85.09 0)
+			(at 198.12 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1000"
-			(at 209.55 87.63 0)
+		(property "Value" "1k"
+			(at 198.12 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "0_LHRE_Footprints:PrechargeDischargeResistor"
-			(at 215.9 187.63 0)
+		(property "Footprint" "lhre_passives:PWR263S351001F"
+			(at 99.39 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1447,7 +1428,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
-			(at 215.9 287.63 0)
+			(at -0.61 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1459,7 +1440,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
-			(at 199.39 92.71 0)
+			(at 194.31 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1470,7 +1451,7 @@
 			)
 		)
 		(property "Mouser #" "652-PWR263S351001F"
-			(at 215.9 787.63 0)
+			(at -500.61 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1482,7 +1463,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
-			(at 215.9 887.63 0)
+			(at -600.61 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1494,7 +1475,7 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 199.39 92.71 0)
+			(at 194.31 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1505,16 +1486,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "6750226c-83ec-4978-9156-7db469ffaf92")
+			(uuid "8c45377f-8e12-4b34-bcc5-55ebb975ce3b")
 		)
 		(pin "2"
-			(uuid "b2d8a4ab-af24-4012-a7e7-e1dac8bf58ff")
+			(uuid "466f5eb9-86f1-4554-9437-4fe9976f8236")
 		)
 		(pin "3"
-			(uuid "8fa415fb-b16e-4388-aa1f-76181d7d6210")
+			(uuid "f8000177-41a8-4708-ac43-dc237bece541")
 		)
 		(pin "4"
-			(uuid "802af4b4-84ac-4943-9961-dd368269a970")
+			(uuid "9a847a20-df6e-4007-8a4a-37bb9ed74720")
 		)
 		(instances
 			(project "dischargeboard"
@@ -1528,7 +1509,7 @@
 	(symbol
 		(lib_name "PWR263S-35-1000J_1")
 		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
-		(at 173.99 92.71 0)
+		(at 151.13 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1537,277 +1518,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5620c713-4521-452d-93e4-d499ec2f095f")
-		(property "Reference" "R5"
-			(at 184.15 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1000"
-			(at 184.15 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:PrechargeDischargeResistor"
-			(at 190.5 187.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
-			(at 190.5 287.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
-			(at 173.99 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "652-PWR263S351001F"
-			(at 190.5 787.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
-			(at 190.5 887.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "JLCPCB #" "N/A"
-			(at 173.99 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "883c59d2-11fa-4846-bf1f-5a1a605d92ca")
-		)
-		(pin "2"
-			(uuid "39779cf3-9146-45e8-b730-6b77c5263b6f")
-		)
-		(pin "3"
-			(uuid "36d52575-b448-4c26-8fca-06c4fd5dd16b")
-		)
-		(pin "4"
-			(uuid "b8baef69-1c77-42b6-ae12-4781ad7d4c92")
-		)
-		(instances
-			(project "dischargeboard"
-				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "PWR263S-35-1000J_1")
-		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
-		(at 223.52 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5e81d3bc-887e-4e98-8b4b-c49197bf1bc0")
-		(property "Reference" "R7"
-			(at 233.68 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1000"
-			(at 233.68 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "0_LHRE_Footprints:PrechargeDischargeResistor"
-			(at 240.03 187.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
-			(at 240.03 287.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
-			(at 223.52 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "652-PWR263S351001F"
-			(at 240.03 787.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
-			(at 240.03 887.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "JLCPCB #" "N/A"
-			(at 223.52 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7fbb4c9-9fdd-418c-bd1c-a23b702e2173")
-		)
-		(pin "2"
-			(uuid "94919a95-b824-4108-9846-a07744cf2b09")
-		)
-		(pin "3"
-			(uuid "e4a7781a-01fe-4ffd-b8ce-0f827004c904")
-		)
-		(pin "4"
-			(uuid "9b9a544f-3b66-4cce-91f5-3e9042761c38")
-		)
-		(instances
-			(project "dischargeboard"
-				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "PWR263S-35-1000J_1")
-		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
-		(at 149.86 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6a28c5b7-7671-4433-83ff-cdde88176877")
+		(uuid "31264ccd-a56c-4826-aad8-d7122baea8b7")
 		(property "Reference" "R4"
-			(at 160.02 85.09 0)
+			(at 154.94 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1000"
-			(at 160.02 87.63 0)
+		(property "Value" "1k"
+			(at 154.94 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "0_LHRE_Footprints:PrechargeDischargeResistor"
-			(at 166.37 187.63 0)
+		(property "Footprint" "lhre_passives:PWR263S351001F"
+			(at 56.21 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1819,7 +1554,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
-			(at 166.37 287.63 0)
+			(at -43.79 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1831,7 +1566,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
-			(at 149.86 92.71 0)
+			(at 151.13 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1842,7 +1577,7 @@
 			)
 		)
 		(property "Mouser #" "652-PWR263S351001F"
-			(at 166.37 787.63 0)
+			(at -543.79 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1854,7 +1589,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
-			(at 166.37 887.63 0)
+			(at -643.79 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1866,7 +1601,7 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 149.86 92.71 0)
+			(at 151.13 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1877,16 +1612,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "c117d047-8ff5-4c84-b31c-9861dee64b7d")
+			(uuid "165aab65-57f1-4111-b4a3-0ecb0ec9f496")
 		)
 		(pin "2"
-			(uuid "dfbf78dd-ccef-4bd3-9382-0885c1979ab5")
+			(uuid "b40a3e81-3696-4e78-b9db-683cbf13d26f")
 		)
 		(pin "3"
-			(uuid "184b6f4b-b47b-429d-977f-8628a920f9cf")
+			(uuid "e56a4e69-6f52-41f0-a0bc-ec2e30fcfe2c")
 		)
 		(pin "4"
-			(uuid "c7a89f4d-ff2d-46f9-8eff-808dd1c42153")
+			(uuid "6dde4293-2766-4169-8521-81d9bc00b33a")
 		)
 		(instances
 			(project "dischargeboard"
@@ -1900,7 +1635,7 @@
 	(symbol
 		(lib_name "PWR263S-35-1000J_1")
 		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
-		(at 247.65 92.71 0)
+		(at 129.54 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1909,29 +1644,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7c56cedb-1412-4831-99d5-e2c573c0541e")
-		(property "Reference" "R8"
-			(at 257.81 85.09 0)
+		(uuid "37495732-b6c2-4c75-bec8-1fe83d87f9d9")
+		(property "Reference" "R3"
+			(at 133.35 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1000"
-			(at 257.81 87.63 0)
+		(property "Value" "1k"
+			(at 133.35 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "0_LHRE_Footprints:PrechargeDischargeResistor"
-			(at 264.16 187.63 0)
+		(property "Footprint" "lhre_passives:PWR263S351001F"
+			(at 34.62 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1943,7 +1680,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
-			(at 264.16 287.63 0)
+			(at -65.38 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1955,7 +1692,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
-			(at 247.65 92.71 0)
+			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1966,7 +1703,7 @@
 			)
 		)
 		(property "Mouser #" "652-PWR263S351001F"
-			(at 264.16 787.63 0)
+			(at -565.38 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1978,7 +1715,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
-			(at 264.16 887.63 0)
+			(at -665.38 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1990,7 +1727,7 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 247.65 92.71 0)
+			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2001,21 +1738,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "db24106a-5cd1-449b-a8cd-baaa48d828c7")
+			(uuid "842fc899-f7bf-4294-902e-25900f447776")
 		)
 		(pin "2"
-			(uuid "da3ca4dd-d2c1-4127-ba38-3f9a97d3976f")
+			(uuid "1ded904f-9725-4c48-8881-9fa1cbf3aebb")
 		)
 		(pin "3"
-			(uuid "f5456e9e-d3fe-4ffd-a788-3cda1eac2d1a")
+			(uuid "3b6fac22-77db-4cfd-b9e2-020674c100a7")
 		)
 		(pin "4"
-			(uuid "550ad163-f0e0-4c1a-bfec-e60e41cb59f5")
+			(uuid "0384b963-4bc7-4ad8-964e-3505bb5aaf64")
 		)
 		(instances
 			(project "dischargeboard"
 				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
-					(reference "R8")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -2023,7 +1760,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Heatsink_Pad_2Pin")
-		(at 125.73 113.03 180)
+		(at 92.71 113.03 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2034,7 +1771,7 @@
 		(fields_autoplaced yes)
 		(uuid "7dc1b23b-d4ea-4416-a7fc-fb77153daa7e")
 		(property "Reference" "HS1"
-			(at 129.54 112.3949 0)
+			(at 96.52 112.3949 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2045,7 +1782,7 @@
 			)
 		)
 		(property "Value" "Heatsink"
-			(at 129.54 114.9349 0)
+			(at 96.52 114.9349 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2056,7 +1793,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:Heatsink_573300D00010G"
-			(at 125.4252 111.76 0)
+			(at 92.4052 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2067,7 +1804,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.4252 111.76 0)
+			(at 92.4052 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2078,7 +1815,7 @@
 			)
 		)
 		(property "Description" "Heatsink with electrical connection, 2 pin"
-			(at 125.73 113.03 0)
+			(at 92.71 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2106,7 +1843,7 @@
 	(symbol
 		(lib_name "PWR263S-35-1000J_1")
 		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
-		(at 125.73 92.71 0)
+		(at 105.41 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2115,29 +1852,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8d70063d-a3a4-4974-bae9-3fde2d69c850")
-		(property "Reference" "R3"
-			(at 135.89 85.09 0)
+		(uuid "8f6883e4-348f-440c-b7e6-577dd4c51497")
+		(property "Reference" "R2"
+			(at 109.22 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1000"
-			(at 135.89 87.63 0)
+		(property "Value" "1k"
+			(at 109.22 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "0_LHRE_Footprints:PrechargeDischargeResistor"
-			(at 142.24 187.63 0)
+		(property "Footprint" "lhre_passives:PWR263S351001F"
+			(at 10.49 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2149,7 +1888,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
-			(at 142.24 287.63 0)
+			(at -89.51 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2161,7 +1900,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
-			(at 125.73 92.71 0)
+			(at 105.41 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2172,7 +1911,7 @@
 			)
 		)
 		(property "Mouser #" "652-PWR263S351001F"
-			(at 142.24 787.63 0)
+			(at -589.51 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2184,7 +1923,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
-			(at 142.24 887.63 0)
+			(at -689.51 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2196,7 +1935,7 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 125.73 92.71 0)
+			(at 105.41 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2207,21 +1946,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "037aadb6-d952-41a6-a535-b227de8ff4e5")
+			(uuid "b7a9f2fa-65d2-48a8-91bf-c40720b22ea9")
 		)
 		(pin "2"
-			(uuid "e9536b94-128f-4b6e-bcd3-080c932de225")
+			(uuid "0f23c6ed-5467-43b3-8041-9023880bcac7")
 		)
 		(pin "3"
-			(uuid "dfdb2ca9-4676-4864-afe7-5e2d25fda53b")
+			(uuid "948de929-69ed-4a18-9373-d16ad44442cb")
 		)
 		(pin "4"
-			(uuid "fa4ff7b4-5621-4c39-8665-825f74c03943")
+			(uuid "1d33be55-b898-44ac-bcdd-85cfc42be773")
 		)
 		(instances
 			(project "dischargeboard"
 				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
-					(reference "R3")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -2230,7 +1969,7 @@
 	(symbol
 		(lib_name "PWR263S-35-1000J_1")
 		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
-		(at 77.47 92.71 0)
+		(at 218.44 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2239,29 +1978,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ea2d0b42-8acf-479e-9094-1aa49995db0b")
-		(property "Reference" "R1"
-			(at 87.63 85.09 0)
+		(uuid "9766b14d-bc94-4226-aa62-fef017091785")
+		(property "Reference" "R7"
+			(at 222.25 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1000"
-			(at 87.63 87.63 0)
+		(property "Value" "1k"
+			(at 222.25 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "0_LHRE_Footprints:PrechargeDischargeResistor"
-			(at 93.98 187.63 0)
+		(property "Footprint" "lhre_passives:PWR263S351001F"
+			(at 123.52 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2273,7 +2014,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
-			(at 93.98 287.63 0)
+			(at 23.52 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2285,7 +2026,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
-			(at 77.47 92.71 0)
+			(at 218.44 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2296,7 +2037,7 @@
 			)
 		)
 		(property "Mouser #" "652-PWR263S351001F"
-			(at 93.98 787.63 0)
+			(at -476.48 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2308,7 +2049,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
-			(at 93.98 887.63 0)
+			(at -576.48 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2320,7 +2061,423 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 77.47 92.71 0)
+			(at 218.44 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f3c2187-e3c5-4a41-9ab3-af1c7a6a4daa")
+		)
+		(pin "2"
+			(uuid "19be23ce-f9e8-4ad7-a217-d45640444f50")
+		)
+		(pin "3"
+			(uuid "2ec51014-c222-4012-8a97-a355109f2b06")
+		)
+		(pin "4"
+			(uuid "57bab953-e7de-4ce6-b8be-da6cda808333")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Heatsink_Pad_2Pin")
+		(at 227.33 113.03 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b473fe65-55d7-4110-97e0-9ce2b518b392")
+		(property "Reference" "HS4"
+			(at 231.14 112.3949 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Heatsink"
+			(at 231.14 114.9349 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:Heatsink_573300D00010G"
+			(at 227.0252 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.0252 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Heatsink with electrical connection, 2 pin"
+			(at 227.33 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "51847f47-af63-49f0-b4d2-9e6f297bd35e")
+		)
+		(pin "1"
+			(uuid "adb25205-563d-4044-830d-81c2f994284a")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "HS4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "PWR263S-35-1000J_1")
+		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
+		(at 172.72 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0a18ff1-8bcf-4d82-89f6-aad1036c4f84")
+		(property "Reference" "R5"
+			(at 176.53 91.4399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 176.53 93.9799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lhre_passives:PWR263S351001F"
+			(at 77.8 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
+			(at -22.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
+			(at 172.72 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "652-PWR263S351001F"
+			(at -522.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
+			(at -622.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "JLCPCB #" "N/A"
+			(at 172.72 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc874890-c9ab-443b-99fd-a14092a490b5")
+		)
+		(pin "2"
+			(uuid "b8c5b593-ed07-475c-aa6c-159464a0e31c")
+		)
+		(pin "3"
+			(uuid "6dad5ba5-94e1-424c-a723-2f8a30bc618c")
+		)
+		(pin "4"
+			(uuid "5b0eb460-d87e-42c9-9876-95b2b7d5b745")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Heatsink_Pad_2Pin")
+		(at 138.43 113.03 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e74aa83f-396b-4c7c-9514-6a95a6df2cc9")
+		(property "Reference" "HS2"
+			(at 142.24 112.3949 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Heatsink"
+			(at 142.24 114.9349 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:Heatsink_573300D00010G"
+			(at 138.1252 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.1252 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Heatsink with electrical connection, 2 pin"
+			(at 138.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "69fce5bd-53b6-4ec8-a3d3-913f523d1b3f")
+		)
+		(pin "1"
+			(uuid "99ca3d24-a412-429e-a5cc-4a51f216fecc")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "HS2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "PWR263S-35-1000J_1")
+		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
+		(at 83.82 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea2d0b42-8acf-479e-9094-1aa49995db0b")
+		(property "Reference" "R1"
+			(at 87.63 91.4399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 87.63 93.9799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lhre_passives:PWR263S351001F"
+			(at -11.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
+			(at -111.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
+			(at 83.82 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "652-PWR263S351001F"
+			(at -611.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
+			(at -711.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "JLCPCB #" "N/A"
+			(at 83.82 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2353,7 +2510,8 @@
 	)
 	(symbol
 		(lib_id "DBR72410:DBR72410")
-		(at 60.96 133.35 90)
+		(at 59.69 96.52 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2363,7 +2521,7 @@
 		(dnp no)
 		(uuid "efe3cba1-3d62-4c43-b99c-a07d8ec39937")
 		(property "Reference" "K1"
-			(at 50.8 106.934 90)
+			(at 35.814 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2373,7 +2531,7 @@
 			)
 		)
 		(property "Value" "DBR72410"
-			(at 50.8 109.474 90)
+			(at 35.814 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2383,7 +2541,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:DischargeRelay_DBR72410"
-			(at 145.72 111.76 0)
+			(at 38.1 181.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2395,7 +2553,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.cynergy3.com/sites/default/files/sensata-reed-relay-d-series-datasheet.pdf"
-			(at 245.72 111.76 0)
+			(at 38.1 281.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2407,7 +2565,7 @@
 			)
 		)
 		(property "Description" "SPST-NC Reed Relay, 3 A, 24V dc"
-			(at 60.96 133.35 0)
+			(at 59.69 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2418,7 +2576,7 @@
 			)
 		)
 		(property "Mouser #" "285-DBT71210 "
-			(at 745.72 111.76 0)
+			(at 38.1 781.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2430,7 +2588,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/en/ProductDetail/Cynergy3/DBT71210?qs=OlC7AqGiEDny7lqKVwwUTw%3D%3D"
-			(at 845.72 111.76 0)
+			(at 38.1 881.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2442,7 +2600,7 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 60.96 133.35 90)
+			(at 59.69 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2468,6 +2626,214 @@
 			(project "dischargeboard"
 				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
 					(reference "K1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "PWR263S-35-1000J_1")
+		(lib_id "PWR263S-35-1000J:PWR263S-35-1000J")
+		(at 240.03 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3531fe8-a515-48e3-80a8-a3c11f17716f")
+		(property "Reference" "R8"
+			(at 243.84 91.4399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 243.84 93.9799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lhre_passives:PWR263S351001F"
+			(at 145.11 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/40/1/pwr263s_35.pdf"
+			(at 45.11 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Thick Film Resistors - SMD 1Kohms 1% 35watts"
+			(at 240.03 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "652-PWR263S351001F"
+			(at -454.89 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Bourns/PWR263S-35-1001F?qs=oyIm%2F3giSj6oOvMBEp2M4Q%3D%3D"
+			(at -554.89 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "JLCPCB #" "N/A"
+			(at 240.03 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67c49c46-4572-4e52-a07b-156fc7f9a5b2")
+		)
+		(pin "2"
+			(uuid "e6edfdfa-dd3f-456a-92b9-804b1d1a3af7")
+		)
+		(pin "3"
+			(uuid "b44a28e4-61dc-420a-ac9e-793f67a2f362")
+		)
+		(pin "4"
+			(uuid "29bf3ab6-ee78-45ed-95e2-658d6dedc3e9")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Heatsink_Pad_2Pin")
+		(at 181.61 113.03 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f7eef890-d8c7-41a8-8e99-3e6a3660cef4")
+		(property "Reference" "HS3"
+			(at 185.42 112.3949 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Heatsink"
+			(at 185.42 114.9349 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "0_LHRE_Footprints:Heatsink_573300D00010G"
+			(at 181.3052 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.3052 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Heatsink with electrical connection, 2 pin"
+			(at 181.61 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "41d7741c-87bf-49fd-8b34-24c5014451a6")
+		)
+		(pin "1"
+			(uuid "417087fb-cb7a-4f87-baf3-8d81bf25c17f")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "HS3")
 					(unit 1)
 				)
 			)
