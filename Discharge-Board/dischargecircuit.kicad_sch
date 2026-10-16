@@ -237,6 +237,194 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Mechanical:Heatsink_Pad_2Pin"
 			(pin_names
 				(offset 0)
@@ -584,6 +772,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Flyback diode: "
+		(exclude_from_sim no)
+		(at 36.068 119.888 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "83b5389d-d781-4970-b9d3-047011ceec66")
 	)
 	(text "Max TS voltage for 15 s:\n5.625 W per resistor\nEnergy absorbed by each resistor = (5.625W)(15s) = 84.375J\n2 resistors per heatsink, so E = 168.75J\nHeat change = (168.75) / (3.2*.385) = 137 degrees Celsius\nHeatsink max operating temp = 155 degrees Celsius"
 		(exclude_from_sim no)
@@ -598,7 +911,7 @@
 	)
 	(text_box "V(t)= (V_{0})*e^(-t/(R*C))\nwhere,\nR = Total value of resistor bank needed to discharge capacitors (value trying to solve for)\nC = max capacitance in inverter that needs to be drained\n\n0.1 = e^(-5/(R*255e-6)\nR = -5/(ln(0.1) * 255e-6)\nR = 8515 ohms (exactly 5s)"
 		(exclude_from_sim no)
-		(at 46.99 26.67 0)
+		(at 69.85 30.48 0)
 		(size 93.98 18.2607)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -618,7 +931,7 @@
 	)
 	(text_box "for 8000 ohms:\nt = -ln(0.1)*8000(255e-6)\nt = 4.697s, P= 45W"
 		(exclude_from_sim no)
-		(at 46.99 50.3824 0)
+		(at 69.85 54.1924 0)
 		(size 31.75 8.0376)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -758,6 +1071,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 133.35) (xy 50.8 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "003e651f-9697-495d-9cad-e55eda91e9a9")
+	)
+	(wire
+		(pts
 			(xy 129.54 82.55) (xy 148.59 82.55)
 		)
 		(stroke
@@ -788,7 +1111,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 82.55) (xy 81.28 82.55)
+			(xy 60.96 82.55) (xy 81.28 82.55)
 		)
 		(stroke
 			(width 0)
@@ -848,6 +1171,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 50.8) (xy 48.26 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36778120-9801-453e-858e-fe660b7aa33f")
+	)
+	(wire
+		(pts
 			(xy 127 102.87) (xy 127 106.68)
 		)
 		(stroke
@@ -865,6 +1198,16 @@
 			(type default)
 		)
 		(uuid "3d768e11-3807-4a97-a4a3-2e60bb66469b")
+	)
+	(wire
+		(pts
+			(xy 30.48 133.35) (xy 38.1 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "408e40e4-6783-44e8-9ebe-efeec4c3d2bb")
 	)
 	(wire
 		(pts
@@ -985,16 +1328,6 @@
 			(type default)
 		)
 		(uuid "7e0c1cca-abf9-4555-a772-d9cdb33b5726")
-	)
-	(wire
-		(pts
-			(xy 59.69 96.52) (xy 59.69 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ede9a10-d4e4-440f-bb85-146fcc79b6c1")
 	)
 	(wire
 		(pts
@@ -1338,7 +1671,7 @@
 	)
 	(hierarchical_label "HV+"
 		(shape input)
-		(at 34.29 96.52 180)
+		(at 35.56 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1347,16 +1680,16 @@
 		)
 		(uuid "19f8157c-70c1-48a8-bc0e-8446217996f6")
 	)
-	(hierarchical_label "LVGND"
+	(hierarchical_label "24V_Shutdown"
 		(shape input)
-		(at 46.99 114.3 270)
+		(at 50.8 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "89ece8e3-3165-4f95-8f30-401ff73fd166")
+		(uuid "7315a174-3289-4ab5-8a3a-1015c739ed70")
 	)
 	(hierarchical_label "HV-"
 		(shape output)
@@ -1371,7 +1704,7 @@
 	)
 	(hierarchical_label "24V_Shutdown"
 		(shape input)
-		(at 46.99 78.74 90)
+		(at 48.26 50.8 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1474,7 +1807,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB #" "N/A"
+		(property "JLCPCB #" "652-PWR263S351001F"
 			(at 194.31 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1600,7 +1933,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB #" "N/A"
+		(property "JLCPCB #" "652-PWR263S351001F"
 			(at 151.13 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1726,7 +2059,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB #" "N/A"
+		(property "JLCPCB #" "652-PWR263S351001F"
 			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1753,6 +2086,265 @@
 			(project "dischargeboard"
 				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.26 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ad5fdba-ca24-4ab2-99d9-9de86d8ed386")
+		(property "Reference" "#PWR02"
+			(at 48.26 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 48.26 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 48.26 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b076666-5107-41b6-bed8-4a71d6014f2b")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 30.48 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6921b54e-f4f6-43b0-bd9a-64a7bc601742")
+		(property "Reference" "#PWR017"
+			(at 30.48 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 30.48 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 30.48 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "325b0472-d9f7-465d-8fe3-b95194fb7037")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 41.91 133.35 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ff51112-641e-4c3a-a654-573297c1a980")
+		(property "Reference" "D1"
+			(at 41.91 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "S1A 50V"
+			(at 41.91 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 41.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/88711/s1.pdf"
+			(at 41.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode S1A-E3/61T"
+			(at 41.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 41.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 41.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7fffeef7-b7b6-4c15-9cfa-3736b29609fe")
+		)
+		(pin "1"
+			(uuid "589a6188-8960-45fc-a592-b2035533fe30")
+		)
+		(instances
+			(project "dischargeboard"
+				(path "/41c73384-a8c6-4d61-9ce9-d5a556fe8401/d0b67c40-fb3f-41ec-baca-896c361404ed"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -1934,7 +2526,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB #" "N/A"
+		(property "JLCPCB #" "652-PWR263S351001F"
 			(at 105.41 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2060,7 +2652,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB #" "N/A"
+		(property "JLCPCB #" "652-PWR263S351001F"
 			(at 218.44 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2268,7 +2860,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB #" "N/A"
+		(property "JLCPCB #" "652-PWR263S351001F"
 			(at 172.72 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2476,7 +3068,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB #" "N/A"
+		(property "JLCPCB #" "652-PWR263S351001F"
 			(at 83.82 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2510,7 +3102,7 @@
 	)
 	(symbol
 		(lib_id "DBR72410:DBR72410")
-		(at 59.69 96.52 0)
+		(at 60.96 82.55 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2521,7 +3113,7 @@
 		(dnp no)
 		(uuid "efe3cba1-3d62-4c43-b99c-a07d8ec39937")
 		(property "Reference" "K1"
-			(at 35.814 77.724 0)
+			(at 37.084 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2531,7 +3123,7 @@
 			)
 		)
 		(property "Value" "DBR72410"
-			(at 35.814 80.264 0)
+			(at 37.084 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2541,7 +3133,7 @@
 			)
 		)
 		(property "Footprint" "0_LHRE_Footprints:DischargeRelay_DBR72410"
-			(at 38.1 181.28 0)
+			(at 39.37 167.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,7 +3145,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.cynergy3.com/sites/default/files/sensata-reed-relay-d-series-datasheet.pdf"
-			(at 38.1 281.28 0)
+			(at 39.37 267.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2565,7 +3157,7 @@
 			)
 		)
 		(property "Description" "SPST-NC Reed Relay, 3 A, 24V dc"
-			(at 59.69 96.52 0)
+			(at 60.96 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2576,7 +3168,7 @@
 			)
 		)
 		(property "Mouser #" "285-DBT71210 "
-			(at 38.1 781.28 0)
+			(at 39.37 767.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +3180,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/en/ProductDetail/Cynergy3/DBT71210?qs=OlC7AqGiEDny7lqKVwwUTw%3D%3D"
-			(at 38.1 881.28 0)
+			(at 39.37 867.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2600,7 +3192,7 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 59.69 96.52 90)
+			(at 60.96 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2725,7 +3317,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB #" "N/A"
+		(property "JLCPCB #" "652-PWR263S351001F"
 			(at 240.03 82.55 0)
 			(hide yes)
 			(show_name no)
