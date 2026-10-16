@@ -2104,168 +2104,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "lhre_passives:R_5.1k"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "5.1k"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB #" "C23186"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser #" "303-0603WAF5101T5E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_5.1k_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_5.1k_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+24V"
 			(power global)
 			(pin_numbers
@@ -2648,6 +2486,12 @@
 		(uuid "3b8b53f2-8de3-4d7c-82e8-7092a50db58a")
 	)
 	(junction
+		(at 173.99 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e20e290-7148-4e4f-9b3f-47e1238b4a3c")
+	)
+	(junction
 		(at 138.43 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2682,12 +2526,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "935fbdd0-a83b-49f2-9052-cd55caf95029")
-	)
-	(junction
-		(at 173.99 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "962b0de0-f12e-4b99-a74f-1c22fa79ec89")
 	)
 	(junction
 		(at 129.54 58.42)
@@ -2867,7 +2705,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 111.76) (xy 153.67 111.76)
+			(xy 152.4 111.76) (xy 160.02 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2884,6 +2722,16 @@
 			(type default)
 		)
 		(uuid "4b70bcfe-c6af-4a8b-8bf9-a9aafff3a51a")
+	)
+	(wire
+		(pts
+			(xy 152.4 52.07) (xy 161.29 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f3ee09f-38a6-406d-b687-cc2ce8d15f0e")
 	)
 	(wire
 		(pts
@@ -3017,16 +2865,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 52.07) (xy 161.29 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d05998f-7d16-48c0-ad4b-b9c03bc679bc")
-	)
-	(wire
-		(pts
 			(xy 138.43 88.9) (xy 138.43 90.17)
 		)
 		(stroke
@@ -3077,7 +2915,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 111.76) (xy 173.99 111.76)
+			(xy 170.18 111.76) (xy 173.99 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3204,16 +3042,6 @@
 			(type default)
 		)
 		(uuid "e61e1bef-1028-406f-8917-8f91743882f9")
-	)
-	(wire
-		(pts
-			(xy 161.29 111.76) (xy 162.56 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9416d8a-27c2-4c85-ba58-dd5f7b27ad7a")
 	)
 	(wire
 		(pts
@@ -3557,7 +3385,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:Jumper_2_Open")
-		(at 167.64 111.76 0)
+		(at 165.1 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3568,7 +3396,7 @@
 		(fields_autoplaced yes)
 		(uuid "089a70a8-2156-4dfa-a7e9-b9bdacf48112")
 		(property "Reference" "JP1"
-			(at 167.64 105.41 0)
+			(at 165.1 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3578,7 +3406,7 @@
 			)
 		)
 		(property "Value" "Jumper_2_Open"
-			(at 167.64 107.95 0)
+			(at 165.1 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3587,8 +3415,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 167.64 111.76 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 165.1 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3599,7 +3427,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 111.76 0)
+			(at 165.1 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3610,7 +3438,7 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, open"
-			(at 167.64 111.76 0)
+			(at 165.1 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4020,108 +3848,6 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/8150e3d6-3298-45f8-8f52-f7b63e04bb1c"
 					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_passives:R_5.1k")
-		(at 156.21 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "181ee6f3-c05f-4feb-9bdf-aa5a07da42cf")
-		(property "Reference" "R18"
-			(at 156.21 45.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 156.21 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 156.21 53.848 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C23186"
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "303-0603WAF5101T5E"
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0ff75d9e-2b6a-431b-989d-6ac0aef6b27c")
-		)
-		(pin "1"
-			(uuid "4e9511b6-acda-4f99-893a-cd0b5035f1fd")
-		)
-		(instances
-			(project "hil-test1"
-				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/8150e3d6-3298-45f8-8f52-f7b63e04bb1c"
-					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -4755,7 +4481,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 166.37 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4798,108 +4524,6 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/8150e3d6-3298-45f8-8f52-f7b63e04bb1c"
 					(reference "JP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_passives:R_5.1k")
-		(at 157.48 111.76 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7bd7ed75-78bd-4447-8551-1261eddce846")
-		(property "Reference" "R38"
-			(at 157.48 105.41 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 157.48 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 157.48 113.538 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 157.48 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C23186"
-			(at 157.48 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "303-0603WAF5101T5E"
-			(at 157.48 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "39365436-21f6-4bf5-a6e9-1fad05959e13")
-		)
-		(pin "1"
-			(uuid "1c5306df-e044-444c-987a-90426d440652")
-		)
-		(instances
-			(project "hil-test1"
-				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/8150e3d6-3298-45f8-8f52-f7b63e04bb1c"
-					(reference "R38")
 					(unit 1)
 				)
 			)
