@@ -1397,6 +1397,17 @@
 		)
 		(uuid "69677e7f-e54f-4584-b5ed-005f7c0da9a2")
 	)
+	(hierarchical_label "Shutdown_In1"
+		(shape input)
+		(at 107.95 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0475edda-70d4-4f76-b801-f5e6d1611f5d")
+	)
 	(hierarchical_label "DAC2"
 		(shape output)
 		(at 34.29 40.64 180)
@@ -1429,6 +1440,17 @@
 			(justify right)
 		)
 		(uuid "27f56f02-5aff-4d3c-8cec-ee8a070b1214")
+	)
+	(hierarchical_label "Shutdown_In4"
+		(shape input)
+		(at 107.95 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3a16f96f-f232-4334-9eab-3dbc6913c4c2")
 	)
 	(hierarchical_label "DAC1"
 		(shape output)
@@ -1485,6 +1507,17 @@
 		)
 		(uuid "6985dca9-63e4-45b7-aa24-d382d3ea3df4")
 	)
+	(hierarchical_label "Shutdown_In3"
+		(shape input)
+		(at 107.95 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "700e42bb-5da6-4a66-9a6a-4e20f9aeed0f")
+	)
 	(hierarchical_label "DAC3"
 		(shape output)
 		(at 34.29 43.18 180)
@@ -1506,6 +1539,17 @@
 			(justify right)
 		)
 		(uuid "83ee2295-88d5-42d7-853a-2f8aeae12221")
+	)
+	(hierarchical_label "Shutdown_In2"
+		(shape input)
+		(at 107.95 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9fe382b8-14d0-4cbc-a24c-442f413d3933")
 	)
 	(hierarchical_label "24V_SW_Output1"
 		(shape output)
@@ -1683,6 +1727,176 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/4c04806d-a347-4bf7-9216-df51d0793214"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 113.03 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51121255-952f-4823-942e-4545cc4ff29e")
+		(property "Reference" "J8"
+			(at 115.57 43.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 115.57 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wago:Wago_734-135_1x05_P3.50mm_Vertical"
+			(at 113.03 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 113.03 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "b8e838b8-adea-4dc6-870f-7abf39bcdc4b")
+		)
+		(pin "1"
+			(uuid "275e0520-e20b-437f-98e4-2c145f886eb9")
+		)
+		(pin "2"
+			(uuid "e1ebe97d-cab8-476e-b315-565789d63571")
+		)
+		(pin "4"
+			(uuid "727c0745-ddd0-4342-8dc5-f9a8b6f6dfa4")
+		)
+		(pin "5"
+			(uuid "45c4cf15-cdf2-4121-9eda-d2fcbd7ae4fe")
+		)
+		(instances
+			(project "hil-test1"
+				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/4c04806d-a347-4bf7-9216-df51d0793214"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 107.95 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56882866-1c86-4788-90f9-1d898b18d960")
+		(property "Reference" "#PWR0127"
+			(at 101.6 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 49.5299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 107.95 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90dc817c-676a-455b-88c0-5ba88692a911")
+		)
+		(instances
+			(project "hil-test1"
+				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/4c04806d-a347-4bf7-9216-df51d0793214"
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
