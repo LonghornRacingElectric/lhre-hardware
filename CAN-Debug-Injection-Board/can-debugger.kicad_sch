@@ -17,16 +17,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 36.83) (xy 132.08 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c066f08-0389-46fd-96d6-c079cc6c5938")
-	)
-	(wire
-		(pts
 			(xy 49.53 30.48) (xy 58.42 30.48)
 		)
 		(stroke
@@ -34,6 +24,16 @@
 			(type default)
 		)
 		(uuid "3fe54a16-7d40-48f5-b936-41cb0606c950")
+	)
+	(wire
+		(pts
+			(xy 124.46 34.29) (xy 132.08 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "482ac575-a56d-447d-b108-e4a4602e7ccc")
 	)
 	(wire
 		(pts
@@ -47,23 +47,13 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 31.75) (xy 132.08 31.75)
+			(xy 124.46 36.83) (xy 132.08 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "96f37e03-d338-45db-9416-f1f9445ec82f")
-	)
-	(wire
-		(pts
-			(xy 124.46 34.29) (xy 132.08 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb80b2a2-1abb-4fb4-b134-654923b59ba3")
+		(uuid "e090d1c9-b7c7-4dbb-b15e-c1a85a26174d")
 	)
 	(wire
 		(pts
@@ -75,8 +65,18 @@
 		)
 		(uuid "f1ddb85b-e75f-4e83-83e3-f8f054743aac")
 	)
+	(wire
+		(pts
+			(xy 124.46 31.75) (xy 132.08 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f611c970-aa1b-4e46-bd31-a60d4cf12750")
+	)
 	(label "CANRX"
-		(at 124.46 31.75 0)
+		(at 124.46 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -86,7 +86,7 @@
 		(uuid "1075e705-33e9-4bc1-b37a-835c5e191e4f")
 	)
 	(label "CANTX"
-		(at 124.46 34.29 0)
+		(at 124.46 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -106,7 +106,7 @@
 		(uuid "727acd62-eaee-4fab-a2f5-0c7918d3e88b")
 	)
 	(label "+5V_UNFUSED"
-		(at 124.46 36.83 180)
+		(at 124.46 31.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -265,7 +265,7 @@
 			)
 		)
 		(pin "CANRX" bidirectional
-			(at 132.08 31.75 180)
+			(at 132.08 34.29 180)
 			(uuid "bff31542-522d-4651-b128-f235f52e8443")
 			(effects
 				(font
@@ -275,7 +275,7 @@
 			)
 		)
 		(pin "CANTX" bidirectional
-			(at 132.08 34.29 180)
+			(at 132.08 36.83 180)
 			(uuid "edd5e867-df49-4d4f-894e-f1e0191fc7d8")
 			(effects
 				(font
@@ -285,7 +285,7 @@
 			)
 		)
 		(pin "+5V_UNFUSED" bidirectional
-			(at 132.08 36.83 180)
+			(at 132.08 31.75 180)
 			(uuid "f8210310-01c2-403e-a659-ae37ea81ef56")
 			(effects
 				(font
