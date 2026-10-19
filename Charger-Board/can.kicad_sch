@@ -1501,16 +1501,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 45.72) (xy 41.91 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05b573d9-c80e-4065-9205-6bd4a900bb1b")
-	)
-	(wire
-		(pts
 			(xy 92.71 45.72) (xy 93.98 45.72)
 		)
 		(stroke
@@ -1911,16 +1901,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 118.11) (xy 41.91 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1d45d4d-c8f1-403c-946c-342c54eb5e65")
-	)
-	(wire
-		(pts
 			(xy 91.44 45.72) (xy 92.71 45.72)
 		)
 		(stroke
@@ -2030,7 +2010,7 @@
 		(uuid "1aed7ea4-5317-44b4-8333-2d13c8de4ddb")
 	)
 	(label "VCC"
-		(at 40.64 45.72 180)
+		(at 41.91 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2080,7 +2060,7 @@
 		(uuid "d9efa831-6399-4f7f-9276-6d72bbe250cb")
 	)
 	(label "VCC"
-		(at 40.64 118.11 180)
+		(at 41.91 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2121,17 +2101,6 @@
 			(justify left)
 		)
 		(uuid "208391eb-80ff-4fe5-9ea2-0f0ddb7f20ad")
-	)
-	(hierarchical_label "HVC_CAN_STB"
-		(shape input)
-		(at 69.85 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "487d4b46-7daa-4b9b-989b-dd776281f484")
 	)
 	(hierarchical_label "Elcon_CAN_H"
 		(shape input)
@@ -2176,17 +2145,6 @@
 			(justify left)
 		)
 		(uuid "9e396233-a7dc-4713-b878-8b3c2669984c")
-	)
-	(hierarchical_label "Elcon_CAN_STB"
-		(shape input)
-		(at 69.85 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "be51f004-b6d2-4214-8ca9-25f5a9852ca5")
 	)
 	(hierarchical_label "HVC_CAN_RX"
 		(shape output)
@@ -2314,7 +2272,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a13d90c-f4c6-409d-8e2a-e08a8357ce2b")
-		(property "Reference" "C15"
+		(property "Reference" "C17"
 			(at 26.67 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2400,7 +2358,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "C15")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -2418,7 +2376,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0db8ab40-8e14-4624-b549-1623bcd3ef42")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR037"
 			(at 104.14 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2478,7 +2436,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR035")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -2599,7 +2557,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "161620b9-2ed2-4be2-b1ec-0fcb4dc22ad9")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR039"
 			(at 22.86 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2659,7 +2617,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR031")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -2677,7 +2635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24e9f14f-f538-46cf-97c2-eca69db0b415")
-		(property "Reference" "D9"
+		(property "Reference" "D10"
 			(at 133.35 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2766,7 +2724,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "D9")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -2783,7 +2741,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25bf951a-4599-454d-97d8-2218f88123c1")
-		(property "Reference" "R19"
+		(property "Reference" "R20"
 			(at 94.742 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2867,7 +2825,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "R19")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -2884,7 +2842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bbe5929-4cbb-4869-96e4-783a81a4e337")
-		(property "Reference" "JP2"
+		(property "Reference" "JP4"
 			(at 89.408 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2969,7 +2927,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "JP2")
+					(reference "JP4")
 					(unit 1)
 				)
 			)
@@ -3109,7 +3067,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2eedca2b-faaa-498e-9087-e15c090afbdb")
-		(property "Reference" "C17"
+		(property "Reference" "C13"
 			(at 99.568 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3195,7 +3153,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "C17")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -3213,7 +3171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "316b8d03-4a5f-4a58-b994-45ee72497be6")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR028"
 			(at 158.75 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3273,7 +3231,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR038")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -3290,7 +3248,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d185c36-eb5b-4f4f-a434-a8748f037930")
-		(property "Reference" "C14"
+		(property "Reference" "C15"
 			(at 22.86 114.808 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3376,7 +3334,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "C14")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -3394,7 +3352,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e66c8a0-b97f-4b0a-a710-fd02e1cda685")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR036"
 			(at 157.48 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3454,7 +3412,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR037")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -3471,7 +3429,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47699b1e-ba85-449f-bba0-e646fa06cd2b")
-		(property "Reference" "R21"
+		(property "Reference" "R16"
 			(at 96.012 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,7 +3513,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "R21")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -3573,7 +3531,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4db53fe0-15ae-41a3-a961-7e419202e708")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR033"
 			(at 22.86 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3633,7 +3591,86 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR029")
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 69.85 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63c79a7a-8a8e-49a6-873f-9b585040b61a")
+		(property "Reference" "#PWR026"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 40.6399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "726f60be-5234-480a-bc47-b004cad0767b")
+		)
+		(instances
+			(project "Charger-Board"
+				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -3651,7 +3688,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "667082e5-0693-4e35-8f26-d369d852fb48")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR040"
 			(at 22.86 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -3711,7 +3748,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR032")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -3851,7 +3888,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f7a6932-cfc0-4e7d-b1df-5506b15c91a6")
-		(property "Reference" "R15"
+		(property "Reference" "R19"
 			(at 88.138 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3935,7 +3972,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "R15")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -3952,7 +3989,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7141621e-8e00-4ad5-b09c-a9a425b6c1dd")
-		(property "Reference" "JP5"
+		(property "Reference" "JP3"
 			(at 90.678 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4037,7 +4074,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "JP5")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -4054,7 +4091,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72522163-408f-42c7-89c4-0daef1147424")
-		(property "Reference" "JP3"
+		(property "Reference" "JP5"
 			(at 89.408 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4139,7 +4176,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "JP3")
+					(reference "JP5")
 					(unit 1)
 				)
 			)
@@ -4156,7 +4193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "743d791b-b67a-4e3a-aae6-4869ee496c1d")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR035"
 			(at 30.48 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4216,7 +4253,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR034")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -4234,7 +4271,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "860d69c2-7d42-4c41-9871-cc5c1adc3be4")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR038"
 			(at 22.86 127 0)
 			(hide yes)
 			(show_name no)
@@ -4294,7 +4331,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR030")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -4311,7 +4348,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a24d82ac-bda7-4156-85ac-cdef2b83e4ee")
-		(property "Reference" "R22"
+		(property "Reference" "R18"
 			(at 96.012 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4395,7 +4432,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "R22")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -4413,7 +4450,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a80a6343-b84c-4cf8-b3fa-661ab6a1d9c0")
-		(property "Reference" "D10"
+		(property "Reference" "D9"
 			(at 134.62 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4502,7 +4539,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "D10")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -4519,7 +4556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b31980c7-585b-4978-874b-2154c1d9a6b0")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR027"
 			(at 30.48 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -4579,7 +4616,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR033")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4597,7 +4634,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8446745-09b9-4bfa-b1c4-dbc478d7f3a6")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR031"
 			(at 22.86 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4657,7 +4694,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR027")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -4674,7 +4711,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c487caa3-b72f-4644-a742-aa9f4719928f")
-		(property "Reference" "R17"
+		(property "Reference" "R15"
 			(at 89.408 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4758,7 +4795,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "R17")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -4776,7 +4813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd2f192e-e858-4080-89d3-4f03857f7951")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR032"
 			(at 22.86 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4836,7 +4873,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR028")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -4853,7 +4890,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9eda8aa-f328-4e5e-a9c2-10db073a127e")
-		(property "Reference" "R20"
+		(property "Reference" "R22"
 			(at 94.742 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4937,7 +4974,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "R20")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -4955,7 +4992,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dbc8463e-834d-4daa-90ba-7ca9ae65c201")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR029"
 			(at 105.41 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5015,7 +5052,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR036")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -5032,7 +5069,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc63eabe-e67b-407d-bdd0-521d142d952a")
-		(property "Reference" "R18"
+		(property "Reference" "R17"
 			(at 89.408 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5116,7 +5153,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "R18")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -5134,7 +5171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcea44ec-9bac-4cbb-b154-f81a764d5e94")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR030"
 			(at 22.86 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5194,7 +5231,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "#PWR026")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5290,7 +5327,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6b42be1-6b2e-4439-ad2c-8d10bd2a50e5")
-		(property "Reference" "C13"
+		(property "Reference" "C14"
 			(at 26.67 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5376,7 +5413,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "C13")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -5393,7 +5430,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7e8c757-337d-418d-9149-278b782db2ee")
-		(property "Reference" "R16"
+		(property "Reference" "R21"
 			(at 88.138 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5477,7 +5514,7 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "R16")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -5494,7 +5531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f2050ad0-75c5-4713-9fcb-1aebab76d920")
-		(property "Reference" "JP4"
+		(property "Reference" "JP2"
 			(at 90.678 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5579,7 +5616,86 @@
 		(instances
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
-					(reference "JP4")
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 69.85 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f455c5ee-94c6-442d-b11d-c59d5ab03f90")
+		(property "Reference" "#PWR034"
+			(at 76.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 69.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9fcfbe9-ac15-450b-935f-f273897c0b0a")
+		)
+		(instances
+			(project "Charger-Board"
+				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/2292523d-db62-4265-a885-88ffc315d12c"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
