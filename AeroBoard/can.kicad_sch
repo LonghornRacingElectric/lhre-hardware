@@ -1698,17 +1698,6 @@
 		)
 		(uuid "0c249e48-d5b8-46d9-be0b-d669e0f3b074")
 	)
-	(hierarchical_label "STB"
-		(shape input)
-		(at 66.04 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "65480996-06e1-44f1-8229-5541cbd5a006")
-	)
 	(hierarchical_label "CANL"
 		(shape input)
 		(at 96.52 60.96 0)
@@ -3096,6 +3085,85 @@
 			(project "AeroBoard"
 				(path "/b0c71c6f-40f0-4882-8a4f-6a5047b2d18b/af6d3b91-7d6b-4570-8c70-bb52a56c4a0f"
 					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 66.04 48.26 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5c35868-cfb1-411a-8522-746627c01fc2")
+		(property "Reference" "#PWR046"
+			(at 72.39 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 48.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 66.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47ea0069-007a-466e-a728-e86ecd3ca133")
+		)
+		(instances
+			(project "AeroBoard"
+				(path "/b0c71c6f-40f0-4882-8a4f-6a5047b2d18b/af6d3b91-7d6b-4570-8c70-bb52a56c4a0f"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)

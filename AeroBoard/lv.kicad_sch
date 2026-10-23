@@ -3250,7 +3250,7 @@
 	)
 	(hierarchical_label "CAN_HIGH"
 		(shape input)
-		(at 64.77 40.64 0)
+		(at 64.77 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3305,7 +3305,7 @@
 	)
 	(hierarchical_label "CAN_LOW"
 		(shape input)
-		(at 64.77 43.18 0)
+		(at 64.77 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3924,7 +3924,8 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:ESD7351XV2T1G")
-		(at 152.4 46.99 270)
+		(at 152.4 46.99 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3932,10 +3933,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "41356ebc-b4ba-4269-8de6-45449e2863d0")
 		(property "Reference" "D11"
-			(at 156.21 53.3399 90)
+			(at 148.59 53.3399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3946,7 +3946,7 @@
 			)
 		)
 		(property "Value" "ESD7351XV2T1G"
-			(at 156.21 55.8799 90)
+			(at 148.59 55.8799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3957,7 +3957,7 @@
 			)
 		)
 		(property "Footprint" "lhre_passives:SODFL1608X70N"
-			(at 58.75 57.15 0)
+			(at 246.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +3969,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/ESD7351-D.PDF"
-			(at -41.25 57.15 0)
+			(at 346.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4003,7 +4003,7 @@
 			)
 		)
 		(property "Mouser #" "863-ESD7351XV2T1G"
-			(at -341.25 57.15 0)
+			(at 646.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4037,7 +4037,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 64.77 45.72 0)
+		(at 64.77 43.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4048,7 +4048,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ca98bcf-07e7-4b68-be28-3ef7ea3c863e")
 		(property "Reference" "#PWR03"
-			(at 64.77 52.07 0)
+			(at 71.12 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4059,17 +4059,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 64.77 50.8 0)
+			(at 68.58 43.1799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 45.72 0)
+			(at 64.77 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4080,7 +4081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 45.72 0)
+			(at 64.77 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4091,7 +4092,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 64.77 45.72 0)
+			(at 64.77 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4919,7 +4920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lhre_connectors:FTSH-107-XX-YYY-DV-K-A"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical"
 			(at 57.15 40.64 0)
 			(hide yes)
 			(show_name no)
