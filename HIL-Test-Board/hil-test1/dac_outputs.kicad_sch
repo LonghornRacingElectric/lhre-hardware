@@ -411,7 +411,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SMAJ5.0A"
+		(symbol "Device:D_TVS"
 			(pin_numbers
 				(hide yes)
 			)
@@ -434,7 +434,7 @@
 					)
 				)
 			)
-			(property "Value" "SMAJ5.0A"
+			(property "Value" "D_TVS"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -444,29 +444,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SMA"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-				(at -1.27 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -477,7 +455,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "unidirectional diode TVS voltage suppressor"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -488,7 +466,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "D*SMA*"
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -499,10 +477,32 @@
 					)
 				)
 			)
-			(symbol "SMAJ5.0A_0_1"
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
 				(polyline
 					(pts
-						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -514,7 +514,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -524,8 +524,20 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "SMAJ5.0A_1_1"
+			(symbol "D_TVS_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -2927,6 +2939,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 62.23 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c9a4ba4-30ba-4672-a472-c0d9a9561f54")
+		(property "Reference" "D36"
+			(at 64.77 99.0599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TPD1E10B06DYAR"
+			(at 64.77 101.5999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06-q1.pdf?ts=1792538837473"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 12-pF +/-5.5V +/-3 0 -kV ESD protection"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "72823dd5-1307-4c2e-b923-e1702fb14b31")
+		)
+		(pin "1"
+			(uuid "b3682984-2472-4575-8f85-437ce5b06d6a")
+		)
+		(instances
+			(project "hil-test1"
+				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
+					(reference "D36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 260.35 44.45 270)
 		(unit 1)
@@ -3495,88 +3589,6 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
 					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMAJ5.0A")
-		(at 90.17 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2608dc89-781b-4efc-917e-6edc47a9f42a")
-		(property "Reference" "D8"
-			(at 92.71 134.6199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ5.0A"
-			(at 92.71 137.1599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 85.09 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp1003-datasheet?assetguid=12E91F0B-9A70-47F1-8C30-51AA42E84DD5"
-			(at 90.17 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Transient Voltage Suppression Diodes - TVS 1 Ch 30kV 65pF SPA"
-			(at 90.17 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "744e453d-ce27-4af0-a8be-68ccb8accb36")
-		)
-		(pin "1"
-			(uuid "4902992a-1bbc-407f-8c95-0d762f38162e")
-		)
-		(instances
-			(project "hil-test1"
-				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
-					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -4367,88 +4379,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ5.0A")
-		(at 90.17 81.28 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "54465293-c53b-4a8f-98b8-8d51f86f54c9")
-		(property "Reference" "D2"
-			(at 92.71 80.0099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ5.0A"
-			(at 92.71 82.5499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 85.09 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp1003-datasheet?assetguid=12E91F0B-9A70-47F1-8C30-51AA42E84DD5"
-			(at 90.17 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Transient Voltage Suppression Diodes - TVS 1 Ch 30kV 65pF SPA"
-			(at 90.17 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "86e73ba6-ea09-4e88-b10e-0319dfd3f80e")
-		)
-		(pin "1"
-			(uuid "a937fe39-679b-486e-b4f6-38616f4f23a0")
-		)
-		(instances
-			(project "hil-test1"
-				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "lhre_passives:C_10u")
 		(at 29.21 25.4 0)
 		(unit 1)
@@ -5022,8 +4952,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ5.0A")
-		(at 90.17 118.11 270)
+		(lib_id "Device:D_TVS")
+		(at 90.17 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5032,8 +4962,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "83649657-35ef-41a8-a9c8-7558a75278cb")
-		(property "Reference" "D6"
+		(uuid "7d334353-8d08-413b-997c-9faf817dd9b6")
+		(property "Reference" "D39"
 			(at 92.71 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5041,10 +4971,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "SMAJ5.0A"
+		(property "Value" "TPD1E10B06DYAR"
 			(at 92.71 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5052,11 +4982,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 85.09 118.11 0)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 90.17 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5066,8 +4996,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp1003-datasheet?assetguid=12E91F0B-9A70-47F1-8C30-51AA42E84DD5"
-			(at 90.17 116.84 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06-q1.pdf?ts=1792538837473"
+			(at 90.17 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5077,7 +5007,7 @@
 				)
 			)
 		)
-		(property "Description" "Transient Voltage Suppression Diodes - TVS 1 Ch 30kV 65pF SPA"
+		(property "Description" "ESD Protection Diodes / TVS Diodes 12-pF +/-5.5V +/-3 0 -kV ESD protection"
 			(at 90.17 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5089,15 +5019,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "f6212b7a-50b8-44cc-a616-567de036c44c")
+			(uuid "61233499-cd38-4ea7-8b5a-e21791fa46a7")
 		)
 		(pin "1"
-			(uuid "b3998c3b-7ff6-444b-bb67-3d0fa267a7f0")
+			(uuid "3e9d4b9d-870a-4f9e-a766-e0630e3d49eb")
 		)
 		(instances
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
-					(reference "D6")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -5184,8 +5114,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ5.0A")
-		(at 62.23 118.11 270)
+		(lib_id "Device:D_TVS")
+		(at 62.23 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5194,8 +5124,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "90595e13-4c0e-4df2-bc50-e4c996a1fb82")
-		(property "Reference" "D5"
+		(uuid "948a90b4-e787-4b79-b0ed-77ff52614a28")
+		(property "Reference" "D38"
 			(at 64.77 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,10 +5133,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "SMAJ5.0A"
+		(property "Value" "TPD1E10B06DYAR"
 			(at 64.77 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5214,11 +5144,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 57.15 118.11 0)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 62.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5228,8 +5158,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp1003-datasheet?assetguid=12E91F0B-9A70-47F1-8C30-51AA42E84DD5"
-			(at 62.23 116.84 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06-q1.pdf?ts=1792538837473"
+			(at 62.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5239,7 +5169,7 @@
 				)
 			)
 		)
-		(property "Description" "Transient Voltage Suppression Diodes - TVS 1 Ch 30kV 65pF SPA"
+		(property "Description" "ESD Protection Diodes / TVS Diodes 12-pF +/-5.5V +/-3 0 -kV ESD protection"
 			(at 62.23 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5251,97 +5181,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "cd9e792c-ccda-47b1-8761-4e9804ed395f")
+			(uuid "f33063c3-a6cd-4394-80fb-7b2941c58f12")
 		)
 		(pin "1"
-			(uuid "ad144c66-d12a-477c-a4b1-b03c7144fffb")
+			(uuid "c390e997-d22c-492e-9b3a-6347a36878c0")
 		)
 		(instances
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMAJ5.0A")
-		(at 62.23 100.33 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "97af6b5d-f900-48fe-952b-4742a5b96589")
-		(property "Reference" "D3"
-			(at 64.77 99.0599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ5.0A"
-			(at 64.77 101.5999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 57.15 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp1003-datasheet?assetguid=12E91F0B-9A70-47F1-8C30-51AA42E84DD5"
-			(at 62.23 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Transient Voltage Suppression Diodes - TVS 1 Ch 30kV 65pF SPA"
-			(at 62.23 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8e48ad2b-91d6-400c-aef5-2a26bcadcb46")
-		)
-		(pin "1"
-			(uuid "a2568895-6c22-4022-8f5e-6862626495a3")
-		)
-		(instances
-			(project "hil-test1"
-				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
-					(reference "D3")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -5421,6 +5269,88 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
 					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 90.17 135.89 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9cdb99d3-597e-4dee-95d4-5e71b73e6466")
+		(property "Reference" "D49"
+			(at 92.71 134.6199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TPD1E10B06DYAR"
+			(at 92.71 137.1599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 90.17 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06-q1.pdf?ts=1792538837473"
+			(at 90.17 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 12-pF +/-5.5V +/-3 0 -kV ESD protection"
+			(at 90.17 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "494a2abd-0e98-48b9-9300-68f43aa7a1f5")
+		)
+		(pin "1"
+			(uuid "1bfb6a02-1380-45be-98e9-7f0d886cf980")
+		)
+		(instances
+			(project "hil-test1"
+				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
+					(reference "D49")
 					(unit 1)
 				)
 			)
@@ -5578,6 +5508,88 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
 					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 62.23 135.89 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b421fd55-2a0a-40cf-9468-2ae38c245a64")
+		(property "Reference" "D48"
+			(at 64.77 134.6199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TPD1E10B06DYAR"
+			(at 64.77 137.1599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 62.23 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06-q1.pdf?ts=1792538837473"
+			(at 62.23 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 12-pF +/-5.5V +/-3 0 -kV ESD protection"
+			(at 62.23 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6cafed1f-b140-497f-b294-983ddd38802a")
+		)
+		(pin "1"
+			(uuid "5f664379-b83a-4fce-8c0d-0fe21994999b")
+		)
+		(instances
+			(project "hil-test1"
+				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
+					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -5899,8 +5911,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ5.0A")
-		(at 62.23 81.28 270)
+		(lib_id "Device:D_TVS")
+		(at 90.17 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5909,31 +5921,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c4bd1e6a-a821-420f-8243-616052ee4d66")
-		(property "Reference" "D1"
-			(at 64.77 80.0099 90)
+		(uuid "bf90f958-e278-47b8-a7a6-6b1984f3888c")
+		(property "Reference" "D35"
+			(at 92.71 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "SMAJ5.0A"
-			(at 64.77 82.5499 90)
+		(property "Value" "TPD1E10B06DYAR"
+			(at 92.71 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 57.15 81.28 0)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 90.17 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5943,8 +5955,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp1003-datasheet?assetguid=12E91F0B-9A70-47F1-8C30-51AA42E84DD5"
-			(at 62.23 80.01 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06-q1.pdf?ts=1792538837473"
+			(at 90.17 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5954,8 +5966,8 @@
 				)
 			)
 		)
-		(property "Description" "Transient Voltage Suppression Diodes - TVS 1 Ch 30kV 65pF SPA"
-			(at 62.23 81.28 0)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 12-pF +/-5.5V +/-3 0 -kV ESD protection"
+			(at 90.17 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5966,15 +5978,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "e6a730f8-2501-4a68-a9f2-143d8966e318")
+			(uuid "d7c430ad-1185-4430-a95e-8a109f351407")
 		)
 		(pin "1"
-			(uuid "60f7f073-88e4-4c7f-bf47-f9438ed449ed")
+			(uuid "1bb0aca9-3df3-44fa-8bdd-02e533e79479")
 		)
 		(instances
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
-					(reference "D1")
+					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -6484,8 +6496,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ5.0A")
-		(at 90.17 100.33 270)
+		(lib_id "Device:D_TVS")
+		(at 90.17 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6494,8 +6506,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ddf92552-d4ae-4295-a4e5-e588a812a524")
-		(property "Reference" "D4"
+		(uuid "db02ffd4-cce0-4e44-9b9b-74e78eb1b443")
+		(property "Reference" "D37"
 			(at 92.71 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6503,10 +6515,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "SMAJ5.0A"
+		(property "Value" "TPD1E10B06DYAR"
 			(at 92.71 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6514,11 +6526,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 85.09 100.33 0)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 90.17 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6528,8 +6540,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp1003-datasheet?assetguid=12E91F0B-9A70-47F1-8C30-51AA42E84DD5"
-			(at 90.17 99.06 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06-q1.pdf?ts=1792538837473"
+			(at 90.17 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6539,7 +6551,7 @@
 				)
 			)
 		)
-		(property "Description" "Transient Voltage Suppression Diodes - TVS 1 Ch 30kV 65pF SPA"
+		(property "Description" "ESD Protection Diodes / TVS Diodes 12-pF +/-5.5V +/-3 0 -kV ESD protection"
 			(at 90.17 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6551,15 +6563,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "e75afa17-ad66-48f8-8961-786b4655ae29")
+			(uuid "a4c23019-faed-4d7d-afbe-2867935cbf00")
 		)
 		(pin "1"
-			(uuid "83542bda-9493-492d-93fc-3e4cd3334415")
+			(uuid "5eec6a4c-0e4a-458d-8d4b-f0b963a3b18d")
 		)
 		(instances
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
-					(reference "D4")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -6638,6 +6650,88 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
 					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 62.23 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e43f68b1-97d0-4d80-b438-78efe948b56e")
+		(property "Reference" "D34"
+			(at 64.77 80.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TPD1E10B06DYAR"
+			(at 64.77 82.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 62.23 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06-q1.pdf?ts=1792538837473"
+			(at 62.23 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD Protection Diodes / TVS Diodes 12-pF +/-5.5V +/-3 0 -kV ESD protection"
+			(at 62.23 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3dd23442-e9b1-4733-884d-e143069722f7")
+		)
+		(pin "1"
+			(uuid "31803165-da4a-4e73-8815-2471f812fac0")
+		)
+		(instances
+			(project "hil-test1"
+				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
+					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -6795,88 +6889,6 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
 					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMAJ5.0A")
-		(at 62.23 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eabef3e3-6aad-4461-a012-7a41155cbe2c")
-		(property "Reference" "D7"
-			(at 64.77 134.6199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ5.0A"
-			(at 64.77 137.1599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 57.15 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp1003-datasheet?assetguid=12E91F0B-9A70-47F1-8C30-51AA42E84DD5"
-			(at 62.23 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Transient Voltage Suppression Diodes - TVS 1 Ch 30kV 65pF SPA"
-			(at 62.23 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0fdc5483-6303-4d22-a90e-571d1d0d039a")
-		)
-		(pin "1"
-			(uuid "bb1e2f0e-59c0-4e98-bd08-4c80a2753b0d")
-		)
-		(instances
-			(project "hil-test1"
-				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/9e3e001b-daaf-49b6-aeae-b76e90f2f458"
-					(reference "D7")
 					(unit 1)
 				)
 			)
