@@ -7,6 +7,16 @@
 	(lib_symbols)
 	(wire
 		(pts
+			(xy 191.77 35.56) (xy 200.66 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "128d5613-f013-4bc0-b7d8-81d3a8783b7c")
+	)
+	(wire
+		(pts
 			(xy 49.53 33.02) (xy 58.42 33.02)
 		)
 		(stroke
@@ -37,13 +47,13 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 33.02) (xy 200.66 33.02)
+			(xy 191.77 33.02) (xy 200.66 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5ff1a238-6079-4366-a266-e297aed81188")
+		(uuid "6fabaefe-59f0-468b-a03b-74bbfc78b9a1")
 	)
 	(wire
 		(pts
@@ -105,15 +115,25 @@
 		)
 		(uuid "727acd62-eaee-4fab-a2f5-0c7918d3e88b")
 	)
-	(label "+5V_UNFUSED"
-		(at 124.46 31.75 180)
+	(label "+5V_CAR"
+		(at 124.46 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "79144ccf-0410-458d-a1e7-6446140e7a89")
+	)
+	(label "+5V_CAR"
+		(at 191.77 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88c1d1b3-c296-44ec-ac74-814e0cd198fa")
 	)
 	(label "CANRX"
 		(at 49.53 33.02 0)
@@ -125,23 +145,23 @@
 		)
 		(uuid "92f10d1d-3929-4a3b-8a04-dbd2d8b78b55")
 	)
-	(label "+5V_UNFUSED"
-		(at 194.31 33.02 180)
+	(label "+5V_USB"
+		(at 191.77 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "b6b68041-62a9-4f8d-8a79-17e8528e64c1")
+		(uuid "b7c2c472-6740-4f54-9214-4ff5cf76061e")
 	)
-	(label "+5V_UNFUSED"
-		(at 49.53 30.48 180)
+	(label "+5V_USB"
+		(at 49.53 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "dc4a949a-e59f-46d1-9dbf-08a083f173d4")
 	)
@@ -183,7 +203,7 @@
 				(justify left top)
 			)
 		)
-		(pin "+5V_UNFUSED" bidirectional
+		(pin "+5V_USB" bidirectional
 			(at 58.42 30.48 180)
 			(uuid "7213f4f5-17a0-4cf0-b9e7-29acdde487d4")
 			(effects
@@ -284,7 +304,7 @@
 				(justify left)
 			)
 		)
-		(pin "+5V_UNFUSED" bidirectional
+		(pin "+5V_CAR" bidirectional
 			(at 132.08 31.75 180)
 			(uuid "f8210310-01c2-403e-a659-ae37ea81ef56")
 			(effects
@@ -345,9 +365,19 @@
 				(justify left top)
 			)
 		)
-		(pin "+5V_UNFUSED" bidirectional
+		(pin "+5V_CAR" bidirectional
+			(at 200.66 35.56 180)
+			(uuid "9fcc4f50-d389-4a76-bd83-9f59da79c4c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+5V_USB" bidirectional
 			(at 200.66 33.02 180)
-			(uuid "e4650370-3128-4ff5-b245-909f90e3bc92")
+			(uuid "b57b285e-bc95-44d6-badb-05f378cf1169")
 			(effects
 				(font
 					(size 1.27 1.27)
