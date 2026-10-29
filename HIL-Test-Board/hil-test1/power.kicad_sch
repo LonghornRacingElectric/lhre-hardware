@@ -7173,6 +7173,108 @@
 		)
 	)
 	(symbol
+		(lib_id "lhre_passives:L_6.8u")
+		(at 74.93 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b00c67f-be8c-4519-8dc4-d2f716ffe883")
+		(property "Reference" "L4"
+			(at 74.93 36.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.8u"
+			(at 74.93 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_Wuerth_WE-PD-Typ-7345"
+			(at 74.93 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 74.93 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C5542439"
+			(at 74.93 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "710-7447779006"
+			(at 74.93 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6e049eca-472b-4f0a-990e-ee8a79f9d541")
+		)
+		(pin "1"
+			(uuid "c765cd8f-8f4b-46f3-a5ef-4b9944b94d15")
+		)
+		(instances
+			(project "hil-test1"
+				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/b20b6e6e-6e0e-4363-8b3e-89a774f0adfd"
+					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "lhre_power:Fuse_500mA")
 		(at 139.954 149.352 90)
 		(unit 1)
@@ -9888,7 +9990,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 68.2752 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -9921,7 +10023,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C60133"
+		(property "JLCPCB #" "C100042"
 			(at 67.31 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -9991,7 +10093,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 73.152 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -10024,7 +10126,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C25750"
+		(property "JLCPCB #" "C114607"
 			(at 74.93 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10035,7 +10137,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "603-RC0402FR-07120KL"
+		(property "Mouser #" "603-RC0603FR-07120KL"
 			(at 74.93 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10342,108 +10444,6 @@
 			(project "hil-test1"
 				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/b20b6e6e-6e0e-4363-8b3e-89a774f0adfd"
 					(reference "R52")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_passives:L_6.8u")
-		(at 74.93 41.91 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aad1ce1d-989b-496b-a40a-7d5a194b213f")
-		(property "Reference" "L1"
-			(at 74.93 36.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "6.8u"
-			(at 74.93 39.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC404020S"
-			(at 74.93 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 74.93 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C843301"
-			(at 74.93 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "710-74405042068"
-			(at 74.93 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "02589252-8297-4730-9b0a-019262eb14b0")
-		)
-		(pin "1"
-			(uuid "49e8fcfd-d518-4da8-b21f-9c35b6fa6d7d")
-		)
-		(instances
-			(project "hil-test1"
-				(path "/7c8bb6b7-854a-4d4b-97fc-8a2e3566d715/b20b6e6e-6e0e-4363-8b3e-89a774f0adfd"
-					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -12859,7 +12859,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC404020S"
+		(property "Footprint" "Inductor_SMD:L_Wuerth_WE-PD-Typ-7345"
 			(at 69.85 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12892,7 +12892,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C843301"
+		(property "JLCPCB #" "C5542439"
 			(at 69.85 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12903,7 +12903,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "710-74405042068"
+		(property "Mouser #" "710-7447779006"
 			(at 69.85 111.76 0)
 			(hide yes)
 			(show_name no)
