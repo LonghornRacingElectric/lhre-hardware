@@ -1593,7 +1593,7 @@
 				(offset 0)
 				(hide yes)
 			)
-			(exclude_from_sim yes)
+			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
@@ -1630,7 +1630,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 0 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1641,7 +1641,7 @@
 				)
 			)
 			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 0 0)
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1679,7 +1679,7 @@
 						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1691,19 +1691,7 @@
 					(mid -1.2656 0)
 					(end -0.254 1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1715,19 +1703,7 @@
 					(mid 1.2656 0)
 					(end 0.254 -1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1739,7 +1715,7 @@
 						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1749,8 +1725,8 @@
 			)
 			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
+					(at -5.08 0 0)
+					(length 3.81)
 					(name "A"
 						(effects
 							(font
@@ -1767,8 +1743,186 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SolderJumper_2_Open_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
 					(name "B"
 						(effects
 							(font
@@ -2796,7 +2950,7 @@
 	)
 	(rectangle
 		(start 13.97 128.27)
-		(end 80.01 175.26)
+		(end 81.28 175.26)
 		(stroke
 			(width 0)
 			(type default)
@@ -2832,7 +2986,7 @@
 	)
 	(rectangle
 		(start 13.97 80.01)
-		(end 90.17 127)
+		(end 91.44 127)
 		(stroke
 			(width 0)
 			(type default)
@@ -2900,6 +3054,12 @@
 		(uuid "01375332-eb30-490c-9453-135ea66ede9c")
 	)
 	(junction
+		(at 49.53 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04111448-6a96-42f3-b051-81af0ccd8268")
+	)
+	(junction
 		(at 39.37 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2924,7 +3084,7 @@
 		(uuid "2d67bb11-aa5f-43ec-8aa2-39b094ee55dd")
 	)
 	(junction
-		(at 63.5 104.14)
+		(at 64.77 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "57aca424-7a4a-4ade-aa31-e632671e0e46")
@@ -2942,10 +3102,16 @@
 		(uuid "81e1e8b2-1982-472c-9284-4ce49936c6f8")
 	)
 	(junction
-		(at 74.93 104.14)
+		(at 76.2 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9be2d496-29c3-46eb-a901-b3fc7e93bed4")
+	)
+	(junction
+		(at 45.72 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae05a781-f15c-430d-913f-e7d15f8c7d95")
 	)
 	(junction
 		(at 39.37 166.37)
@@ -2954,32 +3120,10 @@
 		(uuid "c85e576b-5126-4736-96b2-76e75d5178f3")
 	)
 	(junction
-		(at 45.72 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd07be3c-5bd0-43ef-9b1e-fd38f104adc5")
-	)
-	(junction
 		(at 40.64 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f98f893f-aa32-417d-8095-17257b00306a")
-	)
-	(junction
-		(at 49.53 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ffa583ef-cf9f-40d8-97b9-f4dd57b80ad1")
-	)
-	(wire
-		(pts
-			(xy 62.23 156.21) (xy 59.69 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03cbfd21-67e5-4ab8-94cc-c2c28d75fb86")
 	)
 	(wire
 		(pts
@@ -3063,7 +3207,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 104.14) (xy 63.5 106.68)
+			(xy 64.77 104.14) (xy 64.77 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3073,13 +3217,13 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 156.21) (xy 52.07 156.21)
+			(xy 46.99 96.52) (xy 49.53 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "40a38d5e-f563-452e-bfd2-b68aa84501fc")
+		(uuid "2fa55174-ad45-414e-b92f-6e2573c5e61d")
 	)
 	(wire
 		(pts
@@ -3090,16 +3234,6 @@
 			(type default)
 		)
 		(uuid "42278a32-8314-4a0f-a9ab-594b629bc894")
-	)
-	(wire
-		(pts
-			(xy 46.99 96.52) (xy 52.07 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "433a629f-4451-4abd-b616-a1f5a576b3d4")
 	)
 	(wire
 		(pts
@@ -3123,7 +3257,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 104.14) (xy 77.47 104.14)
+			(xy 76.2 104.14) (xy 78.74 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3223,6 +3357,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 156.21) (xy 52.07 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7448ba3-8e7b-412a-8253-17bcd79a6eca")
+	)
+	(wire
+		(pts
 			(xy 45.72 38.1) (xy 45.72 36.83)
 		)
 		(stroke
@@ -3233,7 +3377,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 101.6) (xy 63.5 104.14)
+			(xy 64.77 101.6) (xy 64.77 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3280,6 +3424,16 @@
 			(type default)
 		)
 		(uuid "af31afb9-aaee-4b42-9cca-7e4ebe60d4cf")
+	)
+	(wire
+		(pts
+			(xy 62.23 156.21) (xy 63.5 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2df45ea-b67f-4dc8-ada1-91150d272aa4")
 	)
 	(wire
 		(pts
@@ -3333,7 +3487,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 104.14) (xy 74.93 105.41)
+			(xy 76.2 104.14) (xy 76.2 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3373,23 +3527,13 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 104.14) (xy 74.93 104.14)
+			(xy 64.77 104.14) (xy 76.2 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d7c01032-9d0b-4c6b-8368-0f281fd4ef4d")
-	)
-	(wire
-		(pts
-			(xy 59.69 96.52) (xy 63.5 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dceee806-5f2d-45a8-9b8b-38e2c1a7e46d")
 	)
 	(wire
 		(pts
@@ -3400,6 +3544,16 @@
 			(type default)
 		)
 		(uuid "de15bc09-f8e1-4d86-a6e7-4755b8e1c31e")
+	)
+	(wire
+		(pts
+			(xy 49.53 96.52) (xy 52.07 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e00eeda1-c1bb-4051-8b84-1aaffa06331d")
 	)
 	(wire
 		(pts
@@ -3451,6 +3605,16 @@
 		)
 		(uuid "f2c623ec-9774-49a5-af50-5a43fb42ab64")
 	)
+	(wire
+		(pts
+			(xy 62.23 96.52) (xy 64.77 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fea0763a-a7a8-49d7-93f0-5e6e981603d7")
+	)
 	(label "EStop_In"
 		(at 165.1 22.86 180)
 		(effects
@@ -3473,7 +3637,7 @@
 	)
 	(hierarchical_label "MCU_Proximity"
 		(shape input)
-		(at 62.23 156.21 0)
+		(at 63.5 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3550,7 +3714,7 @@
 	)
 	(hierarchical_label "MCU_CP"
 		(shape input)
-		(at 77.47 104.14 0)
+		(at 78.74 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3562,7 +3726,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 63.5 119.38 0)
+		(at 64.77 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3572,7 +3736,7 @@
 		(dnp no)
 		(uuid "061a56d2-957c-4a6b-a398-bb6f6bcf83ec")
 		(property "Reference" "#PWR070"
-			(at 63.5 125.73 0)
+			(at 64.77 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3583,7 +3747,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 123.444 0)
+			(at 64.77 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3593,7 +3757,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 119.38 0)
+			(at 64.77 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3604,7 +3768,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 119.38 0)
+			(at 64.77 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +3779,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 119.38 0)
+			(at 64.77 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3639,7 +3803,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 63.5 99.06 0)
+		(at 64.77 99.06 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3651,7 +3815,7 @@
 		(fields_autoplaced yes)
 		(uuid "0e0a0512-b9ff-4e77-be41-dde998bb8dda")
 		(property "Reference" "R38"
-			(at 65.278 97.7899 0)
+			(at 66.548 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3662,7 +3826,7 @@
 			)
 		)
 		(property "Value" "88.7k"
-			(at 65.278 100.3299 0)
+			(at 66.548 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3673,7 +3837,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3684,7 +3848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3695,7 +3859,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,7 +3870,7 @@
 			)
 		)
 		(property "Mouser #" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3717,7 +3881,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/KOA-Speer/RS73F1JRTTD8872F?qs=Jm2GQyTW%2FbjBYfnD42bqtw%3D%3D"
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3728,7 +3892,7 @@
 			)
 		)
 		(property "MFR" "KOA Speer"
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3739,7 +3903,7 @@
 			)
 		)
 		(property "Mfr. #" "RS73F1JRTTD8872F"
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3750,7 +3914,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3761,7 +3925,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3772,7 +3936,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3783,7 +3947,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3794,7 +3958,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3805,7 +3969,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3816,7 +3980,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3827,7 +3991,7 @@
 			)
 		)
 		(property "JLCPCB #" "C23258"
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3838,7 +4002,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3849,7 +4013,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3860,7 +4024,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3871,7 +4035,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3882,7 +4046,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3893,7 +4057,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3904,7 +4068,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3915,7 +4079,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3926,7 +4090,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3937,7 +4101,7 @@
 			)
 		)
 		(property "Antenna Connector" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3948,7 +4112,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3959,7 +4123,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3970,7 +4134,18 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 63.5 99.06 0)
+			(at 64.77 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3996,18 +4171,19 @@
 		)
 	)
 	(symbol
+		(lib_name "SolderJumper_2_Open_1")
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 55.88 156.21 0)
+		(at 57.15 156.21 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "131ae2f7-97f5-4c24-82a8-1c65feee0604")
 		(property "Reference" "JP7"
-			(at 55.88 153.162 0)
+			(at 57.15 153.162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4017,7 +4193,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 55.88 152.4 0)
+			(at 57.15 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4027,8 +4203,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
-			(at 55.88 156.21 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4039,7 +4215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4050,7 +4226,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4061,7 +4237,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4072,7 +4248,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4083,7 +4259,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4094,7 +4270,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4105,7 +4281,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4116,7 +4292,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4127,7 +4303,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4138,7 +4314,7 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4149,7 +4325,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4160,7 +4336,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4171,7 +4347,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4182,7 +4358,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4193,7 +4369,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4204,7 +4380,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4215,7 +4391,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4226,7 +4402,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4237,7 +4413,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4248,7 +4424,7 @@
 			)
 		)
 		(property "Antenna Connector" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4259,7 +4435,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4270,7 +4446,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4281,7 +4457,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 55.88 156.21 0)
+			(at 57.15 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4339,7 +4515,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 51.562 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -4447,6 +4623,17 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 46.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
 			(at 46.99 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4631,7 +4818,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 63.5 115.57 0)
+		(at 64.77 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4641,7 +4828,7 @@
 		(dnp no)
 		(uuid "3c5e97ed-d23f-4179-bb88-64d73e666908")
 		(property "Reference" "R41"
-			(at 65.278 114.3 0)
+			(at 66.548 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4652,7 +4839,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 65.278 116.84 0)
+			(at 66.548 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4663,7 +4850,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 61.722 115.57 90)
+			(at 62.992 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +4861,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4685,7 +4872,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,7 +4883,7 @@
 			)
 		)
 		(property "Mouser #" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4707,7 +4894,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Royalohm/0603WAD1002T5E?qs=sGAEpiMZZMtlubZbdhIBIDH%2FP7BvsepREU%252B4loQxVwk%3D"
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4718,7 +4905,7 @@
 			)
 		)
 		(property "MFR. #" "0603WAD1002T5E"
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4729,7 +4916,7 @@
 			)
 		)
 		(property "MFR." "Royalohm"
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4740,7 +4927,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4751,7 +4938,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4762,7 +4949,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4773,7 +4960,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4784,7 +4971,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4795,7 +4982,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4806,7 +4993,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4817,7 +5004,7 @@
 			)
 		)
 		(property "JLCPCB #" "C25804"
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4828,7 +5015,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4839,7 +5026,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4850,7 +5037,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4861,7 +5048,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4872,7 +5059,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4883,7 +5070,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4894,7 +5081,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4905,7 +5092,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4916,7 +5103,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4927,7 +5114,7 @@
 			)
 		)
 		(property "Antenna Connector" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4938,7 +5125,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4949,7 +5136,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4960,7 +5147,18 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 63.5 115.57 0)
+			(at 64.77 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 64.77 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5045,6 +5243,17 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 96.52 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
 			(at 96.52 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5413,6 +5622,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 45.72 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ff97bc47-0f02-4720-8d94-653a5f7ddb86")
 		)
@@ -5461,7 +5681,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 88.392 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -5586,6 +5806,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "diode/THT"
+			(at 95.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3faaff1c-a47e-4d57-984a-1ee6ab10e569")
 		)
@@ -5633,7 +5864,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 34.29 56.388 90)
 			(hide yes)
 			(show_name no)
@@ -5921,6 +6152,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 43.18 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7821398d-0f96-40c5-9533-c2bde462fa2e")
 		)
@@ -5938,17 +6180,17 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 55.88 96.52 0)
+		(at 57.15 96.52 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "751a677d-2479-4011-9294-b8a3b91983a0")
 		(property "Reference" "JP6"
-			(at 55.88 93.472 0)
+			(at 57.15 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5958,7 +6200,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 55.88 92.71 0)
+			(at 57.15 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5968,8 +6210,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
-			(at 55.88 96.52 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5980,7 +6222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5991,7 +6233,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6002,7 +6244,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6013,7 +6255,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6024,7 +6266,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6035,7 +6277,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6046,7 +6288,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6057,7 +6299,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6068,7 +6310,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6079,7 +6321,7 @@
 			)
 		)
 		(property "JLCPCB #" "N/A"
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6090,7 +6332,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6101,7 +6343,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6112,7 +6354,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6123,7 +6365,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6134,7 +6376,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6145,7 +6387,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6156,7 +6398,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6167,7 +6409,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6178,7 +6420,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6189,7 +6431,7 @@
 			)
 		)
 		(property "Antenna Connector" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6200,7 +6442,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6211,7 +6453,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6222,7 +6464,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 55.88 96.52 0)
+			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6356,7 +6598,7 @@
 				)
 			)
 		)
-		(property "Footprint" "0_LHRE_Footprints:CD214AR12000R"
+		(property "Footprint" "Diode_SMD:Vishay_SMPA"
 			(at 36.83 2.87 0)
 			(hide yes)
 			(show_name no)
@@ -6693,7 +6935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 167.132 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -6773,7 +7015,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 83.82 56.388 90)
 			(hide yes)
 			(show_name no)
@@ -7061,6 +7303,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 35.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "166871ea-6612-4064-a943-c9fa4129a90a")
 		)
@@ -7109,7 +7362,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 101.092 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -7234,6 +7487,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "diode/THT"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6e382b30-4bb2-439e-b382-0af082ea83f6")
 		)
@@ -7251,7 +7515,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 74.93 109.22 0)
+		(at 76.2 109.22 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7262,7 +7526,7 @@
 		(dnp no)
 		(uuid "cb94b0ee-e08e-4578-83ae-fa1fe42a0107")
 		(property "Reference" "C26"
-			(at 82.042 107.95 0)
+			(at 83.312 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7273,7 +7537,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 82.55 110.49 0)
+			(at 83.82 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7284,7 +7548,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 75.8952 105.41 0)
+			(at 77.1652 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7295,7 +7559,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/2/281/1/GCJ188C70J475KE02_01A-3140129.pdf"
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7306,7 +7570,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7317,7 +7581,7 @@
 			)
 		)
 		(property "Mouser #" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7328,7 +7592,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Murata-Electronics/GCJ188C70J475KE02D?qs=QzBtWTOodeVfJR8CElrI4A%3D%3D"
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7339,7 +7603,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7350,7 +7614,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7361,7 +7625,7 @@
 			)
 		)
 		(property "JLCPCB #" "C513768"
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7372,7 +7636,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7383,7 +7647,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +7658,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7405,7 +7669,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7416,7 +7680,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7427,7 +7691,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7438,7 +7702,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7449,7 +7713,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7460,7 +7724,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7471,7 +7735,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7482,7 +7746,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7493,7 +7757,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7504,7 +7768,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7515,7 +7779,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7526,7 +7790,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7537,7 +7801,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7548,7 +7812,7 @@
 			)
 		)
 		(property "Antenna Connector" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7559,7 +7823,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7570,7 +7834,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7581,7 +7845,18 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 74.93 109.22 0)
+			(at 76.2 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7946,6 +8221,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 45.72 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "602cfc18-4328-4760-915c-0a1ad39b6442")
 		)
@@ -8071,7 +8357,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 43.942 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -8153,7 +8439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
 			(at 58.42 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8476,6 +8762,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 49.53 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a19df4e5-2399-4af8-9702-d355e44dae11")
 		)
@@ -8650,7 +8947,7 @@
 	(symbol
 		(lib_name "GND_1")
 		(lib_id "power:GND")
-		(at 74.93 113.03 0)
+		(at 76.2 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8660,7 +8957,7 @@
 		(dnp no)
 		(uuid "e3db060b-ed88-4fe8-a4e3-bf5ab266edae")
 		(property "Reference" "#PWR069"
-			(at 74.93 119.38 0)
+			(at 76.2 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8671,7 +8968,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 117.094 0)
+			(at 76.2 117.094 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8681,7 +8978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 113.03 0)
+			(at 76.2 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8692,7 +8989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 113.03 0)
+			(at 76.2 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8703,7 +9000,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 74.93 113.03 0)
+			(at 76.2 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8759,7 +9056,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
 			(at 170.18 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -8841,7 +9138,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
 			(at 107.95 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8891,7 +9188,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 63.5 109.22 0)
+		(at 64.77 109.22 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8903,7 +9200,7 @@
 		(fields_autoplaced yes)
 		(uuid "e99f5dad-1f05-4fa1-890e-60139be7ba90")
 		(property "Reference" "R40"
-			(at 65.278 107.9499 0)
+			(at 66.548 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8914,7 +9211,7 @@
 			)
 		)
 		(property "Value" "22.1k"
-			(at 65.278 110.4899 0)
+			(at 66.548 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8925,7 +9222,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8936,7 +9233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8947,7 +9244,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8958,7 +9255,7 @@
 			)
 		)
 		(property "Mouser #" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8969,7 +9266,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Kamaya/RMC1-16K2212FTP?qs=GedFDFLaBXEGOeuk9aVlng%3D%3D"
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8980,7 +9277,7 @@
 			)
 		)
 		(property "Mfr." "Kamaya"
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8991,7 +9288,7 @@
 			)
 		)
 		(property "Mfr. #" "RMC1/16K2212FTP"
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9002,7 +9299,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9013,7 +9310,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9024,7 +9321,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9035,7 +9332,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9046,7 +9343,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9057,7 +9354,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9068,7 +9365,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9079,7 +9376,7 @@
 			)
 		)
 		(property "JLCPCB #" "C25961"
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9090,7 +9387,7 @@
 			)
 		)
 		(property "JLCPCB Link" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9101,7 +9398,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9112,7 +9409,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9123,7 +9420,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9134,7 +9431,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9145,7 +9442,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9156,7 +9453,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9167,7 +9464,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9178,7 +9475,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9189,7 +9486,7 @@
 			)
 		)
 		(property "Antenna Connector" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9200,7 +9497,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9211,7 +9508,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9222,7 +9519,18 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 63.5 109.22 0)
+			(at 64.77 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 64.77 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9280,7 +9588,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 93.472 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -9439,7 +9747,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 38.862 62.23 90)
 			(hide yes)
 			(show_name no)

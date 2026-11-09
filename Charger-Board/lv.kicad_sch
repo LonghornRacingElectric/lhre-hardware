@@ -1099,6 +1099,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:SS34"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SS34"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMA"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "40V 3A Schottky Diode, SMA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SMA*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SS34_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SS34_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "LM3478MA:LM3478MA_NOPB"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3888,12 +4054,6 @@
 		(uuid "3bdeed0a-e583-427c-a071-46f5c4224c7d")
 	)
 	(junction
-		(at 87.63 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3fb9dd3e-01e8-4b1e-a5af-3bb552428374")
-	)
-	(junction
 		(at 35.56 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4103,16 +4263,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 62.23) (xy 87.63 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "206197e6-db28-4f83-b361-a919e8a6edcb")
-	)
-	(wire
-		(pts
 			(xy 115.57 62.23) (xy 115.57 48.26)
 		)
 		(stroke
@@ -4160,16 +4310,6 @@
 			(type default)
 		)
 		(uuid "2e1c1fea-7343-4a06-acd5-63da1ce18d2f")
-	)
-	(wire
-		(pts
-			(xy 87.63 72.39) (xy 87.63 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f4e3757-1377-4626-b98b-bc20f32ef07c")
 	)
 	(wire
 		(pts
@@ -5016,7 +5156,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 36.83 57.658 90)
 			(hide yes)
 			(show_name no)
@@ -5039,6 +5179,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 36.83 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 36.83 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5098,7 +5249,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 18.542 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -5121,6 +5272,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 20.32 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 20.32 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5178,7 +5340,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X175-8N"
+		(property "Footprint" "lhre_ics:SOIC127P600X175-8N"
 			(at 168.91 167.31 0)
 			(hide yes)
 			(show_name no)
@@ -5307,6 +5469,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:SS34")
+		(at 156.21 135.89 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0dca48a1-d999-464b-8c9b-b0c42e54d3fa")
+		(property "Reference" "D13"
+			(at 156.5275 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS34"
+			(at 156.5275 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 156.21 131.445 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+			(at 156.21 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V 3A Schottky Diode, SMA"
+			(at 156.21 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "09e8d0bd-9847-445f-8929-eeb057cbe8f7")
+		)
+		(pin "1"
+			(uuid "165f4169-eb80-491c-94b5-b4f8e0f1698c")
+		)
+		(instances
+			(project "Charger-Board"
+				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/ed2ed506-059d-45a3-90e3-2970e464305b"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized_US")
 		(at 124.46 33.02 0)
 		(unit 1)
@@ -5339,7 +5581,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
 			(at 124.46 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -5350,7 +5592,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "Nichicon GYF1V221MCQ1GS"
 			(at 124.46 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -5372,6 +5614,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 124.46 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "04ba9255-b631-4781-a469-27260ebd8c2e")
 		)
@@ -5382,83 +5635,6 @@
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/ed2ed506-059d-45a3-90e3-2970e464305b"
 					(reference "C_in2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 87.63 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "16d81c95-c85d-467e-83c4-0309010beb87")
-		(property "Reference" "#PWR050"
-			(at 87.63 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 87.63 77.978 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 87.63 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "53813d55-8201-4c28-a644-5c8f912acae8")
-		)
-		(instances
-			(project "Charger-Board"
-				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/ed2ed506-059d-45a3-90e3-2970e464305b"
-					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -5734,86 +5910,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 156.21 135.89 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "34095137-8bc4-4975-bee5-706c3562d207")
-		(property "Reference" "D13"
-			(at 156.5275 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS34"
-			(at 156.5275 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 156.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode"
-			(at 156.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "12bd33bb-6303-4bc0-a2aa-3ccfd31aebfc")
-		)
-		(pin "1"
-			(uuid "bcd98212-38ad-4995-a3ca-ea5f53c5ffe0")
-		)
-		(instances
-			(project "Charger-Board"
-				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/ed2ed506-059d-45a3-90e3-2970e464305b"
-					(reference "D13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "lhre_passives:C_4.7u")
 		(at 35.56 153.67 0)
 		(mirror y)
@@ -5892,6 +5988,17 @@
 			)
 		)
 		(property "Mouser #" "187-CL31A475KBHNNNE"
+			(at 35.56 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 35.56 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -5996,6 +6103,17 @@
 			)
 		)
 		(property "Mouser #" "81-GRM188R61H225KE1D"
+			(at 35.56 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 35.56 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6367,7 +6485,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
 			(at 123.19 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6378,7 +6496,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "Nichicon GYF1V221MCQ1GS"
 			(at 123.19 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6390,6 +6508,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, US symbol"
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 123.19 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6527,7 +6656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRP1770TA_16.9x16.9mm"
 			(at 96.52 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6606,7 +6735,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 77.47 51.308 90)
 			(hide yes)
 			(show_name no)
@@ -6629,6 +6758,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 77.47 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 77.47 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6763,7 +6903,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_Converter:Balun_Johanson_0900PC15J0013"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 36.83 48.5648 0)
 			(hide yes)
 			(show_name no)
@@ -6786,6 +6926,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 33.02 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/no_lead"
 			(at 33.02 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6844,7 +6995,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Converter:Balun_Johanson_0900PC15J0013"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 112.7252 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6867,6 +7018,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 111.76 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/no_lead"
 			(at 111.76 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -6924,7 +7086,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 144.78 30.988 90)
 			(hide yes)
 			(show_name no)
@@ -7050,6 +7212,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:SS34")
+		(at 104.14 115.57 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74bac9aa-7377-4a0c-aa80-085d4cf07fd3")
+		(property "Reference" "D12"
+			(at 104.4575 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS34"
+			(at 104.4575 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 104.14 111.125 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+			(at 104.14 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V 3A Schottky Diode, SMA"
+			(at 104.14 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "63e8dc03-d59b-46a4-b9df-80cf3011fea3")
+		)
+		(pin "1"
+			(uuid "40971f85-e14e-4275-aa12-cad483ea79d3")
+		)
+		(instances
+			(project "Charger-Board"
+				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/ed2ed506-059d-45a3-90e3-2970e464305b"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "lhre_ics:LMR51430")
 		(at 54.61 118.11 0)
 		(unit 1)
@@ -7128,6 +7370,17 @@
 			)
 		)
 		(property "Mouser #" "595-LMR51430XDDCR"
+			(at 54.61 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
 			(at 54.61 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7573,6 +7826,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 87.63 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8395f716-03de-43e2-9fa7-00e8e61aba5d")
 		)
@@ -7619,7 +7883,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 156.21 104.648 90)
 			(hide yes)
 			(show_name no)
@@ -7701,7 +7965,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 94.742 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -7724,6 +7988,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 96.52 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 96.52 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7993,6 +8268,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 95.25 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "819aa4bd-d66b-4373-963d-cf50ddbe3d21")
 		)
@@ -8086,6 +8372,17 @@
 			)
 		)
 		(property "Mouser #" "303-0603WAF1372T5E"
+			(at 87.63 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 87.63 127 0)
 			(hide yes)
 			(show_name no)
@@ -8198,6 +8495,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 72.39 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e8e84a0a-66e4-4ae7-b082-fe731ced3e94")
 		)
@@ -8292,6 +8600,17 @@
 			)
 		)
 		(property "Mouser #" "187-CL31A475KBHNNNE"
+			(at 77.47 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 77.47 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8427,7 +8746,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 99.06 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -8450,6 +8769,17 @@
 			)
 		)
 		(property "Description" "N-MOSFET transistor, gate/drain/source"
+			(at 93.98 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
 			(at 93.98 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -8512,7 +8842,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm"
 			(at 162.56 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8636,6 +8966,17 @@
 			)
 		)
 		(property "Mouser #" "81-GRM188R61A226ME5D"
+			(at 105.41 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 105.41 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8902,6 +9243,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "inductor/SMD"
+			(at 82.55 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2d4a3bae-9318-4320-ab17-e957945b995e")
 		)
@@ -8951,7 +9303,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 113.792 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -8974,6 +9326,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 115.57 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 115.57 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9108,7 +9471,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 156.21 116.078 90)
 			(hide yes)
 			(show_name no)
@@ -9268,7 +9631,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm"
 			(at 162.56 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9480,87 +9843,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 87.63 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f415522a-850d-4df0-8397-3048e7ad7f37")
-		(property "Reference" "C19"
-			(at 80.264 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 80.264 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RF_Converter:Balun_Johanson_0900PC15J0013"
-			(at 88.5952 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 87.63 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "08fc2a04-f682-4734-8e7d-871890c59c61")
-		)
-		(pin "1"
-			(uuid "f0985c95-d679-41d7-b49c-8e52e5c792b9")
-		)
-		(instances
-			(project "Charger-Board"
-				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/ed2ed506-059d-45a3-90e3-2970e464305b"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 74.93 64.77 0)
 		(unit 1)
@@ -9671,7 +9953,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
 			(at 135.89 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9682,7 +9964,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "Nichicon GYF1V221MCQ1GS"
 			(at 135.89 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9694,6 +9976,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, US symbol"
+			(at 135.89 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 135.89 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9791,86 +10084,6 @@
 			(project "Charger-Board"
 				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/ed2ed506-059d-45a3-90e3-2970e464305b"
 					(reference "#PWR041")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 104.14 115.57 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fbc81ce7-1b13-49c7-830c-a71261f2bc2a")
-		(property "Reference" "D12"
-			(at 104.4575 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS34"
-			(at 104.4575 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode"
-			(at 104.14 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8d566819-132f-4f4a-b1e7-40a8b9a16e94")
-		)
-		(pin "1"
-			(uuid "9edd0f1a-7232-424b-98c0-488d241af1bb")
-		)
-		(instances
-			(project "Charger-Board"
-				(path "/ff92cfa5-1657-4750-a414-6221c9dc09e6/ed2ed506-059d-45a3-90e3-2970e464305b"
-					(reference "D12")
 					(unit 1)
 				)
 			)
