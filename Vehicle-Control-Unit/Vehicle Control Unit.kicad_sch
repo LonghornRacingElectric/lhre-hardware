@@ -961,16 +961,6 @@
 		)
 		(uuid "74b09de5-fd9b-4a2a-9a4b-cbcd4413087d")
 	)
-	(label "combined_condition_mcu"
-		(at 35.56 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "74f3e353-b72d-4622-96fc-be0dd6a3dd6c")
-	)
 	(label "BMS_LED_In"
 		(at 34.29 185.42 180)
 		(effects
@@ -1161,6 +1151,16 @@
 		)
 		(uuid "9f640f5f-0ecf-4cdb-bd7f-b053892682d4")
 	)
+	(label "any_fault_mcu"
+		(at 203.2 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f984def-12da-4ea9-8c20-e38c6380182b")
+	)
 	(label "B1_Overvoltage"
 		(at 203.2 102.87 180)
 		(effects
@@ -1321,16 +1321,6 @@
 		)
 		(uuid "c68cb913-46e1-4d48-93be-5b2dcd47d53e")
 	)
-	(label "combined_condition_mcu"
-		(at 203.2 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c6fb3d82-3c5a-4344-914f-ccc7d8d51362")
-	)
 	(label "motor_disconnect_raw"
 		(at 34.29 156.21 180)
 		(effects
@@ -1470,6 +1460,16 @@
 			(justify right bottom)
 		)
 		(uuid "f063c141-cf65-4a1f-838a-f0da5b68ad55")
+	)
+	(label "any_fault_mcu"
+		(at 34.925 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f24193cf-16d1-4220-94fc-d4dc63c7d277")
 	)
 	(label "Amp_Shutdown_SW"
 		(at 173.99 69.85 0)
@@ -2766,7 +2766,7 @@
 				(justify right)
 			)
 		)
-		(pin "B1_Overvoltage" output
+		(pin "B1_Overvoltage" input
 			(at 203.2 102.87 180)
 			(uuid "488ecd24-19bd-4a9c-9c89-80058a54583d")
 			(effects
@@ -2786,7 +2786,7 @@
 				(justify left)
 			)
 		)
-		(pin "B1_Disconnect" output
+		(pin "B1_Disconnect" input
 			(at 203.2 106.68 180)
 			(uuid "1327c360-4f9b-4614-967f-e61c82361495")
 			(effects
@@ -2796,7 +2796,7 @@
 				(justify left)
 			)
 		)
-		(pin "B2_Disconnect" output
+		(pin "B2_Disconnect" input
 			(at 203.2 110.49 180)
 			(uuid "16b25517-e47d-4d62-ac8d-ce0374210ffa")
 			(effects
@@ -2806,19 +2806,9 @@
 				(justify left)
 			)
 		)
-		(pin "B2_Overvoltage" output
+		(pin "B2_Overvoltage" input
 			(at 203.2 114.3 180)
 			(uuid "36af0b95-8ab9-4cab-ba5b-ec7af33fcd6c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "combined_condition_mcu" output
-			(at 203.2 121.92 180)
-			(uuid "001a9c30-919a-4497-be90-3bd0223095d6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2924,6 +2914,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "any_fault_mcu" output
+			(at 203.2 121.92 180)
+			(uuid "3ce52f04-3bc5-4c56-8286-79d308d3b09f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
