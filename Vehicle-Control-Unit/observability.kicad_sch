@@ -1210,7 +1210,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 19.05) (xy 68.58 22.86)
+			(xy 78.74 19.05) (xy 78.74 22.86)
 		)
 		(stroke
 			(width 0)
@@ -1230,23 +1230,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 19.05) (xy 91.44 22.86)
+			(xy 100.965 18.415) (xy 100.965 22.225)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6b11f715-69b7-444e-93b6-11eace4e7b83")
-	)
-	(wire
-		(pts
-			(xy 110.49 19.05) (xy 110.49 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "713c1374-6ae3-4079-b28b-57a65218bdf4")
 	)
 	(wire
 		(pts
@@ -1270,7 +1260,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 19.05) (xy 49.53 22.86)
+			(xy 53.34 19.05) (xy 53.34 22.86)
 		)
 		(stroke
 			(width 0)
@@ -1422,7 +1412,7 @@
 	)
 	(hierarchical_label "Hard_braking"
 		(shape input)
-		(at 49.53 19.05 180)
+		(at 53.34 19.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1452,17 +1442,6 @@
 			(justify right)
 		)
 		(uuid "6bd17779-4629-4801-89da-db1cb0ee09f0")
-	)
-	(hierarchical_label "fault_confirmed"
-		(shape input)
-		(at 110.49 19.05 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6bf9205e-e0a4-4874-8776-58acaa57daa4")
 	)
 	(hierarchical_label "Hard_braking_mcu"
 		(shape output)
@@ -1499,7 +1478,7 @@
 	)
 	(hierarchical_label "any_fault"
 		(shape input)
-		(at 91.44 19.05 180)
+		(at 100.965 18.415 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1543,7 +1522,7 @@
 	)
 	(hierarchical_label "motor_power"
 		(shape input)
-		(at 68.58 19.05 180)
+		(at 78.74 19.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1554,7 +1533,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 38.1 0)
+		(at 53.34 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1565,7 +1544,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b578c0b-2c3b-4bf5-b162-e02dfdfbe46e")
 		(property "Reference" "#PWR0133"
-			(at 49.53 44.45 0)
+			(at 53.34 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1576,7 +1555,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 43.18 0)
+			(at 53.34 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1586,7 +1565,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 38.1 0)
+			(at 53.34 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1597,7 +1576,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 38.1 0)
+			(at 53.34 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1608,7 +1587,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 38.1 0)
+			(at 53.34 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1710,7 +1689,7 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:LED_Red")
-		(at 68.58 34.29 90)
+		(at 78.74 34.29 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1721,7 +1700,7 @@
 		(fields_autoplaced yes)
 		(uuid "1879bff8-57c8-4deb-9380-122d24ce6fe9")
 		(property "Reference" "D51"
-			(at 72.39 34.6074 90)
+			(at 82.55 34.6074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1732,7 +1711,7 @@
 			)
 		)
 		(property "Value" "Red"
-			(at 72.39 37.1474 90)
+			(at 82.55 37.1474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1743,7 +1722,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
-			(at 68.58 34.29 0)
+			(at 78.74 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1754,7 +1733,7 @@
 			)
 		)
 		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/opto/led/chip_mono/csl1901uw1-e.pdf"
-			(at 68.58 34.29 0)
+			(at 78.74 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1765,7 +1744,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 68.58 34.29 0)
+			(at 78.74 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1776,7 +1755,7 @@
 			)
 		)
 		(property "JLCPCB #" "C2286"
-			(at 68.58 34.29 0)
+			(at 78.74 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1787,7 +1766,7 @@
 			)
 		)
 		(property "Mouser #" "755-CSL1901UW1"
-			(at 68.58 34.29 0)
+			(at 78.74 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1984,7 +1963,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 91.44 26.67 180)
+		(at 100.965 26.035 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1994,7 +1973,7 @@
 		(dnp no)
 		(uuid "23429ae7-84a5-4544-8c69-cb155435972c")
 		(property "Reference" "R79"
-			(at 89.154 29.464 90)
+			(at 98.679 28.829 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2004,7 +1983,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 89.154 24.638 90)
+			(at 98.679 24.003 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2014,7 +1993,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 93.218 26.67 90)
+			(at 102.743 26.035 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2025,7 +2004,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 26.67 0)
+			(at 100.965 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2036,7 +2015,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 91.44 26.67 0)
+			(at 100.965 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2047,7 +2026,7 @@
 			)
 		)
 		(property "Mouser #" "71-CRCW0603-5.1K-E3"
-			(at 91.44 26.67 0)
+			(at 100.965 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2058,7 +2037,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Vishay-Dale/CRCW06035K10FKEA?qs=pfqtYUWm1IVbeSxo5oKU9A%3D%3D"
-			(at 91.44 26.67 0)
+			(at 100.965 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2069,7 +2048,7 @@
 			)
 		)
 		(property "JLCPCB #" "C23186"
-			(at 91.44 26.67 0)
+			(at 100.965 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2080,7 +2059,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 91.44 26.67 90)
+			(at 100.965 26.035 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2091,7 +2070,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 91.44 26.67 90)
+			(at 100.965 26.035 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2102,7 +2081,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 91.44 26.67 90)
+			(at 100.965 26.035 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2113,7 +2092,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 91.44 26.67 90)
+			(at 100.965 26.035 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2124,7 +2103,7 @@
 			)
 		)
 		(property "Purchase-URL" ""
-			(at 91.44 26.67 90)
+			(at 100.965 26.035 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2135,7 +2114,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 91.44 26.67 90)
+			(at 100.965 26.035 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2676,7 +2655,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 38.1 0)
+		(at 100.965 37.465 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2687,7 +2666,7 @@
 		(fields_autoplaced yes)
 		(uuid "54194bb1-d6f0-442a-afa1-526282a1f0dd")
 		(property "Reference" "#PWR0135"
-			(at 91.44 44.45 0)
+			(at 100.965 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2698,7 +2677,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 43.18 0)
+			(at 100.965 42.545 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2708,7 +2687,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 38.1 0)
+			(at 100.965 37.465 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2719,7 +2698,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 38.1 0)
+			(at 100.965 37.465 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2730,7 +2709,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 38.1 0)
+			(at 100.965 37.465 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2754,7 +2733,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 49.53 26.67 180)
+		(at 53.34 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2764,7 +2743,7 @@
 		(dnp no)
 		(uuid "693c7727-c94c-4a92-a3b0-55ad27630a99")
 		(property "Reference" "R77"
-			(at 47.244 29.464 90)
+			(at 51.054 29.464 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2774,7 +2753,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 47.244 24.638 90)
+			(at 51.054 24.638 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2784,7 +2763,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 51.308 26.67 90)
+			(at 55.118 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2795,7 +2774,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 26.67 0)
+			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2806,7 +2785,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 49.53 26.67 0)
+			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2817,7 +2796,7 @@
 			)
 		)
 		(property "Mouser #" "71-CRCW0603-5.1K-E3"
-			(at 49.53 26.67 0)
+			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2828,7 +2807,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Vishay-Dale/CRCW06035K10FKEA?qs=pfqtYUWm1IVbeSxo5oKU9A%3D%3D"
-			(at 49.53 26.67 0)
+			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2839,7 +2818,7 @@
 			)
 		)
 		(property "JLCPCB #" "C23186"
-			(at 49.53 26.67 0)
+			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2850,7 +2829,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 49.53 26.67 90)
+			(at 53.34 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2861,7 +2840,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 49.53 26.67 90)
+			(at 53.34 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2872,7 +2851,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 49.53 26.67 90)
+			(at 53.34 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2883,7 +2862,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 49.53 26.67 90)
+			(at 53.34 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2894,7 +2873,7 @@
 			)
 		)
 		(property "Purchase-URL" ""
-			(at 49.53 26.67 90)
+			(at 53.34 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2905,7 +2884,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 49.53 26.67 90)
+			(at 53.34 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3088,7 +3067,7 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:LED_Red")
-		(at 49.53 34.29 90)
+		(at 53.34 34.29 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3099,7 +3078,7 @@
 		(fields_autoplaced yes)
 		(uuid "882b7daa-2fda-4d41-a392-81873af3037e")
 		(property "Reference" "D50"
-			(at 53.34 34.6074 90)
+			(at 57.15 34.6074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3110,7 +3089,7 @@
 			)
 		)
 		(property "Value" "Red"
-			(at 53.34 37.1474 90)
+			(at 57.15 37.1474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3121,7 +3100,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
-			(at 49.53 34.29 0)
+			(at 53.34 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3132,7 +3111,7 @@
 			)
 		)
 		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/opto/led/chip_mono/csl1901uw1-e.pdf"
-			(at 49.53 34.29 0)
+			(at 53.34 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3143,7 +3122,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 49.53 34.29 0)
+			(at 53.34 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3154,7 +3133,7 @@
 			)
 		)
 		(property "JLCPCB #" "C2286"
-			(at 49.53 34.29 0)
+			(at 53.34 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3165,7 +3144,7 @@
 			)
 		)
 		(property "Mouser #" "755-CSL1901UW1"
-			(at 49.53 34.29 0)
+			(at 53.34 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3192,7 +3171,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 68.58 38.1 0)
+		(at 78.74 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3203,7 +3182,7 @@
 		(fields_autoplaced yes)
 		(uuid "90a5b720-7a05-4767-93a0-2cc210be5ace")
 		(property "Reference" "#PWR0134"
-			(at 68.58 44.45 0)
+			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3214,7 +3193,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.58 43.18 0)
+			(at 78.74 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3224,7 +3203,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 38.1 0)
+			(at 78.74 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3235,7 +3214,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 38.1 0)
+			(at 78.74 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3246,7 +3225,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 38.1 0)
+			(at 78.74 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3270,185 +3249,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 110.49 26.67 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "92927534-f47b-4ea3-9f27-9e9eb4bcb3e5")
-		(property "Reference" "R80"
-			(at 108.204 29.464 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 108.204 24.638 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 112.268 26.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 110.49 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "71-CRCW0603-5.1K-E3"
-			(at 110.49 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Vishay-Dale/CRCW06035K10FKEA?qs=pfqtYUWm1IVbeSxo5oKU9A%3D%3D"
-			(at 110.49 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C23186"
-			(at 110.49 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 110.49 26.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 110.49 26.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 110.49 26.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 110.49 26.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 110.49 26.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 110.49 26.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e7fe63e9-70b2-449e-bc73-127ca5f0e56d")
-		)
-		(pin "2"
-			(uuid "2a5b182f-5083-413a-a374-39e663f15765")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/5d1949ed-9f61-4ff7-8d93-7770003b7616/8fae5db1-2ebb-4728-b026-0f17a7615dbc"
-					(reference "R80")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 68.58 26.67 180)
+		(at 78.74 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3458,7 +3259,7 @@
 		(dnp no)
 		(uuid "97c069f7-cce0-46f2-b109-9088ceaa222f")
 		(property "Reference" "R78"
-			(at 66.294 29.464 90)
+			(at 76.454 29.464 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3468,7 +3269,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 66.294 24.638 90)
+			(at 76.454 24.638 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3478,7 +3279,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 70.358 26.67 90)
+			(at 80.518 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3489,7 +3290,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 26.67 0)
+			(at 78.74 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3500,7 +3301,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 68.58 26.67 0)
+			(at 78.74 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3511,7 +3312,7 @@
 			)
 		)
 		(property "Mouser #" "71-CRCW0603-5.1K-E3"
-			(at 68.58 26.67 0)
+			(at 78.74 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3522,7 +3323,7 @@
 			)
 		)
 		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Vishay-Dale/CRCW06035K10FKEA?qs=pfqtYUWm1IVbeSxo5oKU9A%3D%3D"
-			(at 68.58 26.67 0)
+			(at 78.74 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3533,7 +3334,7 @@
 			)
 		)
 		(property "JLCPCB #" "C23186"
-			(at 68.58 26.67 0)
+			(at 78.74 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3544,7 +3345,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 68.58 26.67 90)
+			(at 78.74 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,7 +3356,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 68.58 26.67 90)
+			(at 78.74 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3566,7 +3367,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 68.58 26.67 90)
+			(at 78.74 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3577,7 +3378,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 68.58 26.67 90)
+			(at 78.74 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3588,7 +3389,7 @@
 			)
 		)
 		(property "Purchase-URL" ""
-			(at 68.58 26.67 90)
+			(at 78.74 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3599,7 +3400,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 68.58 26.67 90)
+			(at 78.74 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3696,110 +3497,6 @@
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/5d1949ed-9f61-4ff7-8d93-7770003b7616/8fae5db1-2ebb-4728-b026-0f17a7615dbc"
 					(reference "#PWR0146")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lhre_passives:LED_Red")
-		(at 110.49 34.29 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a36f1d2d-be3f-45f2-97c0-5decc093405e")
-		(property "Reference" "D53"
-			(at 114.3 34.6074 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Red"
-			(at 114.3 37.1474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
-			(at 110.49 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/opto/led/chip_mono/csl1901uw1-e.pdf"
-			(at 110.49 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 110.49 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB #" "C2286"
-			(at 110.49 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser #" "755-CSL1901UW1"
-			(at 110.49 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "764816aa-132d-4ac5-8dbf-b1aec56f862a")
-		)
-		(pin "1"
-			(uuid "62ba8f0a-5124-4729-bc39-a830e15a071c")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/5d1949ed-9f61-4ff7-8d93-7770003b7616/8fae5db1-2ebb-4728-b026-0f17a7615dbc"
-					(reference "D53")
 					(unit 1)
 				)
 			)
@@ -3988,7 +3685,7 @@
 	)
 	(symbol
 		(lib_id "lhre_passives:LED_Red")
-		(at 91.44 34.29 90)
+		(at 100.965 33.655 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3999,7 +3696,7 @@
 		(fields_autoplaced yes)
 		(uuid "d053ba93-0e63-4bab-a659-6016101d3ede")
 		(property "Reference" "D52"
-			(at 95.25 34.6074 90)
+			(at 104.775 33.9724 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4010,7 +3707,7 @@
 			)
 		)
 		(property "Value" "Red"
-			(at 95.25 37.1474 90)
+			(at 104.775 36.5124 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4021,7 +3718,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
-			(at 91.44 34.29 0)
+			(at 100.965 33.655 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4032,7 +3729,7 @@
 			)
 		)
 		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/opto/led/chip_mono/csl1901uw1-e.pdf"
-			(at 91.44 34.29 0)
+			(at 100.965 33.655 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4043,7 +3740,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 91.44 34.29 0)
+			(at 100.965 33.655 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4054,7 +3751,7 @@
 			)
 		)
 		(property "JLCPCB #" "C2286"
-			(at 91.44 34.29 0)
+			(at 100.965 33.655 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4065,7 +3762,7 @@
 			)
 		)
 		(property "Mouser #" "755-CSL1901UW1"
-			(at 91.44 34.29 0)
+			(at 100.965 33.655 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4570,84 +4267,6 @@
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/5d1949ed-9f61-4ff7-8d93-7770003b7616/8fae5db1-2ebb-4728-b026-0f17a7615dbc"
 					(reference "R81")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 110.49 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f1b020de-4ee7-49bc-bc5c-e25a0c062f64")
-		(property "Reference" "#PWR0136"
-			(at 110.49 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 110.49 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 110.49 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3029e31-e8fd-4123-9c72-e4b5fa9ed85e")
-		)
-		(instances
-			(project "Vehicle Control Unit"
-				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/5d1949ed-9f61-4ff7-8d93-7770003b7616/8fae5db1-2ebb-4728-b026-0f17a7615dbc"
-					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
