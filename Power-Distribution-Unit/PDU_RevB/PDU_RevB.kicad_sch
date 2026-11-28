@@ -52,7 +52,7 @@
 		)
 	)
 	(sheet
-		(at 105.41 91.44)
+		(at 105.41 98.298)
 		(size 80.01 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -68,7 +68,7 @@
 		)
 		(uuid "3200eae3-3d67-4e53-8316-0419165037ad")
 		(property "Sheetname" "IO_Protection"
-			(at 105.41 90.7284 0)
+			(at 105.41 97.5864 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +79,7 @@
 			)
 		)
 		(property "Sheetfile" "IO_Protection.kicad_sch"
-			(at 105.41 147.9046 0)
+			(at 105.41 154.7626 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -236,8 +236,8 @@
 		)
 	)
 	(sheet
-		(at 105.41 26.67)
-		(size 80.01 55.88)
+		(at 105.41 25.908)
+		(size 80.01 65.786)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -252,7 +252,7 @@
 		)
 		(uuid "cc4b8f99-b38f-495b-96e9-faf81aae6a60")
 		(property "Sheetname" "power_distribution"
-			(at 105.41 25.9584 0)
+			(at 105.41 25.1964 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -263,7 +263,7 @@
 			)
 		)
 		(property "Sheetfile" "power_distribution.kicad_sch"
-			(at 105.41 83.1346 0)
+			(at 105.41 92.2786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -271,6 +271,406 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BATT_FAN2_SNS" output
+			(at 105.41 36.83 180)
+			(uuid "2dc08664-757c-4d90-a230-bd765f7b93b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS2_EN" input
+			(at 105.41 34.29 180)
+			(uuid "15b3b3c2-48e5-4bc0-8851-0dade7392afe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS2_FAULT" output
+			(at 105.41 31.75 180)
+			(uuid "0a0cbf7f-ec82-4dcc-9c78-d75fd5618b36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS2_PWR" output
+			(at 105.41 29.21 180)
+			(uuid "bb5ecff3-59ae-4206-82ec-465dbb1e4278")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS_1_EN" input
+			(at 105.41 46.99 180)
+			(uuid "af9fcc4b-7c63-4df2-998e-1dc4533a476f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS_1_FAULT" output
+			(at 105.41 44.45 180)
+			(uuid "8fa0e3f8-d3c4-4f9c-a280-b3761797ce1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS_1_PWR" output
+			(at 105.41 41.91 180)
+			(uuid "32ad55b4-9218-4776-b177-5348941d0d13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS_1_SNS" output
+			(at 105.41 49.53 180)
+			(uuid "4ae04a6b-9722-4f94-b1e1-6452c0a44f75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOARDS_EN" input
+			(at 105.41 59.69 180)
+			(uuid "54124e4b-a13c-4a7d-a570-556aa04d83dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOARDS_FAULT" output
+			(at 105.41 57.15 180)
+			(uuid "7c68182d-0f82-4b5f-8594-b0d05404979e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOARDS_PWR" output
+			(at 105.41 54.61 180)
+			(uuid "624a5536-da30-4f06-a303-71f880ada461")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOARDS_SNS" output
+			(at 105.41 62.23 180)
+			(uuid "b653ce64-bd86-4fe0-9996-fe354986261a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_EN" input
+			(at 105.41 72.39 180)
+			(uuid "8dc24805-4e09-468c-bef2-1867576f3297")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_FAULT" output
+			(at 105.41 69.85 180)
+			(uuid "7e83c050-74ec-4e8c-b861-50215fd82460")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_PWR" output
+			(at 105.41 67.31 180)
+			(uuid "2b706c70-bb83-4c65-96e2-dfd1496dd35d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_SNS" output
+			(at 105.41 74.93 180)
+			(uuid "3e50cd6f-3cd9-4ed4-af3e-89247f09f6ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LINELOCK_EN" input
+			(at 105.41 85.09 180)
+			(uuid "d117da9a-d8c5-4707-9f85-7c239dbeb3af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LINELOCK_FAULT" output
+			(at 105.41 82.55 180)
+			(uuid "1380aca0-987d-40ad-9005-2a298361362a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LINELOCK_PWR" output
+			(at 105.41 80.01 180)
+			(uuid "5082f7bb-9740-483f-b960-d8fabbcb1b6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LINELOCK_SNS" output
+			(at 105.41 87.63 180)
+			(uuid "15cdba11-7532-4be7-b652-6ce81faa2c70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PUMPS_EN" input
+			(at 185.42 85.09 0)
+			(uuid "9e31a205-52e9-4e52-a03a-4df356028838")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PUMPS_FAULT" output
+			(at 185.42 82.55 0)
+			(uuid "8eca0753-3425-4bb9-bcd9-028fc9753c29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PUMPS_PWR" output
+			(at 185.42 80.01 0)
+			(uuid "34a724d7-26e6-4a26-9042-749de22a24dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PUMPS_SNS" output
+			(at 185.42 87.63 0)
+			(uuid "f8256cc0-8bce-49a5-bdc2-8c028a412fc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_EN" input
+			(at 185.42 72.39 0)
+			(uuid "e80fa162-0675-4f45-a540-573bfbbb0fd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_FAULT" output
+			(at 185.42 69.85 0)
+			(uuid "eab34124-1407-4455-a785-a241b2f972c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_PWR" output
+			(at 185.42 67.31 0)
+			(uuid "5fa45e4e-d86c-4681-bf5a-ab20a9cd7a68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_SNS" output
+			(at 185.42 74.93 0)
+			(uuid "ff20ad05-f1b4-458f-a02e-92296221b5a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPARE_EN" input
+			(at 185.42 59.69 0)
+			(uuid "7fb14747-e03a-4f94-90af-776ea3e8005f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPARE_FAULT" output
+			(at 185.42 57.15 0)
+			(uuid "2e79ef18-bce9-475b-8118-9ddf3ba8e9c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPARE_PWR" output
+			(at 185.42 54.61 0)
+			(uuid "0692f374-36a8-4583-bec6-39cdfac4b24f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPARE_SNS" output
+			(at 185.42 62.23 0)
+			(uuid "f3f356d7-2943-40f3-9e2c-222a9be9a6d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_GREEN_EN" input
+			(at 185.42 46.99 0)
+			(uuid "01e69a78-e0b4-4114-9f1b-d5b9ab454666")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_GREEN_FAULT" output
+			(at 185.42 44.45 0)
+			(uuid "ab0b34c0-e60f-4040-a756-8c40886c83af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_GREEN_PWR" output
+			(at 185.42 41.91 0)
+			(uuid "3491a28e-4f24-42e7-9f1e-2833cf0703f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_GREEN_SNS" output
+			(at 185.42 49.53 0)
+			(uuid "8701f35c-90bc-429c-9277-6d7b3a382510")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_RED_EN" input
+			(at 185.42 34.29 0)
+			(uuid "5908f020-6c45-4371-a039-17cb108919d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_RED_FAULT" output
+			(at 185.42 31.75 0)
+			(uuid "9a1015d6-d493-4bcc-86a8-fb34bcc7733d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_RED_PWR" output
+			(at 185.42 29.21 0)
+			(uuid "76c0512d-7084-4838-8f6d-561df7faa0aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_RED_SNS" output
+			(at 185.42 36.83 0)
+			(uuid "1db8c272-e17d-42e1-8dee-c69a2e6a8324")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
