@@ -5,8 +5,128 @@
 	(uuid "52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8")
 	(paper "A4")
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 100.33 160.02) (xy 104.14 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05631dd0-5c28-4db4-b08a-f08282b061e9")
+	)
+	(wire
+		(pts
+			(xy 66.04 110.49) (xy 71.12 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bb5ff4c-4a85-454e-868d-56a4bb3cd18b")
+	)
+	(wire
+		(pts
+			(xy 66.04 105.41) (xy 71.12 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4bab32b-b0e9-4398-b8e2-b930c82a54b6")
+	)
+	(wire
+		(pts
+			(xy 100.33 162.56) (xy 104.14 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca333cfe-66fa-4658-b5f4-5ea1c43f8de0")
+	)
+	(wire
+		(pts
+			(xy 100.33 157.48) (xy 104.14 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6127c21-9062-4ae3-a1cc-929e70c2cd42")
+	)
+	(wire
+		(pts
+			(xy 66.04 107.95) (xy 71.12 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fda73597-43bc-42ff-809b-3ea68ff1a763")
+	)
+	(label "BATT_FANS2_TACH"
+		(at 100.33 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0182644a-da5e-4163-bedc-4843d3da7f22")
+	)
+	(label "RAD_FANS_TACH"
+		(at 71.12 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e82ac8f-fb94-4b2b-9204-6bdf699c60a2")
+	)
+	(label "BATT_FANS1_TACH"
+		(at 71.12 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53cbb14f-0936-4b3e-86bd-61a80d2389d2")
+	)
+	(label "BATT_FANS1_TACH"
+		(at 100.33 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b5d4ce9-fbf1-4306-afe3-4a81979b0fc6")
+	)
+	(label "RAD_FANS_TACH"
+		(at 100.33 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a8be2655-e5df-42d0-947c-098f6d3e3db1")
+	)
+	(label "BATT_FANS2_TACH"
+		(at 71.12 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dcf33a0d-8341-4dc8-8814-7ef063a0aed2")
+	)
 	(sheet
-		(at 34.29 132.08)
+		(at 34.29 146.558)
 		(size 22.86 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +142,7 @@
 		)
 		(uuid "0a29e51d-8478-4634-911e-4473e288f77f")
 		(property "Sheetname" "can"
-			(at 34.29 131.3684 0)
+			(at 34.29 145.8464 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +153,7 @@
 			)
 		)
 		(property "Sheetfile" "can.kicad_sch"
-			(at 34.29 149.1746 0)
+			(at 34.29 163.6526 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52,8 +172,8 @@
 		)
 	)
 	(sheet
-		(at 105.41 98.298)
-		(size 80.01 55.88)
+		(at 104.14 99.06)
+		(size 81.28 66.04)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -68,7 +188,7 @@
 		)
 		(uuid "3200eae3-3d67-4e53-8316-0419165037ad")
 		(property "Sheetname" "IO_Protection"
-			(at 105.41 97.5864 0)
+			(at 104.14 98.3484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +199,7 @@
 			)
 		)
 		(property "Sheetfile" "IO_Protection.kicad_sch"
-			(at 105.41 154.7626 0)
+			(at 104.14 165.6846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87,6 +207,476 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "AMBIENT_SENSE_IN" input
+			(at 104.14 101.6 180)
+			(uuid "93142b59-9745-4c33-8a10-b7fa02fce15c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AMBIENT_SENSE_OUT" output
+			(at 104.14 104.14 180)
+			(uuid "ffabe006-3b91-4c55-87f4-8e0a10d330b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS1_24_OUT" input
+			(at 104.14 107.95 180)
+			(uuid "237e9bb9-0e5f-4951-9c50-51cda287afb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS1_24_SNS" output
+			(at 104.14 110.49 180)
+			(uuid "9ed4c7bd-4e00-452c-8323-2d63706f5741")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS1_PWM_OUT" output
+			(at 104.14 113.03 180)
+			(uuid "5ee751db-33b1-4c6d-b821-c33182f51766")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS1_TACH_IN" input
+			(at 104.14 157.48 180)
+			(uuid "0d58fcff-522d-4763-8734-d4cd39e761f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS2_24_OUT" input
+			(at 104.14 118.11 180)
+			(uuid "85f28698-4a8f-42a5-808e-e6d6c5426d22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS2_24_SNS" output
+			(at 104.14 120.65 180)
+			(uuid "c0e296a3-f462-4e09-b7a9-54c2fdfc2a89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS2_PWM_IN" input
+			(at 104.14 123.19 180)
+			(uuid "cdcb0310-edeb-49cd-aec5-c0e34381983b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS2_PWM_OUT" output
+			(at 104.14 125.73 180)
+			(uuid "4adb7826-f216-4fb4-83c4-e43828608b2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS2_TACH_IN" input
+			(at 104.14 160.02 180)
+			(uuid "d29e5094-f4d3-4073-99f0-73e259e0b7bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_FANS_1_PWM_IN" input
+			(at 104.14 130.81 180)
+			(uuid "594ae0cf-b3f3-455d-bf0a-904ace0ca10a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOARDS_24_OUT" input
+			(at 104.14 133.35 180)
+			(uuid "fdde7f6b-61b5-43f6-850b-9d6779ad1954")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOARDS_24_SNS" output
+			(at 104.14 135.89 180)
+			(uuid "7c422726-333c-440c-8c78-fdd1e337d75b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_LIGHT_24_OUT" input
+			(at 104.14 138.43 180)
+			(uuid "755d6fbe-848f-43bb-828e-da96ba772b99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_LIGHT_24_SNS" output
+			(at 104.14 140.97 180)
+			(uuid "248a1ab5-702e-42cc-83d0-f863bf280700")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BSE_FILTERED" output
+			(at 104.14 143.51 180)
+			(uuid "c06e68bc-a611-463c-bb06-69e1bfbdadea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BSE_IN" input
+			(at 104.14 146.05 180)
+			(uuid "3dcfd429-adf6-45d1-bc71-318544933760")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLOW_SENSE_A" input
+			(at 104.14 149.86 180)
+			(uuid "67145bd1-a89d-4339-9a85-ce54393a0294")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLOW_SNS" output
+			(at 104.14 152.4 180)
+			(uuid "1ec269b7-89f6-4577-a0ac-024aa418969f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INVERTER_TEMP" input
+			(at 185.42 151.13 0)
+			(uuid "889ea89d-a90f-4d48-acf4-b31e4aa4e7ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "INVERTER_TEMP_SNS" output
+			(at 185.42 148.59 0)
+			(uuid "e377a3d0-165f-40df-bc16-3ee36e60d014")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LINELOCK_24_OUT" input
+			(at 185.42 146.05 0)
+			(uuid "581445c1-b0c0-4301-a384-c0c999475a7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LINELOCK_24_SNS" output
+			(at 185.42 143.51 0)
+			(uuid "6dd4a80b-f4fc-4190-901d-3f15264f5c13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOTOR_TEMP" input
+			(at 185.42 140.97 0)
+			(uuid "a7751040-1342-4f52-a3fc-5efe5100da01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOTOR_TEMP_SNS" output
+			(at 185.42 137.16 0)
+			(uuid "1ee68e5a-920a-4b70-8e54-fab09a22e9c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PUMPS_24_OUT" input
+			(at 185.42 134.62 0)
+			(uuid "68268e05-11f4-4f70-8485-c2524a18cffa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PUMPS_24_SNS" output
+			(at 185.42 130.81 0)
+			(uuid "6f45e780-4c07-4ef4-8686-897705edcd8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RADIATOR_TEMP" input
+			(at 185.42 128.27 0)
+			(uuid "e3c6deec-2b70-44c1-ade9-cf9338b54b03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RADIATOR_TEMP_SNS" output
+			(at 185.42 124.46 0)
+			(uuid "7ab817d5-2bb8-47bb-be17-d1e96c77919f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_24_OUT" input
+			(at 185.42 123.19 0)
+			(uuid "300a8601-f141-49c6-90d8-c05d0c073fd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_24_SNS" output
+			(at 185.42 120.65 0)
+			(uuid "cbe0dae3-9278-42cb-a8f9-04b4439ba49a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_PWM_IN" input
+			(at 185.42 116.84 0)
+			(uuid "deb1b3b8-4acb-40c1-a6ca-af6633c7f372")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_PWM_OUT" output
+			(at 185.42 114.3 0)
+			(uuid "4f04c0d0-f14e-4942-8800-bd9f92898fea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_TACH_IN" input
+			(at 104.14 162.56 180)
+			(uuid "9b6e366d-54ec-4620-892f-b886ea27abce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDWN_1_IN" input
+			(at 185.42 107.95 0)
+			(uuid "3b829e53-81b3-4cbe-b048-260703fd4f86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDWN_1_SNS" output
+			(at 185.42 105.41 0)
+			(uuid "d67d59f3-6072-4a51-a6fd-dcf89c5c7264")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDWN_14_IN" input
+			(at 185.42 102.87 0)
+			(uuid "65da007e-f65c-4008-a5cb-76aa9b9e24ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDWN_14_SNS" output
+			(at 185.42 100.33 0)
+			(uuid "9659cafb-9fb9-4e8e-b6ab-a1cab2da01f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDWN_15_IN" input
+			(at 161.29 99.06 90)
+			(uuid "3f2657cc-2df3-4693-b425-a8a574828014")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDWN_15_SNS" output
+			(at 158.75 99.06 90)
+			(uuid "dac910e8-7d7d-467f-8c40-4a5aa3f13751")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPARE_24_OUT" input
+			(at 154.94 99.06 90)
+			(uuid "96115bf8-6bbd-4309-853c-def69c7f11c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPARE_24_SNS" output
+			(at 151.13 99.06 90)
+			(uuid "c9d652a0-2910-4ed8-bcaf-6ab66c47ce95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_GREEN_24_OUT" input
+			(at 147.32 99.06 90)
+			(uuid "54d06a61-d101-4012-aacb-b3d16e2279bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_GREEN_24_SNS" output
+			(at 144.78 99.06 90)
+			(uuid "3c9ecb83-191b-4660-afde-370c2e69c1ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_RED_24_OUT" input
+			(at 140.97 99.06 90)
+			(uuid "ea070be4-7dbd-40df-9b76-885c4c76ba18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_RED_24_SNS" output
+			(at 137.16 99.06 90)
+			(uuid "c4af9ba0-4f5b-45b3-b01e-163bb3fa02c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -190,8 +780,8 @@
 		)
 	)
 	(sheet
-		(at 34.29 63.5)
-		(size 22.86 60.96)
+		(at 35.052 62.23)
+		(size 30.988 76.708)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -206,7 +796,7 @@
 		)
 		(uuid "c8a45af8-ae26-48ba-a50f-82a47a754dc2")
 		(property "Sheetname" "harness"
-			(at 34.29 62.7884 0)
+			(at 35.052 61.5184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -217,7 +807,7 @@
 			)
 		)
 		(property "Sheetfile" "harness.kicad_sch"
-			(at 34.29 125.0446 0)
+			(at 35.052 139.5226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -225,6 +815,246 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "24V_In" input
+			(at 66.04 64.77 0)
+			(uuid "a36d4d9b-bc87-4a7e-a9cc-25b3b6feb6f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_FANS1_24_OUT" input
+			(at 66.04 68.58 0)
+			(uuid "5c80e6ce-61c6-4d3c-9be3-dd95a675870e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_FANS1_PWM_OUT" input
+			(at 66.04 95.758 0)
+			(uuid "9dc30c0c-f338-4424-9309-e77762fffe40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_FANS1_TACH" input
+			(at 66.04 105.41 0)
+			(uuid "495a7470-4af4-4b0c-8ac0-a3cb8a0d1e9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_FANS2_24_OUT" input
+			(at 66.04 71.12 0)
+			(uuid "50bf15b0-7f18-40a4-901d-52fe8ccba9ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_FANS2_PWM_OUT" input
+			(at 66.04 98.298 0)
+			(uuid "438aaa62-77b3-4590-a201-cd6f835a22e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_FANS2_TACH" input
+			(at 66.04 107.95 0)
+			(uuid "b71ebc1c-9c1a-4af3-8296-6fa1141e9a74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BOARDS_24_OUT" input
+			(at 66.04 78.74 0)
+			(uuid "daf526fe-2412-468a-9cce-0f8e7a141983")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BRAKE_LIGHT_24_OUT" input
+			(at 66.04 81.28 0)
+			(uuid "3b72f625-d511-4433-b7b5-78488e46fcce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Crit_CAN_H" output
+			(at 66.04 116.078 0)
+			(uuid "8dd5f1c8-668d-4d20-864e-057cc8a7ac2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Crit_CAN_L" output
+			(at 66.04 118.618 0)
+			(uuid "707def7b-9f6a-4304-96b1-34e873b4e47d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EMeter_CAN_H" output
+			(at 66.04 121.158 0)
+			(uuid "0372cc7d-2458-46ff-abfb-264c5ebd3315")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EMeter_CAN_L" output
+			(at 66.04 123.698 0)
+			(uuid "c8e356f3-262d-49a9-8751-23bded330070")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LINELOCK_24_OUT" input
+			(at 66.04 83.82 0)
+			(uuid "58511be9-ae94-48b4-bd93-d9c1cc2b3510")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PUMPS_24_OUT" input
+			(at 66.04 73.66 0)
+			(uuid "c7741509-b838-4dce-aa21-7f1e2370816c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_24_OUT" input
+			(at 66.04 76.2 0)
+			(uuid "2903c456-173c-4fd7-99af-b65881c5ab6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_PWM_OUT" input
+			(at 66.04 100.838 0)
+			(uuid "0a068406-51f4-4702-914e-fdeb91af4d88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RAD_FANS_TACH" input
+			(at 66.04 110.49 0)
+			(uuid "a8573c2c-e510-4ad9-a672-5fd662355e79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SHUTDOWN_1_IN" output
+			(at 66.04 129.54 0)
+			(uuid "b1ec5002-18d1-40a8-91a4-40341a79f5cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SHUTDOWN_14_IN" output
+			(at 66.04 132.08 0)
+			(uuid "070fc648-2be8-4c5a-8707-ebe9a16e94e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SHUTDOWN_15_IN" output
+			(at 66.04 134.62 0)
+			(uuid "e77388a4-585b-41d6-a3e4-7d6bac70e2c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPARE_24_OUT" input
+			(at 66.04 86.36 0)
+			(uuid "d6c26295-9345-4845-902e-1c127305f004")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_GREEN_24_OUT" input
+			(at 66.04 91.44 0)
+			(uuid "3f921ac1-cabf-4f17-9829-f0fe0ae6523e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TSSI_RED_24_OUT" input
+			(at 66.04 88.9 0)
+			(uuid "46c15e7a-3657-44c4-86a3-c97d661e0533")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
