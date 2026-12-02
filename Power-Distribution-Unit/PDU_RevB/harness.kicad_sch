@@ -2609,26 +2609,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 53.34) (xy 113.03 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ae84caf-fa80-4c22-b350-8f0132de583c")
-	)
-	(wire
-		(pts
-			(xy 83.82 50.8) (xy 91.44 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b723052-a54d-43cc-963f-b1dfdbc2b9ee")
-	)
-	(wire
-		(pts
 			(xy 90.17 97.79) (xy 90.17 95.25)
 		)
 		(stroke
@@ -2646,6 +2626,16 @@
 			(type default)
 		)
 		(uuid "31d7e1b7-ba30-4f4e-9537-5892a4ccc512")
+	)
+	(wire
+		(pts
+			(xy 104.14 53.34) (xy 109.22 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "333feb57-5b89-4217-a000-468222f75173")
 	)
 	(wire
 		(pts
@@ -2799,6 +2789,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 50.8) (xy 109.22 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "599993ad-6874-4681-8604-c735d0ba609d")
+	)
+	(wire
+		(pts
 			(xy 44.45 92.71) (xy 46.99 92.71)
 		)
 		(stroke
@@ -2906,16 +2906,6 @@
 			(type default)
 		)
 		(uuid "74706c71-5672-4ceb-b549-465807c54d6a")
-	)
-	(wire
-		(pts
-			(xy 83.82 48.26) (xy 91.44 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76f25591-85b2-4fc0-b059-110b55cb4637")
 	)
 	(wire
 		(pts
@@ -3139,16 +3129,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 50.8) (xy 113.03 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5ea5fc2-1151-455d-8aff-bda7548d2e6b")
-	)
-	(wire
-		(pts
 			(xy 90.17 90.17) (xy 93.98 90.17)
 		)
 		(stroke
@@ -3249,6 +3229,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 50.8) (xy 91.44 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0052631-c0e0-495d-8584-155bea98311a")
+	)
+	(wire
+		(pts
 			(xy 44.45 118.11) (xy 43.18 118.11)
 		)
 		(stroke
@@ -3306,6 +3296,16 @@
 			(type default)
 		)
 		(uuid "ed7e7a76-e983-41f5-80d6-2ebfbb1dffcc")
+	)
+	(wire
+		(pts
+			(xy 87.63 48.26) (xy 91.44 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3eb4d2c-9be3-479a-ae70-0a3b9902ecd4")
 	)
 	(wire
 		(pts
@@ -3496,6 +3496,17 @@
 		)
 		(uuid "34146919-cc58-4f6d-9269-f2a4a39db778")
 	)
+	(hierarchical_label "EMeter_CAN_L"
+		(shape output)
+		(at 87.63 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3a693256-8ac8-4b32-981f-a96a989f684f")
+	)
 	(hierarchical_label "Motor_Temp"
 		(shape output)
 		(at 63.5 92.71 0)
@@ -3518,17 +3529,6 @@
 		)
 		(uuid "509efe4f-48b7-4d40-b953-cf0cd87bc035")
 	)
-	(hierarchical_label "EMeter_CAN_H"
-		(shape output)
-		(at 83.82 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5e04f4a6-289e-438e-a9c0-bbaf784f416a")
-	)
 	(hierarchical_label "SPARE_24_OUT"
 		(shape input)
 		(at 111.76 100.33 0)
@@ -3540,28 +3540,6 @@
 		)
 		(uuid "66c3c6d8-5e31-41b8-8656-ef942d11a9e4")
 	)
-	(hierarchical_label "EMeter_CAN_L"
-		(shape output)
-		(at 113.03 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "68ad93f9-dc84-4282-884f-e1c3662e5938")
-	)
-	(hierarchical_label "Crit_CAN_L"
-		(shape output)
-		(at 83.82 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "69b5d90c-9cf0-4266-b9a9-40a90a71d9d5")
-	)
 	(hierarchical_label "BATT_FANS1_PWM_OUT"
 		(shape input)
 		(at 176.53 33.02 180)
@@ -3572,6 +3550,17 @@
 			(justify right)
 		)
 		(uuid "6f6c3e93-592a-4a4e-820c-f73bd76067e0")
+	)
+	(hierarchical_label "Crit_CAN_L"
+		(shape output)
+		(at 109.22 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "748ab4f4-9171-4305-97a0-983d47ff6838")
 	)
 	(hierarchical_label "BATT_FANS1_TACH"
 		(shape input)
@@ -3606,6 +3595,17 @@
 		)
 		(uuid "86f6d8e2-bf89-42f5-b03e-409f21ede2ff")
 	)
+	(hierarchical_label "EMeter_CAN_H"
+		(shape output)
+		(at 109.22 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "877978d0-3893-4fbf-9826-348935ac0757")
+	)
 	(hierarchical_label "SHUTDOWN_1_IN"
 		(shape output)
 		(at 97.79 125.73 180)
@@ -3617,6 +3617,17 @@
 		)
 		(uuid "a378520f-9a82-4d06-b0f1-8376865f0ecc")
 	)
+	(hierarchical_label "Crit_CAN_H"
+		(shape output)
+		(at 87.63 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3aedab1-47d9-4b13-b93f-fb107f4a3e8f")
+	)
 	(hierarchical_label "BATT_FANS1_24_OUT"
 		(shape input)
 		(at 111.76 77.47 0)
@@ -3627,17 +3638,6 @@
 			(justify left)
 		)
 		(uuid "a7463dde-29e1-4e91-b27b-2621f1c918fa")
-	)
-	(hierarchical_label "Crit_CAN_H"
-		(shape output)
-		(at 113.03 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a8eeb732-c21e-416f-8beb-9fcd6988df1a")
 	)
 	(hierarchical_label "LINELOCK_24_OUT"
 		(shape input)
