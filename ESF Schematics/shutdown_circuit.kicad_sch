@@ -1926,12 +1926,6 @@
 		(color 0 0 0 0)
 		(uuid "a998a3fd-8981-492c-9f5e-683bcb515785")
 	)
-	(junction
-		(at 168.91 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe38b6c6-14b8-4a5c-b779-fee89af903e5")
-	)
 	(wire
 		(pts
 			(xy 128.27 109.22) (xy 128.27 111.76)
@@ -2055,16 +2049,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 109.22) (xy 187.96 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ca0d3c2-94e9-4729-a3d2-d6fe17411f8c")
-	)
-	(wire
-		(pts
 			(xy 161.29 96.52) (xy 170.18 96.52)
 		)
 		(stroke
@@ -2163,16 +2147,6 @@
 			(type default)
 		)
 		(uuid "74e37129-eba2-45db-8de6-65c259035044")
-	)
-	(wire
-		(pts
-			(xy 187.96 109.22) (xy 187.96 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7524f888-9268-45c1-85ac-3a9211f8ca87")
 	)
 	(wire
 		(pts
@@ -4792,83 +4766,6 @@
 			(project "ESF Schematics"
 				(path "/7d14ac42-62a4-46e4-b5a4-bd6f7c758e40/88b7bb0c-280b-4e19-9829-a5256d89aef0"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 187.96 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fd54fd14-c373-48c9-8062-a5123565c7fb")
-		(property "Reference" "#PWR04"
-			(at 187.96 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 187.96 131.064 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 187.96 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7c316cf-a513-442b-9b4e-b58f48a35616")
-		)
-		(instances
-			(project "ESF Schematics"
-				(path "/7d14ac42-62a4-46e4-b5a4-bd6f7c758e40/88b7bb0c-280b-4e19-9829-a5256d89aef0"
-					(reference "#PWR04")
 					(unit 1)
 				)
 			)
