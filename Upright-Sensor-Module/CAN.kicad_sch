@@ -1402,16 +1402,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 38.1) (xy 101.6 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f96b9d0-388b-43b6-ae30-74fab6ce1ab9")
-	)
-	(wire
-		(pts
 			(xy 71.12 43.18) (xy 72.39 43.18)
 		)
 		(stroke
@@ -1422,13 +1412,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 40.64) (xy 101.6 58.42)
+			(xy 101.6 38.1) (xy 101.6 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1a4cf2d7-30f9-4aec-b8f4-92121bd524a6")
+		(uuid "26a26e72-9791-49d8-a0af-b2de3007e449")
 	)
 	(wire
 		(pts
@@ -1549,6 +1539,16 @@
 			(type default)
 		)
 		(uuid "a0622255-a325-496d-8b7a-3b478c180b01")
+	)
+	(wire
+		(pts
+			(xy 101.6 35.56) (xy 101.6 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a27d5fd0-04ab-41d3-bb7d-78b81a8c0cc9")
 	)
 	(wire
 		(pts
@@ -2760,6 +2760,7 @@
 	(symbol
 		(lib_id "lhre_passives:PESD3V3L2BT-QR")
 		(at 101.6 38.1 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2767,10 +2768,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "aadc6a24-cb9f-4684-be87-a13dd57e6abf")
 		(property "Reference" "D19"
-			(at 125.73 30.48 0)
+			(at 125.73 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2780,7 +2780,7 @@
 			)
 		)
 		(property "Value" "TPET05US3"
-			(at 125.73 33.02 0)
+			(at 125.73 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2790,7 +2790,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 146.05 133.02 0)
+			(at 146.05 -56.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2802,7 +2802,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.ca/datasheet/2/916/PESDXL2BT_SER-2938723.pdf"
-			(at 146.05 233.02 0)
+			(at 146.05 -156.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
