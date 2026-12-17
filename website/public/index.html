@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>LHRE Hardware</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pcb.css">
+  <link rel="stylesheet" href="/schematic.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="brand" href="/" aria-label="Longhorn Racing Electric Hardware"><img src="/mark.svg" width="45" height="31" alt=""><b>LHRE</b><span>Hardware</span></a>
+      <nav id="nav" aria-label="Main"></nav>
+      <div class="tools">
+        <div id="status" role="status">Reading local Git…</div>
+        <button class="btn square" id="refresh" data-act="refresh" aria-label="Refresh local Git refs" title="Refresh local Git refs"></button>
+        <a class="repo" id="repo" href="https://github.com/LonghornRacingElectric/lhre-hardware" target="_blank" rel="noopener" aria-label="Open GitHub repository" title="LonghornRacingElectric/lhre-hardware on GitHub"></a>
+      </div>
+    </div>
+  </header>
+  <div id="shell">
+    <aside id="rail"></aside>
+    <main id="main">
+      <div class="waiting">Reading board history…</div>
+    </main>
+  </div>
+  <dialog id="checks" aria-labelledby="check-title"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
