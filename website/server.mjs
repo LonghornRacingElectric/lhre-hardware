@@ -6,12 +6,12 @@ import { getIndex, getSnapshot, readFileAt } from './lib/repository.mjs';
 import { parsePCB } from './lib/pcb.mjs';
 import { parseSchematic } from './lib/schematic.mjs';
 import { compareConnectors } from './lib/connectors.mjs';
-import { findKiCad, runCheck, plotSchematic, withSnapshot } from './lib/checks.mjs';
-import { findAdvisory, runAdvisory } from './lib/advisory.mjs';
+import { findKiCad, runCheck, plotSchematic } from './lib/checks.mjs';
+import { configuration, analyze, readReport } from './lib/report-store.mjs';
+import { normalizeFindings } from './lib/findings.mjs';
 
 const types = { html: 'text/html', js: 'text/javascript', css: 'text/css', svg: 'image/svg+xml' };
 const cli = findKiCad();
-const advisory = findAdvisory();
 let running = false;
 const problem = (status, message) => Object.assign(new Error(message), { status });
 
@@ -40,10 +40,34 @@ const snapshotAt = memo(80, async (pcb, sha) => {
   }
 });
 const sheet = memo(18, async (sha, file) => parseSchematic(await readFileAt(sha, file)));
+// Keep only small review objects hot. The full, unmodified analyzer envelopes
+// remain on disk for downloads and for resolving links after a server restart.
+const normalized = new Map();
+async function findingsFor(config, sha, snapshot, record) {
+  const info = { available: Boolean(config.tools), version: config.version, sha };
+  if (!record) {
+    return { ...info, state: config.message ? 'error' : 'missing', message: config.message,
+      rawCount: 0, findings: [], diagnostics: [] };
+  }
+  const { key, reports, when } = record;
+  let result = normalized.get(key);
+  if (result?.when !== when) {
+    const [layout, ...pages] = await Promise.all([
+      pcb(sha, snapshot.pcb),
+      ...snapshot.files.map(file => sheet(sha, posix.join(posix.dirname(snapshot.schematic), file)))
+    ]);
+    const sheets = Object.fromEntries(snapshot.files.map((file, i) => [file, pages[i]]));
+    result = { when, ...normalizeFindings(reports, layout, sheets) };
+    normalized.set(key, result);
+    if (normalized.size > 6) normalized.delete(normalized.keys().next().value);
+  }
+  return { state: 'ready', ...info, ...result };
+}
+
 let index, refreshing;
 async function catalog(refresh) {
   if (index && !refresh) return index;
-  refreshing ??= Promise.all([getIndex(), cli, advisory]).then(([data, installed, tools]) => {
+  refreshing ??= Promise.all([getIndex(), cli, configuration()]).then(([data, installed, { tools }]) => {
     if (!data.boards.length) throw problem(404, 'No supported KiCad designs in local Git refs.');
     index = { ...data, advisory: Boolean(tools), checked: new Date().toISOString(), kicad: installed?.version || null };
     return index;
@@ -67,22 +91,41 @@ async function api(endpoint, params) {
     if (!snapshot.schematic || !snapshot.files.includes(file)) throw problem(404, 'Sheet unavailable at this commit.');
     return sheet(sha, posix.join(posix.dirname(snapshot.schematic), file));
   }
+  if (endpoint === 'findings' || endpoint === 'report') {
+    const config = await configuration();
+    let record;
+    try {
+      record = await readReport(config, sha, snapshot);
+    } catch {
+      throw problem(422, 'Could not verify the saved report. Rerun KiCad Happy for this snapshot.');
+    }
+    if (endpoint === 'report') {
+      const source = params.get('source');
+      if (!record || !['schematic', 'pcb'].includes(source)) throw problem(404, 'No matching report.');
+      return record.reports[source];
+    }
+    return findingsFor(config, sha, snapshot, record);
+  }
   if (endpoint === 'check' || endpoint === 'plot') {
     const kind = endpoint === 'plot' ? 'plot' : params.get('kind');
     if (endpoint === 'check' && !['erc', 'drc', 'advisory'].includes(kind)) throw problem(400, 'Unknown check.');
-    const installed = kind === 'advisory' ? await advisory : await cli;
+    const config = kind === 'advisory' ? await configuration() : null;
+    const installed = config ? config.tools : await cli;
     if (!installed) throw problem(503, kind === 'advisory' ? 'Local analysis tools are not configured.' :
       'KiCad CLI was not found. Set KICAD_CLI and restart the server.');
     if (running) throw problem(409, 'A local check is already running. Try again after it finishes.');
     running = true;
     try {
       if (kind === 'advisory') {
-        const reports = await withSnapshot(sha, snapshot.pcb, (dir, _file, opts) => runAdvisory(installed, dir, snapshot, opts));
-        return { kind, sha, when: new Date().toISOString(), reports };
+        const layout = await pcb(sha, snapshot.pcb);
+        if (!layout.footprints.length) throw problem(422, 'This commit has no populated layout for paired analysis.');
+        const record = await analyze(config, sha, snapshot);
+        return await findingsFor(config, sha, snapshot, record);
       }
       if (kind === 'plot') return await plotSchematic(installed, sha, snapshot);
       return await runCheck(installed, kind, sha, snapshot);
     } catch (err) {
+      if (err.status) throw err;
       console.error(kind, 'failed', err.message);
       if (kind === 'advisory') throw problem(422, 'Local advisory analysis failed. Check the configured scripts and Python version.');
       throw problem(422, 'KiCad could not complete the check. Verify the selected design, libraries and CLI version.');
@@ -126,6 +169,10 @@ export function createApp() {
       } else if (req.method !== 'GET') throw problem(405, 'Read-only endpoint.');
       if (pathname.startsWith('/api/')) {
         const result = await api(pathname.slice(5), searchParams);
+        if (pathname === '/api/report') {
+          const name = [searchParams.get('board'), searchParams.get('sha').slice(0, 7), searchParams.get('source')].join('-');
+          res.setHeader('Content-Disposition', 'attachment; filename="' + name + '.json"');
+        }
         if (pathname === '/api/plot') return send(200, result, 'application/pdf');
         return send(200, result);
       }

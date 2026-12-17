@@ -1,6 +1,7 @@
 import { api, blob, commit, date, ext, github, h, icon, options, short, time } from './ui.js';
 import { mountPCB } from './pcb.js';
 import { mountSchematic } from './schematic.js';
+import { reviewPane, sidebar } from './review-pane.js';
 import { showChecks, nativePlot } from './checks.js';
 
 const $ = id => document.getElementById(id);
@@ -10,7 +11,9 @@ let page = ['history', 'requirements', 'activity'].includes(initial.get('page'))
 let mode = 'pcb', file, instance, expanded = false;
 let epoch = 0, drawing = 0, comparison = 0, refreshing = false;
 let watching = false;
-let noticeTimeout;
+let noticeTimeout, pane, issue, activeTarget, pendingTarget, focusing = false;
+let panelToOpen = initial.get('panel') === 'connectors' ? 'connectors' : 'findings';
+let issueToOpen = initial.get('issue');
 const ids = () => ({ board: board.id, rev: rev.id, sha: change.sha });
 const revisions = () => index.boards.flatMap(b => b.revisions.map(r => ({ b, r })));
 const activity = () => revisions().flatMap(({ b, r }) => r.history.map(c => ({ b, r, c })))
@@ -144,6 +147,8 @@ function unmount() {
 function render() {
   ++epoch;
   ++comparison;
+  pane?.destroy();
+  pane = issue = activeTarget = pendingTarget = null;
   unmount();
   expanded = false;
   document.body.classList.remove('expanded');
@@ -162,9 +167,17 @@ function render() {
     <section class="panel design" id="design" aria-label="Design viewer">
       <div id="bar"></div><div id="drawing">${blank('Loading design…')}</div><div id="selection"></div>
     </section>
-    <section class="panel inspector" id="inspector" aria-label="Connector inspection">${blank('Reading connector assignments…')}</section>
+    ${sidebar()}
   </div>`);
-  if (page === 'review') loadDesign();
+  if (page === 'review') {
+    loadDesign();
+    pane = reviewPane($('review-side'), ids(), {
+      initialPanel: panelToOpen, initialIssue: issueToOpen,
+      onLocation: jumpToFinding, onSelect: selectFinding, notify
+    });
+    panelToOpen = 'findings';
+    issueToOpen = null;
+  }
 }
 
 function bar() {
@@ -195,7 +208,8 @@ async function loadDesign() {
     ({ snapshot, layout } = data);
     file = snapshot.files[0];
     if (!layout?.footprints.length && snapshot.schematic) mode = 'schematic';
-    draw();
+    if (pendingTarget) jumpToFinding(pendingTarget);
+    else draw();
   } catch (err) {
     if (token === epoch) $('drawing').innerHTML = blank(err.message);
   }
@@ -249,13 +263,57 @@ async function draw(target = null) {
 
 function focusPart(target) {
   if (!viewer) return;
-  if (viewer.focus(target.ref, target.number) === false) {
-    notify('Could not locate ' + target.ref + ' in this view.');
-    return;
+  let ok;
+  focusing = Boolean(target.view);
+  try {
+    ok = focusing ? viewer.focusTarget(target) : viewer.focus(target.ref, target.number);
+    if (focusing && ok) pane?.markTarget(target);
+  } finally { focusing = false; }
+  if (ok === false) {
+    activeTarget = null;
+    picked(null);
+    notify('Could not locate ' + (target.label || target.ref) + ' in this view.');
   }
 }
 
+function selectFinding(finding) {
+  const wasFocused = activeTarget;
+  issue = finding;
+  activeTarget = pendingTarget = null;
+  if (!issue?.targets.length && (wasFocused || issue) && snapshot) {
+    picked(null);
+    draw();
+  }
+}
+
+function jumpToFinding(target) {
+  if (!snapshot) { pendingTarget = target; return; }
+  pendingTarget = null;
+  activeTarget = target;
+  const sch = target.view === 'schematic';
+  const nextFile = sch && (target.file || currentSheet(target.ref));
+  if (sch && !snapshot.files.includes(nextFile)) {
+    notify('The linked sheet is unavailable in this snapshot.');
+    activeTarget = null;
+    return;
+  }
+  const same = viewer && mode === target.view && (!sch || (file === nextFile && instance === target.instanceId));
+  if (sch) {
+    file = nextFile;
+    instance = target.instanceId;
+  }
+  mode = target.view;
+  selection = null;
+  if (same) focusPart(target);
+  else draw(target);
+  if (matchMedia('(max-width: 925px)').matches) $('design').scrollIntoView({ block: 'start' });
+}
+
 function picked(data) {
+  if (!focusing && activeTarget) {
+    activeTarget = null;
+    pane?.markTarget(null);
+  }
   if (data?.ref) {
     const fp = layout?.footprints.find(f => f.ref === data.ref);
     const pad = fp?.pads.find(p => data.number && p.number === String(data.number));
@@ -274,17 +332,36 @@ function picked(data) {
   });
 }
 
+function crossProbe(next) {
+  if (!activeTarget || !issue) return;
+  const candidates = issue.targets.filter(t => t.view === next);
+  if (!selection) return candidates.length === 1 ? candidates[0] : null;
+  return candidates.find(t => t.ref === selection.ref && (!selection.number || t.number === selection.number));
+}
+
 function footer() {
   const target = mode === 'pcb' ? 'schematic' : 'pcb';
+  const action = '<button class="inline" data-act="' + target + '">' +
+    (target === 'pcb' ? 'Show on PCB' : 'Show on schematic') + ' ' + icon('arrow', 14) + '</button>';
+  if (activeTarget && issue && !selection && activeTarget.view === mode) {
+    $('selection').innerHTML = `<div class="chosen">${icon('target', 15)}<b>${h(issue.rule)}</b>
+      <code title="${h(activeTarget.label)}">${h(activeTarget.label)}</code></div>
+      ${crossProbe(target) ? action : `<button class="inline" data-act="return-finding">View finding ${icon('arrow', 14)}</button>`}`;
+    return;
+  }
   $('selection').innerHTML = !selection ?
     `${icon('target', 15)}<span>${mode === 'pcb' ? 'Select a pad or search for a reference or net' : 'Select a symbol or open a sheet'}</span>` :
-    `<div class="chosen"><b>${h(selection.ref)}${selection.number ? ' · Pad ' + h(selection.number) : ''}</b>
+    `<div class="chosen"><b>${h(selection.ref)}${selection.number ? (mode === 'pcb' ? ' · Pad ' : ' · Pin ') + h(selection.number) : ''}</b>
        <code title="${h(selection.net || selection.value)}">${h(selection.net || selection.value)}</code></div>
-       <button class="inline" data-act="${target}">${target === 'pcb' ? 'Show on PCB' : 'Show on schematic'} ${icon('arrow', 14)}</button>`;
+       ${action}`;
 }
 
 function switchMode(next) {
   if (mode === next || !snapshot) return;
+  const alternate = crossProbe(next);
+  if (alternate) return jumpToFinding(alternate);
+  activeTarget = null;
+  pane?.markTarget(null);
   mode = next;
   if (mode === 'schematic' && selection) {
     file = currentSheet(selection.ref) || snapshot.files[0];
@@ -318,7 +395,7 @@ function inspector() {
     `<select aria-label="Compare against" id="base">${options([...bases], base)}</select>` : ''}</span>
     ${icon('arrow', 15)}${commit(change.sha)}</div>` : '';
   const net = s => s === null ? '—' : h(s.replace(/^\//, '')) || 'No net';
-  const title = comparable ? 'Connector changes' : 'Connector pinout';
+  const title = comparable ? 'Pin changes' : 'Connector pinout';
   const count = parts.filter(p => p.changed).length;
   const subtitle = comparable
     ? (changed ? `${changed} pad${changed === 1 ? '' : 's'} changed across ${count} connector${count === 1 ? '' : 's'}` : 'No connector assignments changed')
@@ -372,6 +449,11 @@ async function refresh(manual) {
     const pinned = change && change !== rev.history[0] ? change.sha : null;
     index = next;
     select(current, revision, first ? initial.get('sha') : pinned);
+    if (first && issueToOpen && ((initial.get('sha') && change.sha !== initial.get('sha')) ||
+      board.id !== initial.get('board') || rev.id !== initial.get('rev'))) {
+      issueToOpen = null;
+      notify('The linked snapshot is unavailable. Showing the latest design.');
+    }
     if (first || !same) render();
     else gitStatus();
     if (!first && (!same || manual)) notify(same ? 'Local refs refreshed. No changes.' : 'Local refs changed. Board history updated.');
@@ -383,6 +465,12 @@ async function refresh(manual) {
     $('refresh').disabled = false;
     refreshing = false;
   }
+}
+
+function openFindings() {
+  if (page !== 'review') navigate('review');
+  pane?.show('findings');
+  $('review-side')?.scrollIntoView({ block: 'nearest' });
 }
 
 function navigate(next) {
@@ -407,8 +495,12 @@ document.addEventListener('click', event => {
       button.innerHTML = icon('watch', 17) + (watching ? 'Watching' : 'Watch');
       notify(watching ? 'Checking local refs every 45 seconds in this tab.' : 'Stopped watching local refs.');
       break;
+    case 'return-finding':
+      if (expanded) expand();
+      openFindings();
+      break;
     case 'checks':
-      showChecks({ params: ids(), title: badge(board.id) + ' ' + rev.label, kicad: index.kicad, advisory: index.advisory,
+      showChecks({ params: ids(), title: badge(board.id) + ' ' + rev.label, kicad: index.kicad, openFindings, report: pane?.report,
         base: page === 'review' && review?.sha === change.sha ? review.base : null, notify });
       break;
     case 'plot': nativePlot(button, ids(), notify); break;
@@ -417,6 +509,8 @@ document.addEventListener('click', event => {
     case 'expand': expand(); break;
     case 'pin':
     case 'locate': {
+      activeTarget = pendingTarget = null;
+      pane?.markTarget(null);
       const target = { ref: connector.ref, number: d.pin };
       const next = currentSheet(target.ref);
       if (mode === 'schematic' && next && next !== file) {

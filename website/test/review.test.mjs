@@ -59,6 +59,30 @@ test('HTTP review reads immutable Git snapshots and limits file and check reques
         assert.equal((await request('review', { ...params, base: '--all' })).status, 404);
         assert.equal((await request('check', params)).status, 403);
         assert.equal((await request('plot', params, { method: 'POST' })).status, 403);
+        const findings = await (await request('findings', params)).json();
+        assert.equal(findings.sha, sha);
+        assert.ok(['ready', 'missing', 'error'].includes(findings.state));
+        assert.equal((await request('report', { ...params, source: '../settings.json' })).status, 404);
+        assert.equal((await request('findings', { ...params, sha: 'main' })).status, 404);
+        if (findings.state === 'ready') {
+          let total = 0;
+          for (const source of ['pcb', 'schematic']) {
+            const res = await request('report', { ...params, source });
+            assert.match(res.headers.get('content-disposition'), /attachment/);
+            const raw = await res.json();
+            assert.equal(raw.analyzer_type, source);
+            total += raw.findings.length;
+          }
+          assert.equal(total, findings.rawCount);
+          assert.equal(total, findings.findings.reduce((sum, f) => sum + f.occurrences, 0));
+          for (const { targets } of findings.findings) {
+            assert.equal(new Set(targets.map(t => JSON.stringify(t))).size, targets.length);
+            for (const target of targets) {
+              if (target.view === 'schematic') assert.ok(snapshot.files.includes(target.file));
+              if (target.view === 'pcb' && target.ref) assert.ok(layout.footprints.some(p => p.ref === target.ref));
+            }
+          }
+        } else assert.deepEqual(findings.findings, []);
         const review = await (await request('review', params)).json();
         if (sha.startsWith('3a82e45')) {
           assert.equal(review.comparable, false);

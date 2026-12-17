@@ -20,11 +20,6 @@ function details(result) {
 function summary(result) {
   if (!result) return '';
   if (result.error) return `<p class="error">${h(result.error)}</p>`;
-  if (result.reports) {
-    return `<p>Completed at ${time(result.when)}. Review the original kicad-happy reports.</p>
-      <button class="inline" data-save="schematic">Schematic JSON</button> ·
-      <button class="inline" data-save="pcb">PCB JSON</button>`;
-  }
   if (result.parts) {
     const number = result.parts.reduce((sum, p) => sum + p.pins.length, 0);
     return `<p>${result.parts.length} connectors · ${number} numbered pins. ${result.comparable
@@ -47,7 +42,8 @@ function render() {
     ['erc', 'Electrical rules (ERC)', 'Run KiCad on the full schematic hierarchy.'],
     ['drc', 'Design rules (DRC)', 'Check saved copper zones and layout rules. KiCad 10 also checks schematic parity.']
   ];
-  if (context.advisory) checks.push(['advisory', 'kicad-happy analysis', 'Run the configured local scripts and export advisory JSON reports.']);
+  const report = context.report;
+  const download = source => '/api/report?' + new URLSearchParams({ ...params, source });
   dialog.innerHTML = `<div class="dialog-title"><h2 id="check-title">Run checks</h2>
     <button class="plain square" id="close-checks" aria-label="Close checks">${icon('close', 20)}</button></div>
     <div class="check-body">
@@ -63,20 +59,23 @@ function render() {
           ${busy === key ? 'Running…' : result ? 'Rerun' : 'Run'}</button></div>
           ${busy === key ? '<div class="progress"></div>' : summary(result)}</section>`;
     }).join('')}
-    <p>Reports stay in this tab. Checks do not grant design approval.</p>
+    <section class="check-section">
+      <div class="check-start"><div><h3>KiCad Happy</h3>
+      <p>Inspect or rerun the advisory findings for this design.</p></div>
+      <button class="btn" id="open-findings">Findings ${icon('right', 14)}</button></div>
+      ${report?.state === 'ready' ? `<p>Saved locally at ${time(report.when)} ·
+        <a class="inline" href="${h(download('schematic'))}">Schematic JSON</a> ·
+        <a class="inline" href="${h(download('pcb'))}">PCB JSON</a></p>` : ''}
+    </section>
+    <p>ERC and DRC results stay in this tab. Checks do not grant design approval.</p>
     </div>`;
 }
 
 dialog.addEventListener('click', async e => {
   if (e.target.closest('#close-checks')) dialog.close();
-  const save = e.target.closest('[data-save]')?.dataset.save;
-  if (save) {
-    const report = reports.get(reportKey('advisory')).reports[save];
-    const link = document.createElement('a');
-    link.href = URL.createObjectURL(new Blob([JSON.stringify(report, null, 2)], { type: 'application/json' }));
-    link.download = context.params.board + '-' + context.params.sha.slice(0, 7) + '-' + save + '.json';
-    link.click();
-    setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+  if (e.target.closest('#open-findings')) {
+    dialog.close();
+    context.openFindings();
     return;
   }
   const kind = e.target.closest('[data-check]')?.dataset.check;

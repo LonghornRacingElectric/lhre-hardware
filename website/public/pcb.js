@@ -68,7 +68,7 @@ export function mountPCB(container, data, { onSelect } = {}) {
   const {layers, edges, footprints, tracks, zones, silk, vias} = data;
   if (!footprints.length) {
     root.textContent = 'This revision has no placed components.';
-    return {focus: () => false, destroy: () => root.remove()};
+    return {focus: () => false, focusTarget: () => false, destroy: () => root.remove()};
   }
 
   root.innerHTML = '<canvas aria-label="PCB layout. Drag to pan and scroll to zoom."></canvas>' +
@@ -95,14 +95,14 @@ export function mountPCB(container, data, { onSelect } = {}) {
     holes.moveTo(v.x + v.drill/2, v.y);
     holes.arc(v.x,v.y,v.drill/2,0,2*Math.PI);
   }
-  const nets = new Set([...pads, ...tracks, ...zones].map(p => p.net).filter(Boolean));
+  const nets = new Set([...pads, ...tracks, ...zones, ...vias].map(p => p.net).filter(Boolean));
   const index = [...new Set(footprints.map(f => f.ref).filter(Boolean)), ...nets]
     .sort(new Intl.Collator('en', {numeric:true}).compare);
   const list = root.querySelector('datalist');
   for (const key of index) list.append(new Option('',key));
   for (const l of layers) layer.add(new Option(l,l));
 
-  let width, height, dpr, zoom, cx, cy, turn, selected, pin, net = '', frame, fitted;
+  let width, height, dpr, zoom, cx, cy, turn, selected, pin, mark, net = '', frame, fitted;
   const visible = item => !layer.value || item.layer === '*.Cu' || layer.value === item.layer;
   const rotate = (x,y) => [[x,y],[-y,x],[-x,-y],[y,-x]][turn];
   function screen(x,y) {
@@ -189,6 +189,15 @@ export function mountPCB(container, data, { onSelect } = {}) {
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#baa16f';
     ctx.fill(rings);
+    if (net) {
+      ctx.fillStyle = active;
+      for (const v of vias) {
+        if (v.net !== net) continue;
+        ctx.beginPath();
+        ctx.arc(v.x,v.y,v.size/2,0,2*Math.PI);
+        ctx.fill();
+      }
+    }
     ctx.fillStyle = '#091719';
     ctx.fill(holes);
     for (const p of pads) {
@@ -217,23 +226,30 @@ export function mountPCB(container, data, { onSelect } = {}) {
       const [x,y] = screen(f.x,f.y);
       if (x >= 0 && x <= width && y >= 0 && y <= height) label(f.ref,x,y,'#f1faf6');
     }
-    if (selected) {
-      const target = pin || selected;
+    if (selected || mark) {
+      const target = mark || pin || selected;
       const [x,y] = screen(target.x,target.y);
-      const r = Math.max(13, pin ? Math.max(pin.w,pin.h)*zoom*.66+4 : 16);
+      const r = mark ? 16 : Math.max(13, pin ? Math.max(pin.w,pin.h)*zoom*.66+4 : 16);
       ctx.beginPath(); ctx.arc(x,y,r,0,2*Math.PI);
       ctx.lineWidth = 5; ctx.strokeStyle = '#081917c9'; ctx.stroke();
       ctx.lineWidth = 2.5; ctx.strokeStyle = active; ctx.stroke();
-      for (const p of selected.pads) {
+      if (mark) {
+        ctx.beginPath();
+        ctx.moveTo(x-6,y); ctx.lineTo(x+6,y);
+        ctx.moveTo(x,y-6); ctx.lineTo(x,y+6);
+        ctx.stroke();
+      }
+      for (const p of selected?.pads || []) {
         if (p.number && Math.min(p.w,p.h)*zoom > 11) label(p.number,...screen(p.x,p.y),'white');
       }
-      label(selected.ref + (pin?.number ? ' · ' + pin.number : ''),x,y-r-10,active);
+      const name = selected ? selected.ref + (pin?.number ? ' · ' + pin.number : '') : mark.text;
+      label(name,x,y-r-10,active);
     }
   }
 
-  function select(fp, pad, name = '') {
-    selected = fp; pin = pad; net = name || pad?.net || '';
-    status.textContent = [fp?.ref,pad?.number && 'Pad '+pad.number,net || fp?.value].filter(Boolean).join('  ·  ');
+  function select(fp, pad, name = '', point) {
+    selected = fp; pin = pad; net = name || pad?.net || ''; mark = point;
+    status.textContent = [fp?.ref,pad?.number && 'Pad '+pad.number,net || fp?.value,mark?.text].filter(Boolean).join('  ·  ');
     status.title = status.textContent;
     onSelect?.(fp ? {ref: fp.ref, number: pad?.number, net, value: fp.value} : null);
     repaint();
@@ -259,15 +275,46 @@ export function mountPCB(container, data, { onSelect } = {}) {
     }
     input.value = match;
     if (focus(match)) return;
+    focusNet(match);
+  }
+  function focusNet(match) {
     layer.value = '';
     select(null,null,match);
     const found = pads.filter(p => p.net === match);
+    if (!found.length) {
+      for (const v of vias) if (v.net === match) found.push(v);
+      for (const t of tracks) {
+        if (t.net !== match) continue;
+        for (let i = 0; i < t.points.length; i += 2) found.push({x:t.points[i], y:t.points[i+1]});
+      }
+    }
     // In-progress layouts can park unplaced parts far outside Edge.Cuts.
     // Highlight every pad, but keep the on-board portion legible.
     const inside = found.filter(p =>
       Math.abs(p.x-area.x) <= area.w/2 && Math.abs(p.y-area.y) <= area.h/2);
     if (found.length) fit(bounds(inside.length ? inside : found),12);
     else fit();
+  }
+  // Issue coordinates use the same absolute millimetres as the source board.
+  // Prefer that exact point over a component origin or a duplicate pad number.
+  function focusTarget({ref,number,net: name,x,y}) {
+    input.value = '';
+    layer.value = '';
+    if (Number.isFinite(x) && Number.isFinite(y)) {
+      const fp = ref && footprints.find(f => f.ref === ref);
+      const pad = fp?.pads.find(p => p.number === String(number) && Math.hypot(p.x-x, p.y-y) < 0.002);
+      const text = [x,y].map(n => +n.toFixed(4)).join(', ') + ' mm';
+      select(fp,pad,nets.has(name) ? name : '',{x,y,text});
+      fit({x,y,w:0,h:0},14);
+      return true;
+    }
+    if (ref && focus(ref,number)) return true;
+    if (nets.has(name)) {
+      focusNet(name);
+      return true;
+    }
+    select(null);
+    return false;
   }
   root.querySelector('form').onsubmit = e => {e.preventDefault();search();input.blur();};
   input.onchange = () => {if (index.includes(input.value)) search();};
@@ -282,7 +329,7 @@ export function mountPCB(container, data, { onSelect } = {}) {
   buttons[2].onclick = () => {
     manualRotation = true;
     turn = (turn+1)%4;
-    if (fitted || (!selected && !net)) fit();
+    if (fitted || (!selected && !net && !mark)) fit();
     else repaint();
   };
   buttons[3].onclick = () => {input.value = ''; select(null); fit();};
@@ -346,5 +393,5 @@ export function mountPCB(container, data, { onSelect } = {}) {
   const observer = new ResizeObserver(resize);
   resize();
   observer.observe(root);
-  return { focus, destroy() { observer.disconnect(); cancelAnimationFrame(frame); root.remove(); } };
+  return { focus, focusTarget, destroy() { observer.disconnect(); cancelAnimationFrame(frame); root.remove(); } };
 }

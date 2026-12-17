@@ -113,8 +113,12 @@ export function mountSchematic(container, data, {onSelect, onSheet, files, file,
   for (const [x,y] of data.noConnects) {
     el(scene,'path',{d:'M'+[x-.56,y-.56]+'l1.12,1.12m-1.12,0l1.12,-1.12',stroke:'#314b98','stroke-width':.2});
   }
+  // Local and hierarchical labels can occupy exactly the same anchor.
+  const anchorKey = p => JSON.stringify([p.x,p.y,p.text]);
+  const hierarchy = new Set(data.labels.filter(p=>p.type === 'hierarchical_label').map(anchorKey));
   for (const p of data.labels) {
     const wire = p.type === 'label';
+    if (wire && hierarchy.has(anchorKey(p))) continue;
     field(scene, {...p, align: wire ? 'bottom' : p.align},
       wire ? '#146044' : p.type === 'text' ? '#364268' : '#862b58');
   }
@@ -186,16 +190,65 @@ export function mountSchematic(container, data, {onSelect, onSheet, files, file,
     tell(pad && !terminal ? 'Pin '+pad+' is not shown on this symbol.' : '');
     onSelect?.({ref, value:s.value, number:terminal?.number, net:''});
   }
+  function setInstance(id) {
+    if (!id || id === instanceId) return;
+    instanceId = id;
+    select.selectedOptions[0].textContent = file.replace(/\.kicad_sch$/i,'');
+    parts.forEach(p=>p.update(id));
+  }
+  function findPart(ref,pad,id) {
+    const matches = parts.filter(({s}) => {
+      if (id && Object.keys(s.instances).length) return s.instances[id] === ref;
+      return s.ref === ref || Object.values(s.instances).includes(ref);
+    });
+    return matches.find(({s})=>s.pins.some(p=>p.number === String(pad))) || matches[0];
+  }
+  function instanceOf(part,ref) {
+    return Object.keys(part.s.instances).find(id=>part.s.instances[id]===ref);
+  }
   function focus(ref,pad) {
-    const matches = parts.filter(({s})=>s.ref === ref || Object.values(s.instances).includes(ref));
-    if (!matches.length) return false;
-    const part = matches.find(({s})=>s.pins.some(p=>p.number === String(pad))) || matches[0];
-    const id = Object.keys(part.s.instances).find(id=>part.s.instances[id]===ref);
-    if (id && id !== instanceId) {
-      instanceId = id;
-      parts.forEach(p=>p.update(id));
-    }
+    const part = findPart(ref,pad);
+    if (!part) return false;
+    setInstance(instanceOf(part,ref));
     selectPart(part, ref, pad, true);
+    return true;
+  }
+  function clearSelection() {
+    active?.group.classList.remove('sch-active');
+    active = null;
+    marker.setAttribute('visibility','hidden');
+    tell('');
+  }
+  function focusTarget({ref,number,net,label,x,y,instanceId: id,instanceName}) {
+    clearSelection();
+    input.value = '';
+    input.removeAttribute('aria-invalid');
+    const part = ref && findPart(ref,number,id);
+    const terminal = part?.s?.pins.find(p=>p.number === String(number));
+    const located = Number.isFinite(x) && Number.isFinite(y);
+    // A repeated sheet shares symbol geometry but has different references.
+    // Resolve the instance before updating both the marker and visible fields.
+    setInstance(id || (part && instanceOf(part,ref)));
+    if (instanceName) select.selectedOptions[0].textContent = instanceName;
+    if (part && (!number || terminal || located)) {
+      selectPart(part,ref,number,!located && !terminal);
+      if (!located && !terminal) return true;
+    } else {
+      onSelect?.(null);
+      if (ref && !located) return false;
+    }
+    let point = located ? {x,y} : terminal;
+    if (!point) {
+      const names = [...data.labels, ...data.sheets.flatMap(sheet=>sheet.pins)];
+      point = names.find(p=>p.text === (net || label));
+    }
+    if (!point) return false;
+    cx = point.x; cy = point.y;
+    marker.setAttribute('cx',cx);
+    marker.setAttribute('cy',cy);
+    marker.setAttribute('visibility','visible');
+    scale = Math.max(base,Math.min(24,width()/34,height()/22));
+    paint();
     return true;
   }
   form.onsubmit = e => {
@@ -243,10 +296,9 @@ export function mountSchematic(container, data, {onSelect, onSheet, files, file,
       const ref = part.s.instances[instanceId] || part.s.ref;
       selectPart(part,ref,target.closest('[data-number]')?.dataset.number,false);
     } else {
-      active?.group.classList.remove('sch-active');
-      marker.setAttribute('visibility','hidden');
+      clearSelection();
       onSelect?.(null);
     }
   };
-  return {focus,destroy() {resize.disconnect();root.remove();}};
+  return {focus,focusTarget,destroy() {resize.disconnect();root.remove();}};
 }
