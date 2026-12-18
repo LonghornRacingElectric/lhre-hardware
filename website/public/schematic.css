@@ -1,0 +1,19 @@
+.sch-root {container-type:inline-size;display:flex;flex-direction:column;height:100%;width:100%;background:#f9f8f4;color:#303132}
+.sch-root svg {flex:1;min-height:0;width:100%;cursor:grab;user-select:none;touch-action:none}
+.sch-root svg:active {cursor:grabbing}
+.sch-root .sch-controls {padding:8px;display:flex;gap:6px;align-items:center;background:white;border-bottom:1px solid #dedede}
+.sch-root .sch-controls :is(button,select,input) {font:inherit;font-size:12px;color:inherit;height:31px;border:1px solid #d4d5d3;border-radius:5px;padding:0 7px;background:white;min-width:0}
+.sch-root .sch-controls select {flex:1;max-width:240px;margin-right:auto}
+.sch-root .sch-controls input {width:110px}
+.sch-root .sch-controls button {flex:none;cursor:pointer}
+.sch-root .sch-controls button:hover {background:#f4ede8;color:#ac4509}
+.sch-root .sch-controls input[aria-invalid=true] {border-color:#b12412}
+.sch-root .sch-click {cursor:pointer}
+.sch-root .sch-click:hover .sch-target {fill:#ffdbad;fill-opacity:.6;stroke:#bd500f;stroke-width:.15}
+.sch-root .sch-active .sch-target {fill:#ffcf75;fill-opacity:.7;stroke:#bd500f;stroke-width:.25}
+.sch-root .sch-pin:hover {stroke:#e87019}
+.sch-root .sch-message {padding:6px 10px;font-size:12px;background:#fff2dc;color:#723609}
+@container (max-width:460px) {
+  .sch-root .sch-controls {padding:6px;gap:4px}
+  .sch-root .sch-controls input {width:76px}
+}

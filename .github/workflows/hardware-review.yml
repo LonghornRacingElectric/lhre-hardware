@@ -1,0 +1,102 @@
+name: Hardware review
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'website/**'
+      - '.github/workflows/hardware-review.yml'
+      - 'Board-Emitting-Vehicle-Outputs/**'
+      - 'Power-Distribution-Unit/**'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'website/**'
+      - '.github/workflows/hardware-review.yml'
+  schedule:
+    # Older hardware branches do not carry this workflow. Scan all branch
+    # histories from the default branch, including commits between polls.
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hardware-review-${{ github.ref == 'refs/heads/main' && 'pages' || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  review:
+    name: Test and review designs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    outputs:
+      publish: ${{ steps.scan.outputs.changed }}
+    steps:
+      # The repository has a legacy gitlink without a .gitmodules entry.
+      # Avoid submodule traversal and credentials by fetching the public refs
+      # directly. Use code only from the triggering commit.
+      - name: Fetch full public history without submodules
+        run: |
+          git init -q
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          git fetch --no-recurse-submodules --tags origin \
+            '+refs/heads/*:refs/remotes/origin/*' "$GITHUB_SHA"
+          git checkout --no-recurse-submodules --detach "$GITHUB_SHA"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check all branch histories against the published dashboard
+        id: scan
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'LonghornRacingElectric/lhre-hardware'
+        run: node website/ci/pages.mjs scan "$RUNNER_TEMP/plan.json"
+      - name: Explain tests-only manual run
+        if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
+        run: |
+          message="Running tests only. Select main to review hardware and publish the dashboard."
+          echo "::notice::$message"
+          echo "$message" >> "$GITHUB_STEP_SUMMARY"
+      - name: Run viewer and reviewer tests
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch' || steps.scan.outputs.changed == 'true'
+        run: npm --prefix website test
+      - name: Set up KiCad and KiCad Happy
+        if: steps.scan.outputs.changed == 'true'
+        run: bash website/ci/setup-tools.sh
+      - name: Reuse successful checks of the same project, commit and tool version
+        if: steps.scan.outputs.changed == 'true'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ${{ runner.temp }}/lhre-data/native
+            ${{ runner.temp }}/lhre-data/reports
+          key: hardware-reports-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: hardware-reports-v1-
+      - name: Review new commits and build a read-only dashboard
+        if: steps.scan.outputs.changed == 'true'
+        env:
+          LHRE_HARDWARE_HOME: ${{ runner.temp }}/lhre-data
+        run: node website/ci/pages.mjs build "$RUNNER_TEMP/plan.json" "$RUNNER_TEMP/site"
+      - name: Upload only the public website
+        if: steps.scan.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    name: Publish team dashboard
+    needs: review
+    if: github.event_name != 'pull_request' && needs.review.outputs.publish == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

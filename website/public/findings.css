@@ -1,0 +1,126 @@
+.kh {
+  --pad: 16px; container-type: inline-size; width: 100%; height: 100%; min-height: 0;
+  display: flex; flex-direction: column; background: white; font-size: 13px; overflow-wrap: anywhere
+}
+.kh [hidden] { display: none }
+.kh-status, .kh-levels, .kh-levels button, .kh-fields, .kh-fields label, .kh-meta, .kh-source,
+.kh-severity, .kh-row, .kh-place, .kh-nav, .kh-target, .kh-pick { display: flex; align-items: center }
+.kh-status { flex: none; gap: 8px; padding: 14px var(--pad) 11px; justify-content: space-between }
+.kh-status h3 span, .kh-status small, .kh-summary, .kh-meta, .kh-empty p, .kh-target small, .kh-nav > span {
+  color: var(--muted); font-size: 12px; font-weight: 450
+}
+.kh-status small { display: block; margin-top: 3px }
+.kh-status .btn { min-height: 31px; padding-inline: 10px; font-size: 12px }
+.kh-index, .kh-detail { display: flex; flex-direction: column; flex: 1; min-height: 0 }
+.kh-scroll { position: relative; flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; overscroll-behavior: contain }
+.kh-filters { padding: 0 var(--pad) 11px }
+.kh-error { --tone: #b43126 }
+.kh-warning { --tone: #975406 }
+.kh-info { --tone: #285f9d }
+.kh-all { --tone: var(--burnt) }
+.kh-levels { gap: 5px }
+.kh-levels button {
+  flex: 1 0 auto; min-height: 30px; border: 1px solid transparent; border-radius: 6px; justify-content: center;
+  gap: 5px; padding: 3px 5px; color: #555b63; font-size: 12px; font-weight: 500; background: #f5f6f6
+}
+.kh-levels button .ico, .kh-levels b, .kh-severity { color: var(--tone) }
+.kh-levels button .ico { width: 14px }
+.kh-levels button:hover { background: #eaecec }
+.kh-levels button[aria-pressed=true] { border-color: #ddaf91; color: var(--burnt); background: var(--tint) }
+.kh-fields { gap: 7px; margin-top: 8px }
+.kh-fields label, .kh select {
+  background: white; border: 1px solid #d7d9da; border-radius: 6px; height: 33px; padding: 0 8px; min-width: 0
+}
+.kh-fields label { gap: 7px; flex: 1; color: var(--muted) }
+.kh-fields input { padding: 0; border: none; min-width: 0; width: 100%; outline: none; color: var(--ink) }
+.kh-fields label:focus-within { outline: 2px solid var(--accent); outline-offset: 1px }
+.kh-fields select { font-size: 12px }
+.kh-summary { background: #f7f8f8; border-block: 1px solid #e8e9e9; padding: 6px var(--pad); font-weight: 530 }
+.kh-notes { padding: 8px var(--pad); border-bottom: 1px solid #ebebeb; color: #635337; background: #fff9e9; font-size: 12px }
+.kh-notes summary { cursor: pointer }
+.kh-notes p { margin-top: 6px }
+.kh ol { padding: 0; margin: 0; list-style: none }
+.kh-row { width: 100%; padding: 12px var(--pad); border-bottom: 1px solid #eceeee; gap: 9px; text-align: left }
+.kh-row:focus-visible, .kh-body:focus-visible { outline-offset: -2px }
+.kh-row:hover, .kh-target:hover { background: #fff8f2 }
+.kh-row:hover > .ico, .kh-target:hover > .ico { color: var(--burnt) }
+.kh-row > .ico, .kh-target > .ico { color: #8a9097 }
+.kh-severity { gap: 5px; text-transform: capitalize; font-weight: 600 }
+.kh-row .kh-severity { align-self: flex-start; margin-top: 1px }
+.kh-row .kh-severity > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.kh-text, .kh-target > span:nth-child(2) { min-width: 0; flex: 1 }
+.kh-text > b {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  font-weight: 600; font-size: 13.5px; line-height: 1.38; letter-spacing: -.12px
+}
+.kh-source { gap: 4px; flex: none }
+.kh-meta { gap: 10px }
+.kh-row .kh-meta { margin-top: 4px; gap: 8px; font-size: 11.5px }
+.kh-meta code, .kh-place span:first-of-type { overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+.kh-meta code { padding-left: 8px; border-left: 1px solid var(--line) }
+.kh-times { font-weight: 600; color: #42494d; white-space: nowrap }
+.kh-place { color: var(--burnt); gap: 5px; margin-top: 4px; font: 12px var(--mono) }
+.kh-nav { gap: 3px; padding: 5px 10px 5px var(--pad); border-block: 1px solid #ebebeb; background: #fbfbfb }
+.kh-nav > span { margin-left: auto; margin-right: 6px }
+.kh-nav [data-kh=back] svg, .kh-nav [data-kh=prev] svg { transform: rotate(180deg) }
+.kh-nav .plain:hover:not(:disabled) { background: #eceeee }
+.kh-body { padding: var(--pad) }
+.kh-body .kh-meta { flex-wrap: wrap; row-gap: 5px }
+.kh-body h3 { font-size: 17px; margin: 10px 0 7px; line-height: 1.36 }
+.kh-method { text-transform: capitalize }
+.kh-body > code { font-size: 12px; color: #4b5056; background: var(--soft); border-radius: 4px; padding: 3px 5px }
+.kh-body p { margin-top: 13px; color: #434a50; line-height: 1.6; white-space: pre-wrap }
+.kh-body h4 { margin: 18px 0 8px; font-size: 13px; font-weight: 620 }
+.kh-body .kh-unlocated { background: #f7f8f8; color: var(--muted); padding: 9px 12px; border-radius: 6px }
+.kh-target {
+  width: 100%; padding: 10px; gap: 10px; text-align: left; margin-top: 6px;
+  border: 1px solid #dedfdf; border-radius: 7px
+}
+.kh-target[aria-current=true] { background: #fff5ed; border-color: #e9b993; color: var(--burnt) }
+.kh-target .kh-source { font-size: 12px }
+.kh-target small { display: block; margin-top: 3px; font-size: 11px }
+.kh-pick { gap: 7px; margin-top: 8px }
+.kh-pick select { flex: 1 }
+.kh-pick .btn { min-height: 33px; padding-inline: 10px }
+.kh-empty { padding: 30px 20px; text-align: center }
+.kh-empty b { font-size: 14px }
+.kh-empty p { margin: 7px auto 12px; max-width: 36ch; font-size: 13px; line-height: 1.55 }
+
+@container (min-width: 332px) and (max-width: 440px) {
+  .kh-levels button .ico { display: none }
+  .kh-levels button { padding-inline: 3px; gap: 4px }
+}
+@container (max-width: 331px) {
+  .kh-levels button:not([data-level=all]) > span {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)
+  }
+}
+@container (max-width: 340px) {
+  .kh-status, .kh-filters, .kh-row, .kh-summary, .kh-nav, .kh-body { --pad: 11px }
+  .kh-fields { gap: 5px }
+  .kh-fields input { font-size: 12px }
+  .kh-fields label, .kh-fields select { padding-inline: 5px; gap: 4px }
+  .kh-status small { font-size: 11px }
+  .kh-levels { gap: 4px }
+  .kh-row { gap: 6px }
+}
+
+.kh-changes {
+  display: flex; align-items: stretch; gap: 2px; padding: 3px; margin-bottom: 9px;
+  border-radius: 8px; background: #eff1f1
+}
+.kh-changes button {
+  flex: 1 1 auto; min-width: 0; padding: 6px 4px; border-radius: 6px;
+  color: #50585e; font-size: 12px; font-weight: 550; line-height: 1.35
+}
+.kh-changes button:hover { color: var(--ink); background: #f8f9f9 }
+.kh-changes button[aria-pressed=true] { background: white; color: var(--burnt); box-shadow: 0 1px 3px #141e2b20 }
+.kh-changes b { margin-left: 2px }
+.kh-new { font-size: 11px; font-weight: 620; border-radius: 4px; background: var(--tint); color: var(--burnt); padding: 1px 5px }
+.kh-summary { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2px 8px }
+.kh-summary > span:last-child { font-size: 11.5px; font-weight: 450 }
+.kh-summary code { color: var(--ink) }
+@container (max-width: 340px) {
+  .kh-changes button { padding-inline: 2px; font-size: 11.5px }
+  .kh-changes b { margin-left: 0 }
+}
