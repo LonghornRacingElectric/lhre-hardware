@@ -67,6 +67,8 @@ nav button[aria-pressed=true]::after {
 .inline:hover { text-decoration: underline }
 .tools { gap: 14px; margin-left: auto }
 #status { font-size: 13px; color: #51575b; gap: 8px }
+.published { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap }
+.published:hover { color: var(--burnt); text-decoration: underline }
 .local-dot, .changed-dot { display: inline-block; background: #238468; height: 7px; width: 7px; border-radius: 50% }
 .repo { padding: 4px 0 4px 19px; border-left: 1px solid var(--line); margin-left: 3px }
 
@@ -388,5 +390,6 @@ button.delta:hover { text-decoration: underline }
 @media (max-width: 760px) {
   #sync-info { padding: 14px 16px }
   #sync-info .sync-actions { width: 100%; justify-content: space-between }
+  #sync-info .sync-actions .btn { padding-inline: 8px }
   .review-outcome { gap: 6px 9px }
 }

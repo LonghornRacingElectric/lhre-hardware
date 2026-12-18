@@ -1,3 +1,5 @@
+export const hosted = Boolean(document.querySelector('meta[name="lhre-hosted"]'));
+
 const paths = {
   boards: 'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
   activity: 'M2 12h5l3-9 5 18 3-9h4',
@@ -44,6 +46,11 @@ export const options = (items, active) => items.map(([value, label]) =>
   `<option value="${h(value)}"${active === value ? ' selected' : ''}>${h(label)}</option>`).join('');
 
 export async function api(path, params = {}, post = false) {
+  if (hosted) {
+    if (post) throw new Error('Published reviews are read-only.');
+    const { hostedApi } = await import('./hosted.js');
+    return hostedApi(path, params);
+  }
   const response = await fetch('/api/' + path + '?' + new URLSearchParams(params),
     post ? { method: 'POST', headers: { 'X-LHRE-Check': '1' } } : {});
   const data = await response.json();

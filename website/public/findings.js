@@ -1,4 +1,4 @@
-import { date, h, icon, options, short, time } from './ui.js';
+import { date, h, hosted, icon, options, short, time } from './ui.js';
 
 const sources = {pcb: 'PCB', schematic: 'Schematic'};
 const levels = {all: 'All', error: 'Errors', warning: 'Warnings', info: 'Info'};
@@ -29,7 +29,7 @@ function status(report) {
     <div><h3>KiCad Happy<span>${h(versionText)}</span></h3>
       <small title="${h([sha,stamp?.toString()].filter(Boolean).join(' · '))}">Advisory${detail ? ' · ' + h(detail) : ''}</small>
     </div>
-    ${available ? `<button type="button" class="btn" data-kh="run" ${state === 'running' ? 'disabled' : ''}>
+    ${!hosted && available ? `<button type="button" class="btn" data-kh="run" ${state === 'running' ? 'disabled' : ''}>
       ${icon('refresh',14)}${label}</button>` : ''}
   </div>`;
 }
@@ -118,10 +118,11 @@ export function mountFindings(container, report, {onJump, onSelect, onPrevious, 
   if (run) run.onclick = () => onRun();
   if (report.state !== 'ready' || (!result.length && !previous)) {
     const [heading, explanation] = report.state === 'running'
-      ? ['Analyzing this commit…', 'Checking the schematic and PCB locally.']
+      ? ['Analyzing this commit…', 'Checking the schematic and PCB.']
       : report.state === 'ready'
       ? ['No findings reported', 'This advisory report does not establish design approval.']
       : report.state === 'error' ? ['Analysis failed', 'No usable report was returned.']
+      : hosted ? ['No published findings report', 'Check the GitHub Actions run in Activity for details.']
       : report.available ? ['No report for this commit', 'Run a local analysis to review PCB and schematic findings.']
       : ['KiCad Happy unavailable', 'Check the Python and scripts paths in your local settings.json. Setup steps are in website/README.md.'];
     shell.insertAdjacentHTML('beforeend', `<div class="kh-scroll">${report.state === 'running' ? '<div class="progress"></div>' : ''}

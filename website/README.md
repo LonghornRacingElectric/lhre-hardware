@@ -1,8 +1,22 @@
 # LHRE Hardware
 
-A local review site for the Power Distribution Unit and Board Emitting Vehicle Outputs. It reads commits from this repository. There is no database, hosted viewer, account, token, build step or npm dependency.
+[Team dashboard](https://longhornracingelectric.github.io/lhre-hardware/) · [Hardware review runs](https://github.com/LonghornRacingElectric/lhre-hardware/actions/workflows/hardware-review.yml)
 
-## Start
+Browse the Power Distribution Unit and Board Emitting Vehicle Outputs directly from committed KiCad designs. Select a board and revision, then open **Findings** or **Connectors** to jump into the layout and schematic. **Activity** shows reviews across branches.
+
+## Team dashboard
+
+GitHub Pages hosts a public, read-only snapshot. The published time links to the exact Actions run. **Saved checks** opens the recorded connector, ERC, DRC and parity results. Use **Refresh** to check for a newer publication. An open tab also checks every three minutes. Local reruns, raw report downloads and native schematic PDF export are available in the local app only.
+
+[Hardware review](../.github/workflows/hardware-review.yml) runs on GitHub-hosted Ubuntu runners. No team laptop, service account, personal token or always-on server is required.
+
+- After the workflow reaches `main`, the schedule requests a scan every 15 minutes, including branches that predate the workflow. GitHub can delay scheduled jobs and [disables them after 60 days of inactivity in public repositories](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule). Relevant pushes to `main` also trigger a build. Maintainers can use **Actions → Hardware review → Run workflow** on `main` to rebuild immediately.
+- The workflow checks out full history with read access. It reads commits from branches as data. Pull request runs test the software without publishing. A separate job has only the Pages and identity permissions needed to deploy the generated site through the `github-pages` environment. Keep that environment restricted to `main` and set **Settings → Pages → Source** to **GitHub Actions**.
+- A scheduled scan compares the current branch histories, metadata and site code with `review-state.json` on the live site. A match skips the tool install, review and deployment. Only history older than the first review pair is deferred. If a push contains multiple design commits, the next scan processes each in order. Branches deleted before a scan may be missed.
+- An updated build runs the regression suite, installs matching KiCad 10.0 packages from the official stable PPA and verifies the KiCad Happy 3.0.2 archive by SHA-256. The runner caches only machine-generated reports from the public checkout. Cache contents must be treated as public. Eviction causes compatible reports to be regenerated from Git.
+- Pages receives the viewer and data derived from public Git history. It excludes the working checkout, private settings, full analyzer output and tool installations. The job summary links each reviewed commit and reports counts. Rule violations are review evidence. A failed build, incomplete check or failed deployment leaves the last successful publication available. Inspect the latest run in Actions if the site looks stale.
+
+## Start locally
 
 Install Node.js 20 or newer and Git. Use a full clone with the main branch and the board history you want to review. Start the site from the repository root. Automatic fetching and review are enabled by default. The KiCad CLI and KiCad Happy are optional and have separate setup steps below.
 

@@ -86,9 +86,9 @@ async function connectors(rev, sha, snapshot, base) {
   return { base, sha, ...compareConnectors(layout, baseline) };
 }
 
-const reviews = createReviews({ snapshotAt, pcb, findingsFor, connectors, cli });
+export const reviews = createReviews({ snapshotAt, pcb, findingsFor, connectors, cli });
 
-async function api(endpoint, params, monitor) {
+export async function api(endpoint, params, monitor) {
   if (endpoint === 'sync' && monitor) await monitor.sync();
   const data = await catalog(endpoint === 'index' && params.get('refresh') === '1');
   if (endpoint === 'index' || endpoint === 'sync') {

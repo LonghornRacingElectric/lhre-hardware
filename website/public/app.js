@@ -1,4 +1,4 @@
-import { api, blob, commit, date, ext, github, h, icon, options, short, time } from './ui.js';
+import { api, blob, commit, date, ext, github, h, hosted, icon, options, short, time } from './ui.js';
 import { mountPCB } from './pcb.js';
 import { mountSchematic } from './schematic.js';
 import { reviewPane, sidebar } from './review-pane.js';
@@ -52,7 +52,13 @@ function select(boardId, revId, sha) {
 const outcome = (r, c) => index.monitor.results[r.project + ':' + c.sha];
 const matches = (job, r, c) => job?.project === r.project && job.sha === c.sha;
 
+function actionsLink(key, text, css = 'inline') {
+  const url = index.hosted?.[key];
+  return ext(url?.startsWith('https://github.com/') ? url : github + '/actions', text + icon('link', 13), css);
+}
+
 function syncButton() {
+  if (hosted) return icon('activity') + 'GitHub Actions' + icon('right', 14);
   const m = index.monitor;
   const label = m.error ? 'Sync issue' : m.active ? 'Reviewing ' + short(m.active.sha)
     : m.enabled ? 'Auto review' : 'Local reviews';
@@ -60,6 +66,10 @@ function syncButton() {
 }
 
 function syncInfo() {
+  if (hosted) return `<div><h3>GitHub Actions reviews</h3>
+    <p>Published ${date(index.checked)} at ${time(index.checked)}. This page checks for updates every three minutes.</p></div>
+    <div class="sync-actions">${actionsLink('workflowUrl', 'Workflow history')}${actionsLink('runUrl', 'View run', 'btn')}
+    <button class="btn" data-act="refresh">${icon('refresh',14)}Refresh</button></div>`;
   const m = index.monitor;
   const last = m.lastFetch ? 'Last fetch at ' + time(m.lastFetch) + '.' : '';
   const info = !m.enabled ? 'Automatic review is off. Refresh reads local branches.'
@@ -78,9 +88,12 @@ function gitStatus() {
   const m = index.monitor;
   const text = m.error ? 'Sync issue' : m.scanning ? 'Checking refs…'
     : m.lastFetch ? 'Fetched ' + time(m.lastFetch) : 'Local Git';
-  $('status').innerHTML = `<span class="local-dot${m.error ? ' paused' : ''}"></span>${h(text)}`;
-  $('status').title = m.error || 'Local refs read at ' + time(index.checked);
-  $('refresh').title = m.remote ? 'Fetch origin and review new commits' : 'Refresh local Git refs';
+  $('status').innerHTML = hosted
+    ? actionsLink('runUrl', 'Published ' + date(index.checked).split(',')[0] + ' · ' + time(index.checked), 'published')
+    : `<span class="local-dot${m.error ? ' paused' : ''}"></span>${h(text)}`;
+  $('status').title = hosted ? 'GitHub Actions run · ' + date(index.checked) + ' at ' + time(index.checked)
+    : m.error || 'Local refs read at ' + time(index.checked);
+  $('refresh').title = hosted ? 'Check for published reviews' : m.remote ? 'Fetch origin and review new commits' : 'Refresh local Git refs';
   $('refresh').setAttribute('aria-label', $('refresh').title);
   if ($('auto')) $('auto').innerHTML = syncButton();
   if ($('sync-info')) $('sync-info').innerHTML = syncInfo();
@@ -104,7 +117,7 @@ function reviewStatus(b, r, c) {
       return `<span title="${x.base ? 'Since ' + short(x.base) + ' · ' + x.newCount + ' new · ' + x.resolvedCount + ' resolved' : 'First report'}">${key === 'parity' ? 'Parity' : key.toUpperCase()} ${x.error + x.warning}</span>`;
     }).join('')}
     ${result.skipped ? `<span>${h(result.skipped)}</span>` : ''}
-    ${result.error ? `<span class="sync-error">${h(result.error)} Retrying.</span>` : ''}
+    ${result.error ? `<span class="sync-error">${h(result.error)}${hosted ? '' : ' Retrying.'}</span>` : ''}
   </div>`;
 }
 
@@ -151,8 +164,8 @@ function heading() {
       </div>
     </div>
     <div class="actions">
-      <button class="btn" data-act="page" data-page="activity" id="auto" title="See review activity and sync status">${syncButton()}</button>
-      <button class="btn primary" data-act="checks">${icon('checks', 17)}Run checks</button>
+      <button class="btn" data-act="page" data-page="activity" id="auto" title="See review activity and status">${syncButton()}</button>
+      <button class="btn primary" data-act="checks">${icon('checks', 17)}${hosted ? 'Saved checks' : 'Run checks'}</button>
     </div>
   </div>
   <nav class="tabs" aria-label="Board details">
@@ -255,7 +268,7 @@ function bar() {
     <button data-act="pcb" aria-pressed="${!sch}">${icon('board')}PCB</button>
     <button data-act="schematic" aria-pressed="${sch}">${icon('schematic')}Schematic</button></div>
     <div class="bar-actions">
-      ${sch && index.kicad && snapshot?.schematic ? `<button class="plain" data-act="plot" title="Open all sheets plotted by KiCad ${h(index.kicad)}">${icon('doc', 15)}PDF</button>` : ''}
+      ${!hosted && sch && index.kicad && snapshot?.schematic ? `<button class="plain" data-act="plot" title="Open all sheets plotted by KiCad ${h(index.kicad)}">${icon('doc', 15)}PDF</button>` : ''}
       ${source ? ext(blob(change.sha, source), '<span class="source-label">Source</span>' + icon('link', 15), 'plain') : ''}
       <button class="plain square" aria-label="${expanded ? 'Restore' : 'Expand'} viewer" title="${expanded ? 'Restore (Esc)' : 'Expand viewer'}" data-act="expand">${icon(expanded ? 'collapse' : 'expand', 17)}</button>
     </div>`;
@@ -508,9 +521,10 @@ async function refresh(manual = false) {
   let failed = false;
   $('refresh').disabled = true;
   try {
-    const next = manual && index?.monitor.enabled ? await api('sync', {}, true)
-      : await api('index', manual ? { refresh: 1 } : {});
+    const next = !hosted && manual && index?.monitor.enabled ? await api('sync', {}, true)
+      : await api('index', manual || hosted ? { refresh: 1 } : {});
     const first = !index;
+    const published = hosted && !first && index.checked !== next.checked;
     const same = index && JSON.stringify(next.boards) === JSON.stringify(index.boards);
     const oldResult = rev && outcome(rev, change);
     const monitorChanged = JSON.stringify(index?.monitor) !== JSON.stringify(next.monitor);
@@ -537,17 +551,20 @@ async function refresh(manual = false) {
           $('main').insertAdjacentHTML('afterbegin', heading());
         }
       }
-      if (!same || monitorChanged) {
+      if (!same || monitorChanged || published) {
         if (page === 'activity') {
           const filter = $('filter').value;
           $('events').innerHTML = timeline(activity().filter(({b}) => filter === 'all' || b.id === filter), true);
         }
         if (page === 'history') $('events').innerHTML = timeline(rev.history.map(c => ({ b: board, r: rev, c })), false);
         const result = outcome(rev, change);
-        if (result?.when && result.when !== oldResult?.when) pane?.refresh();
+        if (published || (result?.when && result.when !== oldResult?.when)) pane?.refresh();
       }
     }
-    if (!first && (!same || manual)) notify(next.monitor.error || (same ? 'Branches checked. No new designs.' : 'Branch history updated.'));
+    if (!first && (!same || manual || published)) {
+      if (hosted) notify(published || !same ? 'Published reviews updated.' : 'No newer review published.');
+      else notify(next.monitor.error || (same ? 'Branches checked. No new designs.' : 'Branch history updated.'));
+    }
   } catch (err) {
     if (!board) $('main').innerHTML = blank(err.message + ' Use Refresh to retry.');
     failed = true;
@@ -571,9 +588,9 @@ function previousFinding(sha, id) {
   navigate('review', true);
 }
 
-function openFindings() {
+function openFindings(panel = 'findings') {
   if (page !== 'review') navigate('review');
-  pane?.show('findings');
+  pane?.show(panel);
   $('review-side')?.scrollIntoView({ block: 'nearest' });
 }
 
@@ -648,6 +665,6 @@ document.addEventListener('change', ({ target }) => {
 document.addEventListener('keydown', e => { if (expanded && e.key === 'Escape') expand(); });
 $('refresh').innerHTML = icon('refresh', 16);
 $('repo').innerHTML = icon('github', 21);
-setInterval(() => { if (!document.hidden) refresh(); }, 6000);
+setInterval(() => { if (!document.hidden) refresh(); }, hosted ? 180000 : 6000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
 refresh(false);

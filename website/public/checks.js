@@ -1,4 +1,4 @@
-import { api, commit, h, icon, time } from './ui.js';
+import { api, commit, date, h, hosted, icon, time } from './ui.js';
 
 const dialog = document.getElementById('checks');
 let context, busy;
@@ -35,7 +35,7 @@ function summary(result) {
       ? `${result.changed} assignments changed since ${commit(result.base)}.`
       : 'No previous populated layout for comparison.'}</p>`;
   }
-  return `<p>Completed at ${time(result.when)} with KiCad ${h(result.version)}</p>${details(result)}
+  return `<p>Completed ${hosted ? date(result.when) + ' ' : ''}at ${time(result.when)} with KiCad ${h(result.version)}</p>${details(result)}
     ${result.parity ? `<h3>Schematic parity</h3>${details(result.parity)}` :
       result.kind === 'drc' ? '<p>No schematic parity report available.</p>' : ''}`;
 }
@@ -81,13 +81,56 @@ function render() {
     </div>`;
 }
 
+async function showPublished(data) {
+  const {params, title, base} = data;
+  dialog.innerHTML = `<div class="dialog-title"><h2 id="check-title">Saved checks</h2>
+    <button class="plain square" id="close-checks" aria-label="Close checks">${icon('close', 20)}</button></div>
+    <div class="check-body">
+      <div class="meta"><b>${h(title)}</b>${commit(params.sha)}</div>
+      <div id="published-checks" aria-live="polite"><p>Loading saved checks…</p></div>
+    </div>`;
+  dialog.showModal();
+  dialog.scrollTop = 0;
+  // A missing native report must not hide available advisory or connector results.
+  const [native, pins, advisory] = await Promise.allSettled([
+    api('checks', params),
+    api('review', {...params, ...(base ? {base} : {})}),
+    data.report || api('findings', params)
+  ]);
+  if (context !== data || !dialog.open) return;
+  const check = kind => {
+    const result = native.value?.[kind];
+    return result?.sha === params.sha ? summary(result) : '<p>No report published for this commit.</p>';
+  };
+  const report = advisory.value;
+  const ready = report?.sha === params.sha && report.state === 'ready';
+  dialog.querySelector('#published-checks').innerHTML = `
+    <section class="check-section">
+      <div class="check-start"><h3>KiCad Happy</h3>
+        <button class="btn" id="open-findings">Findings ${icon('right',14)}</button></div>
+      ${ready ? `<p>${report.findings.length} findings · ${date(report.when)} at ${time(report.when)}</p>
+        ${report.comparison ? `<div class="review-diff">Since ${commit(report.comparison.sha)} ·
+          ${report.comparison.newCount} new · ${report.comparison.resolvedCount} resolved</div>` : ''}`
+        : '<p>No advisory report published for this commit.</p>'}
+    </section>
+    <section class="check-section">
+      <div class="check-start"><h3>Connector assignments</h3>
+        <button class="btn" id="open-connectors">Connectors ${icon('right',14)}</button></div>
+      ${pins.value?.sha === params.sha ? summary(pins.value) : '<p>No connector comparison available.</p>'}
+    </section>
+    <section class="check-section"><h3>Electrical rules (ERC)</h3>${check('erc')}</section>
+    <section class="check-section"><h3>Design rules (DRC)</h3>${check('drc')}</section>
+    <p>GitHub Actions publishes these reports. Resolved means the issue was absent from this run. Checks do not grant design approval.</p>`;
+}
+
 dialog.addEventListener('click', async e => {
   if (e.target.closest('#close-checks')) dialog.close();
-  if (e.target.closest('#open-findings')) {
+  if (e.target.closest('#open-findings, #open-connectors')) {
     dialog.close();
-    context.openFindings();
+    context.openFindings(e.target.closest('#open-connectors') ? 'connectors' : 'findings');
     return;
   }
+  if (hosted) return;
   const kind = e.target.closest('[data-check]')?.dataset.check;
   if (!kind || busy) return;
   const { params, base } = context;
@@ -115,6 +158,7 @@ dialog.addEventListener('click', async e => {
 
 export async function showChecks(data) {
   context = data;
+  if (hosted) return showPublished(data);
   data.loading = Boolean(data.kicad);
   render();
   dialog.showModal();
@@ -135,6 +179,7 @@ export async function showChecks(data) {
 }
 
 export async function nativePlot(button, params, notify) {
+  if (hosted) return;
   const label = button.innerHTML;
   button.disabled = true;
   button.textContent = 'Plotting…';

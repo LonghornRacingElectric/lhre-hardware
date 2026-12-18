@@ -1,4 +1,4 @@
-import { api, icon } from './ui.js';
+import { api, hosted, icon } from './ui.js';
 import { mountFindings } from './findings.js';
 
 // A job belongs to a project snapshot, even if the user navigates while it runs.
@@ -76,7 +76,7 @@ export function reviewPane(host, params, { initialPanel, initialIssue, initialFi
     const empty = { ...params, available: report?.available ?? true, version: report?.version,
       findings: [], diagnostics: [], rawCount: 0 };
     try {
-      if (run && !jobs.has(key)) {
+      if (!hosted && run && !jobs.has(key)) {
         const job = api('check', { ...params, kind: 'advisory' }, true).finally(() => jobs.delete(key));
         jobs.set(key, job);
       }
