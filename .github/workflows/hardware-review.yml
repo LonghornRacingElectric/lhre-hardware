@@ -2,7 +2,7 @@ name: Hardware review
 
 on:
   push:
-    branches: [main, codex/lhre-hardware-dashboard]
+    branches: [main]
     paths:
       - 'website/**'
       - '.github/workflows/hardware-review.yml'
@@ -50,7 +50,7 @@ jobs:
           package-manager-cache: false
       - name: Check all branch histories against the published dashboard
         id: scan
-        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/codex/lhre-hardware-dashboard')
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'LonghornRacingElectric/lhre-hardware'
         run: node website/ci/pages.mjs scan "$RUNNER_TEMP/plan.json"
       - name: Run viewer and reviewer tests
         if: github.event_name == 'pull_request' || steps.scan.outputs.changed == 'true'
