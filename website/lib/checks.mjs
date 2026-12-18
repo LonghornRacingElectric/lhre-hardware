@@ -73,7 +73,7 @@ export function summarize(kind, report, parity = false) {
       if (!groups.has(key)) groups.set(key, { severity: v.severity, type: v.type, issues: [] });
       groups.get(key).issues.push({
         sheet, message: v.description,
-        items: (v.items ?? []).map(i => ({ text: i.description, x: i.pos?.x, y: i.pos?.y }))
+        items: (v.items ?? []).map(i => ({ uuid: i.uuid, text: i.description, x: i.pos?.x, y: i.pos?.y }))
       });
     }
   }

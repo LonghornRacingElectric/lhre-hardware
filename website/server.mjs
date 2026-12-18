@@ -6,13 +6,15 @@ import { getIndex, getSnapshot, readFileAt } from './lib/repository.mjs';
 import { parsePCB } from './lib/pcb.mjs';
 import { parseSchematic } from './lib/schematic.mjs';
 import { compareConnectors } from './lib/connectors.mjs';
-import { findKiCad, runCheck, plotSchematic } from './lib/checks.mjs';
-import { configuration, analyze, readReport } from './lib/report-store.mjs';
+import { findKiCad, plotSchematic } from './lib/checks.mjs';
+import { home, configuration, analyze, readReport } from './lib/report-store.mjs';
+import { createMonitor } from './lib/monitor.mjs';
+import { createReviews, toolSignature } from './lib/reviews.mjs';
 import { normalizeFindings } from './lib/findings.mjs';
 
 const types = { html: 'text/html', js: 'text/javascript', css: 'text/css', svg: 'image/svg+xml' };
 const cli = findKiCad();
-let running = false;
+let manualJob = false;
 const problem = (status, message) => Object.assign(new Error(message), { status });
 
 // Cache immutable snapshots and join simultaneous requests for the same object.
@@ -75,9 +77,23 @@ async function catalog(refresh) {
   return refreshing;
 }
 
-async function api(endpoint, params) {
+async function connectors(rev, sha, snapshot, base) {
+  const previous = base ? await snapshotAt(rev.pcb, base) : null;
+  const [layout, baseline] = await Promise.all([
+    snapshot.pcb ? pcb(sha, snapshot.pcb) : null,
+    previous?.pcb ? pcb(base, previous.pcb) : null
+  ]);
+  return { base, sha, ...compareConnectors(layout, baseline) };
+}
+
+const reviews = createReviews({ snapshotAt, pcb, findingsFor, connectors, cli });
+
+async function api(endpoint, params, monitor) {
+  if (endpoint === 'sync' && monitor) await monitor.sync();
   const data = await catalog(endpoint === 'index' && params.get('refresh') === '1');
-  if (endpoint === 'index') return data;
+  if (endpoint === 'index' || endpoint === 'sync') {
+    return { ...data, monitor: monitor?.status() || { enabled: false, results: {}, queued: [] } };
+  }
   const board = data.boards.find(b => b.id === params.get('board'));
   const rev = board?.revisions.find(r => r.id === params.get('rev'));
   const sha = params.get('sha');
@@ -90,6 +106,11 @@ async function api(endpoint, params) {
     const file = params.get('file');
     if (!snapshot.schematic || !snapshot.files.includes(file)) throw problem(404, 'Sheet unavailable at this commit.');
     return sheet(sha, posix.join(posix.dirname(snapshot.schematic), file));
+  }
+  if (endpoint === 'checks') {
+    const config = await configuration();
+    const [erc, drc] = await Promise.all(['erc', 'drc'].map(kind => reviews.native(config, rev, sha, snapshot, kind)));
+    return { erc, drc };
   }
   if (endpoint === 'findings' || endpoint === 'report') {
     const config = await configuration();
@@ -104,7 +125,7 @@ async function api(endpoint, params) {
       if (!record || !['schematic', 'pcb'].includes(source)) throw problem(404, 'No matching report.');
       return record.reports[source];
     }
-    return findingsFor(config, sha, snapshot, record);
+    return reviews.advisory(config, rev, sha, snapshot, record);
   }
   if (endpoint === 'check' || endpoint === 'plot') {
     const kind = endpoint === 'plot' ? 'plot' : params.get('kind');
@@ -113,23 +134,23 @@ async function api(endpoint, params) {
     const installed = config ? config.tools : await cli;
     if (!installed) throw problem(503, kind === 'advisory' ? 'Local analysis tools are not configured.' :
       'KiCad CLI was not found. Set KICAD_CLI and restart the server.');
-    if (running) throw problem(409, 'A local check is already running. Try again after it finishes.');
-    running = true;
+    if (manualJob) throw problem(409, 'Another manual check is already running. Try again after it finishes.');
+    manualJob = true;
     try {
       if (kind === 'advisory') {
         const layout = await pcb(sha, snapshot.pcb);
         if (!layout.footprints.length) throw problem(422, 'This commit has no populated layout for paired analysis.');
-        const record = await analyze(config, sha, snapshot);
-        return await findingsFor(config, sha, snapshot, record);
+        const record = await reviews.exclusive(() => analyze(config, sha, snapshot));
+        return await reviews.advisory(config, rev, sha, snapshot, record);
       }
-      if (kind === 'plot') return await plotSchematic(installed, sha, snapshot);
-      return await runCheck(installed, kind, sha, snapshot);
+      if (kind === 'plot') return await reviews.exclusive(() => plotSchematic(installed, sha, snapshot));
+      return await reviews.native(await configuration(), rev, sha, snapshot, kind, true);
     } catch (err) {
       if (err.status) throw err;
       console.error(kind, 'failed', err.message);
       if (kind === 'advisory') throw problem(422, 'Local advisory analysis failed. Check the configured scripts and Python version.');
       throw problem(422, 'KiCad could not complete the check. Verify the selected design, libraries and CLI version.');
-    } finally { running = false; }
+    } finally { manualJob = false; }
   }
   if (endpoint === 'pcb') {
     return { snapshot, layout: snapshot.pcb ? await pcb(sha, snapshot.pcb) : null };
@@ -139,16 +160,22 @@ async function api(endpoint, params) {
   if (base && base !== change?.parent && !rev.history.some(c => c.sha === base)) {
     throw problem(404, 'Comparison commit unavailable for this revision.');
   }
-  const previous = base ? await snapshotAt(rev.pcb, base) : null;
-  const [layout, baseline] = await Promise.all([
-    snapshot.pcb ? pcb(sha, snapshot.pcb) : null,
-    previous?.pcb ? pcb(base, previous.pcb) : null
-  ]);
-  return { base, sha, ...compareConnectors(layout, baseline) };
+  return connectors(rev, sha, snapshot, base);
 }
 
-export function createApp() {
-  return createServer(async (req, res) => {
+// Only the standalone server starts the watcher. Importing the app for a
+// test or embedding never initiates a network request or launches a review.
+export function createApp({ automatic = false, remote = true } = {}) {
+  const monitor = automatic ? createMonitor({
+    directory: home,
+    fetch: remote ? undefined : null,
+    async discover() {
+      const { boards } = await catalog(true);
+      return { boards, signature: toolSignature(await configuration(), await cli) };
+    },
+    review: reviews.review
+  }) : null;
+  const server = createServer(async (req, res) => {
     res.setHeader('Cache-Control', 'no-store');
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Referrer-Policy', 'no-referrer');
@@ -163,12 +190,12 @@ export function createApp() {
         throw problem(403, 'Local requests only.');
       }
       const { pathname, searchParams } = new URL(req.url, 'http://' + host);
-      if (pathname === '/api/check' || pathname === '/api/plot') {
+      if (['/api/check', '/api/plot', '/api/sync'].includes(pathname)) {
         if (req.method !== 'POST' || req.headers['x-lhre-check'] !== '1' ||
           (req.headers.origin && req.headers.origin !== 'http://' + host)) throw problem(403, 'Use the local check controls.');
       } else if (req.method !== 'GET') throw problem(405, 'Read-only endpoint.');
       if (pathname.startsWith('/api/')) {
-        const result = await api(pathname.slice(5), searchParams);
+        const result = await api(pathname.slice(5), searchParams, monitor);
         if (pathname === '/api/report') {
           const name = [searchParams.get('board'), searchParams.get('sha').slice(0, 7), searchParams.get('source')].join('-');
           res.setHeader('Content-Disposition', 'attachment; filename="' + name + '.json"');
@@ -186,10 +213,17 @@ export function createApp() {
       send(err.status || 500, { error: err.status ? err.message : 'Could not read this Git snapshot. See the server log for details.' });
     }
   });
+  if (monitor) {
+    server.on('listening', () => monitor.start());
+    server.on('close', () => monitor.stop());
+  }
+  return server;
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const port = Number(process.env.PORT || 8765);
   if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Invalid PORT');
-  createApp().listen(port, '127.0.0.1', () => console.log('LHRE Hardware  http://127.0.0.1:' + port));
+  const automatic = process.env.LHRE_AUTO_REVIEW !== '0';
+  const remote = process.env.LHRE_FETCH !== '0';
+  createApp({ automatic, remote }).listen(port, '127.0.0.1', () => console.log('LHRE Hardware  http://127.0.0.1:' + port));
 }

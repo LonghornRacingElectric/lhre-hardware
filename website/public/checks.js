@@ -5,16 +5,25 @@ let context, busy;
 const reports = new Map();
 
 function details(result) {
-  const { totals, groups } = result;
-  return `<div class="totals">${totals.error} errors · ${totals.warning} warnings</div>` +
-    groups.map(group => `<details class="violations">
-      <summary><span class="${h(group.severity)}">${h(group.severity)}</span>
-        ${h(group.type.replaceAll('_', ' '))} (${group.issues.length})</summary>
-        ${group.issues.map(v => `<div class="issue"><b>${h(v.message)}</b>
-          ${v.sheet ? `<span>Sheet ${h(v.sheet)}</span>` : ''}
-          ${v.items.map(i => `<span>${h(i.text)}${Number.isFinite(i.x) ? ` · ${i.x.toFixed(2)}, ${i.y.toFixed(2)} mm` : ''}</span>`).join('')}
-        </div>`).join('')}
-      </details>`).join('');
+  const { totals, groups, comparison } = result;
+  const rows = list => list.map(group => `<details class="violations">
+    <summary><span class="${h(group.severity)}">${h(group.severity)}</span>
+      ${h(group.type.replaceAll('_', ' '))} (${group.issues.length})</summary>
+      ${group.issues.map(v => `<div class="issue">${v.change === 'new' ? '<span class="delta new">New</span>' : ''}<b>${h(v.message)}</b>
+        ${v.sheet ? `<span>Sheet ${h(v.sheet)}</span>` : ''}
+        ${v.items.map(i => `<span>${h(i.text)}${Number.isFinite(i.x) ? ` · ${i.x.toFixed(2)}, ${i.y.toFixed(2)} mm` : ''}</span>`).join('')}
+      </div>`).join('')}
+    </details>`).join('');
+  const current = `<div class="totals">${totals.error} errors · ${totals.warning} warnings</div>`;
+  if (!comparison) return current + rows(groups);
+  const added = groups.map(g => ({ ...g, issues: g.issues.filter(v => v.change === 'new') })).filter(g => g.issues.length);
+  const changes = (label, count, list) => count ?
+    `<details class="review-diff"><summary>${count} ${label}</summary>${rows(list)}</details>` :
+    `<div class="review-diff">0 ${label}</div>`;
+  return current + `<div class="review-diff">Since ${commit(comparison.sha)} · ${comparison.unchangedCount} still present</div>` +
+    changes('new', comparison.newCount, added) +
+    changes('resolved in this report', comparison.resolvedCount, comparison.resolved) +
+    `<details class="review-diff"><summary>All current issues</summary>${rows(groups)}</details>`;
 }
 
 function summary(result) {
@@ -32,15 +41,15 @@ function summary(result) {
 }
 
 function reportKey(kind) {
-  return context.params.board + context.params.sha + kind + (kind === 'pins' ? context.base : '');
+  return context.params.board + context.params.rev + context.params.sha + kind + (kind === 'pins' ? context.base : '');
 }
 
 function render() {
-  const { params, title, kicad } = context;
+  const { params, title, kicad, loading, loadError } = context;
   const checks = [
     ['pins', 'Connector assignments', 'Compare numbered connector pads against the selected baseline.'],
     ['erc', 'Electrical rules (ERC)', 'Run KiCad on the full schematic hierarchy.'],
-    ['drc', 'Design rules (DRC)', 'Check saved copper zones and layout rules. KiCad 10 also checks schematic parity.']
+    ['drc', 'Design rules (DRC)', 'Includes layout rules and saved zones. Missing connections are compared by count per net because KiCad can vary the endpoints.']
   ];
   const report = context.report;
   const download = source => '/api/report?' + new URLSearchParams({ ...params, source });
@@ -50,12 +59,13 @@ function render() {
     <div class="meta"><b>${h(title)}</b>${commit(params.sha)}</div>
     <p>${kicad ? 'KiCad ' + h(kicad) + ' runs on a temporary copy of this commit. Library settings can affect findings.' :
     'KiCad CLI unavailable. Set KICAD_CLI to the executable path and restart to enable ERC and DRC.'}</p>
+    ${loading ? '<p>Loading saved checks…</p>' : loadError ? '<p class="error">Could not load saved checks.</p>' : ''}
     ${checks.map(([kind, heading, description]) => {
       const key = reportKey(kind);
       const result = reports.get(key);
       return `<section class="check-section"><div class="check-start"><div>
         <h3>${heading}</h3><p>${description}</p></div>
-        <button class="btn" data-check="${kind}" ${busy || (['erc', 'drc'].includes(kind) && !kicad) ? 'disabled' : ''}>
+        <button class="btn" data-check="${kind}" ${busy || (['erc', 'drc'].includes(kind) && (!kicad || loading)) ? 'disabled' : ''}>
           ${busy === key ? 'Running…' : result ? 'Rerun' : 'Run'}</button></div>
           ${busy === key ? '<div class="progress"></div>' : summary(result)}</section>`;
     }).join('')}
@@ -67,7 +77,7 @@ function render() {
         <a class="inline" href="${h(download('schematic'))}">Schematic JSON</a> ·
         <a class="inline" href="${h(download('pcb'))}">PCB JSON</a></p>` : ''}
     </section>
-    <p>ERC and DRC results stay in this tab. Checks do not grant design approval.</p>
+    <p>Checks are saved on this computer. Resolved means the issue was absent from this run. These checks do not grant design approval.</p>
     </div>`;
 }
 
@@ -103,11 +113,25 @@ dialog.addEventListener('click', async e => {
   }
 });
 
-export function showChecks(data) {
+export async function showChecks(data) {
   context = data;
+  data.loading = Boolean(data.kicad);
   render();
   dialog.showModal();
   dialog.scrollTop = 0;
+  if (!data.loading) return;
+  try {
+    const saved = await api('checks', data.params);
+    if (context !== data) return;
+    for (const kind of ['erc', 'drc']) {
+      if (saved[kind]?.sha === data.params.sha) reports.set(reportKey(kind), saved[kind]);
+      else reports.delete(reportKey(kind));
+    }
+  } catch { data.loadError = true; }
+  finally {
+    data.loading = false;
+    if (context === data && dialog.open) render();
+  }
 }
 
 export async function nativePlot(button, params, notify) {

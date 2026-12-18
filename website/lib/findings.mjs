@@ -220,6 +220,7 @@ export function normalizeFindings(reports, layout, sheets = {}) {
         .filter(line => line && line !== title).join('\n\n');
       const severity = ['error', 'warning', 'info'].includes(f.severity) ? f.severity : 'info';
       distinct.set(id, { id, source, severity, rule, title, detail, confidence: text(f.confidence),
+        scope: text(f.side) || text(f.parameter),
         targets: resolve(f, source, index, reports.schematic), occurrences: 1 });
     }
   }

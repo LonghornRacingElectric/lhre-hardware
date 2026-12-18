@@ -43,7 +43,12 @@ test('HTTP review reads immutable Git snapshots and limits file and check reques
   t.after(() => server.close());
   const url = 'http://127.0.0.1:' + server.address().port + '/api/';
   const request = (route, params = {}, options) => fetch(url + route + '?' + new URLSearchParams(params), options);
-  const { boards } = await (await request('index')).json();
+  const { boards, monitor } = await (await request('index')).json();
+  assert.equal(monitor.enabled, false);
+  assert.equal((await request('sync')).status, 403);
+  assert.equal((await request('sync', {}, { method: 'POST' })).status, 403);
+  assert.equal((await request('sync', {}, { method: 'POST',
+    headers: { origin: 'https://example.invalid', 'x-lhre-check': '1' } })).status, 403);
   assert.ok(boards.length);
   for (const board of boards) {
     for (const rev of board.revisions.filter(r => ['pdu-revb','pdu-main','bevo-main'].includes(r.id))) {
@@ -64,6 +69,26 @@ test('HTTP review reads immutable Git snapshots and limits file and check reques
         assert.ok(['ready', 'missing', 'error'].includes(findings.state));
         assert.equal((await request('report', { ...params, source: '../settings.json' })).status, 404);
         assert.equal((await request('findings', { ...params, sha: 'main' })).status, 404);
+        const saved = await (await request('checks', params)).json();
+        for (const check of [saved.erc, saved.drc].filter(Boolean)) {
+          assert.equal(check.sha, sha);
+          const diff = check.comparison;
+          if (diff) {
+            assert.equal(diff.newCount + diff.unchangedCount, check.totals.error + check.totals.warning);
+            assert.equal(diff.resolvedCount, diff.resolved.reduce((n, g) => n + g.issues.length, 0));
+          }
+        }
+        if (findings.comparison) {
+          const diff = findings.comparison;
+          assert.notEqual(diff.sha, sha);
+          assert.ok(rev.history.some(c => c.sha === diff.sha));
+          const previous = await (await request('findings', { ...params, sha: diff.sha })).json();
+          assert.equal(diff.newCount, findings.findings.filter(f => f.change === 'new').length);
+          assert.equal(diff.newCount + diff.unchangedCount, findings.findings.length);
+          assert.equal(diff.resolvedCount + diff.unchangedCount, previous.findings.length);
+          assert.equal(diff.resolved.length, diff.resolvedCount);
+          assert.ok(diff.resolved.every(item => previous.findings.some(old => old.id === item.id)));
+        }
         if (findings.state === 'ready') {
           let total = 0;
           for (const source of ['pcb', 'schematic']) {

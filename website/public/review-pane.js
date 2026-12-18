@@ -4,10 +4,10 @@ import { mountFindings } from './findings.js';
 // A job belongs to a project snapshot, even if the user navigates while it runs.
 const jobs = new Map();
 
-export function reviewPane(host, params, { initialPanel, initialIssue, onLocation, onSelect, notify }) {
+export function reviewPane(host, params, { initialPanel, initialIssue, initialFilters, onPrevious, onLocation, onSelect, notify }) {
   const key = new URLSearchParams(params).toString();
   let disposed = false, list, report, request = 0;
-  let selectedId = initialIssue, panel = initialPanel, lastTarget, filters;
+  let selectedId = initialIssue, panel = initialPanel, lastTarget, filters = initialFilters;
   const findings = host.querySelector('#findings');
   const connectors = host.querySelector('#inspector');
   const status = host.querySelector('#run-status');
@@ -19,6 +19,9 @@ export function reviewPane(host, params, { initialPanel, initialIssue, onLocatio
     else query.delete('panel');
     if (selectedId && panel === 'findings') query.set('issue', selectedId);
     else query.delete('issue');
+    const change = list?.getFilters?.().change ?? filters?.change;
+    if (panel === 'findings' && (change === 'new' || change === 'resolved')) query.set('change', change);
+    else query.delete('change');
     history.replaceState(null, '', '?' + query);
   }
 
@@ -51,7 +54,7 @@ export function reviewPane(host, params, { initialPanel, initialIssue, onLocatio
       notify('This finding is absent from the current report.');
     }
     list = mountFindings(findings, result, {
-      selectedId, filters,
+      selectedId, filters, onPrevious, onFilter: updateLink,
       onSelect(id) {
         if (disposed || findings.hidden) return;
         selectedId = id;
@@ -64,6 +67,7 @@ export function reviewPane(host, params, { initialPanel, initialIssue, onLocatio
       },
       onRun() { load(true); }
     });
+    updateLink();
   }
 
   async function load(run) {
@@ -104,6 +108,10 @@ export function reviewPane(host, params, { initialPanel, initialIssue, onLocatio
   load(false);
   return {
     show,
+    getFilters: () => list?.getFilters?.() || filters,
+    refresh() {
+      if (!jobs.has(key)) load(false);
+    },
     markTarget(target) {
       if (target) lastTarget = target;
       list?.markTarget?.(target);

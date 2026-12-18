@@ -4,13 +4,30 @@ A local review site for the Power Distribution Unit and Board Emitting Vehicle O
 
 ## Start
 
-Install Node.js 20 or newer and Git. Run from the repository root.
+Install Node.js 20 or newer and Git. Use a full clone with the main branch and the board history you want to review. Start the site from the repository root. Automatic fetching and review are enabled by default. The KiCad CLI and KiCad Happy are optional and have separate setup steps below.
 
 ```sh
 node website/server.mjs
 ```
 
 Open [127.0.0.1:8765](http://127.0.0.1:8765). Use Ctrl+C to stop a foreground run. For server development, `node --watch website/server.mjs` restarts on server edits. Browser files only need a page reload. Set `PORT` to change the port. Run `npm --prefix website test` for the regression suite.
+
+## Continuous review
+
+By default the Node server fetches branch heads from `origin` at startup and every 60 seconds while it runs. The browser can be closed. The server updates `refs/remotes/origin/*` without switching branches, touching the working files, publishing changes or prompting for credentials. The site reads local branches too. It skips uncommitted edits. If the fetch fails, **Activity** shows a warning and the reviewer continues with local refs. **Fetch now** requests an immediate scan.
+
+- Start this only in a trusted checkout with a trusted remote. Automatic checks run installed tools on fetched design files in temporary directories. Use `LHRE_FETCH=0` for local refs only or `LHRE_AUTO_REVIEW=0` to disable the worker and fetching entirely. Set these in the environment before starting the server.
+- The first scan schedules each distinct project's current design commit and its immediate predecessor where available. Subsequent scans queue unseen design commits in ancestry order, including intermediate commits in one push. The worker catches up on restart for commits still present in the tracked histories. A branch created and deleted between fetches can escape the scan. Fetching leaves stale tracking refs in place.
+- Each project and commit is reviewed once across shared branch histories. The worker checks connector assignments, runs KiCad Happy if configured, and runs available native ERC, DRC and KiCad 10 parity checks. It skips PCB checks for an empty layout. Jobs run sequentially, reuse compatible saved results and retry failures after five minutes. A tool upgrade can trigger a fresh review.
+- The worker saves its progress in `monitor.json` alongside `settings.json`, KiCad Happy reports in `reports/` and native checks in `native/`. The default data directory is `%USERPROFILE%\AppData\Local\LHRE Hardware` on Windows and `~/.local/share/lhre-hardware` elsewhere. Set `LHRE_HARDWARE_HOME` for a separate cache, for example when using a different clone. Run a single reviewer per data directory.
+
+### Read changes
+
+**Findings** shows **All current**, **New** and **Resolved** when there is an earlier compatible review. The baseline is the last successfully reviewed design ancestor for the same project and tool version. Merge comparisons prefer first-parent history. A first report is a baseline. A KiCad Happy run with diagnostics is excluded from change comparisons. Changing the connector comparison has no effect on review history.
+
+The URL retains the selected commit and **New** or **Resolved** filter when you reload it. Click a new finding to inspect the current design. A resolved finding opens the previous commit, where the evidence and geometry still exist. **Back to resolved** restores the list and filters. For example, compare PDU Rev B `42fe690` with `6aafddd` and search for `D10` under **Resolved**. The earlier report flags a D10/R22 courtyard overlap. **Run checks** shows native changes separately, including the previous messages for resolved items.
+
+“Resolved” means absent in the later report. Confirm any fix against the design. KiCad Happy comparisons use the rule and its affected parts, pins, nets or scope, with tracking IDs as tie-breakers. Native checks use rule, sheet and item UUIDs where available, with text or affected nets for some rules. KiCad can choose different endpoints for the same missing connection. DRC compares the number of missing connections on each exact net, so it can miss an endpoint change if the count stays constant. Renames, library differences, changed report wording and analyzer heuristics can affect matching. Results are local and do not set GitHub review or release status.
 
 ## Try a review
 
@@ -22,9 +39,8 @@ Open [127.0.0.1:8765](http://127.0.0.1:8765). Use Ctrl+C to stop a foreground ru
 
 ## Where the data comes from
 
-- The server reads local `main`, `origin/main` and local branches, remote-tracking refs and tags whose names contain a PDU or BEVO identifier. Project paths are in `lib/repository.mjs`. Rev A and Rev B are separate PDU projects. Matching project trees collapse into one design with aliases where applicable. A branch named Rev B does not itself establish a new BEVO revision.
+- All local and origin branches are scanned for changes in the known project directories, regardless of branch name. Project paths are in `lib/repository.mjs`. The two PDU revisions have distinct histories. Identical branch histories collapse into aliases, and branches carrying only an older copy of main are skipped. A new BEVO revision requires actual design changes. Local board-named tags are shown separately and do not trigger reviews.
 - The main header identifies the selected design commit. Requirements shows the ref tip separately, including board-level metadata from that tip. Activity timestamps are Git author dates. Source links point to GitHub and can be unavailable for local-only commits.
-- **Refresh** rereads local Git refs. **Watch** checks them every 45 seconds while this tab is open. It does not poll GitHub or infer pushes. To bring down newer remote-tracking refs, run `git fetch origin` yourself and refresh. Nothing in the server fetches, checks out, stages or edits designs. Uncommitted edits are excluded.
 - Connector comparison matches J, P or X followed by digits, then groups nonempty pad numbers by reference and compares their net names. It ignores unnumbered mechanical holes, folds repeated copper for the same pin, and retains hierarchical paths. Renames can appear as reassignments. This is not an electrical-equivalence or harness-continuity check.
 - The interactive previews render source geometry locally. The PCB uses saved zone fills, sampled arcs and simplified graphics, omits silkscreen text, and can initially hide parts outside the board outline. Search or pan to inspect those parts. The schematic approximates type, pin styles and graphics. Cross-probing uses references, sheet filenames and pad numbers. Symbols without a matching footprint or visible pin may have no target. Early commits may contain empty KiCad files.
 
@@ -32,7 +48,7 @@ Open [127.0.0.1:8765](http://127.0.0.1:8765). Use Ctrl+C to stop a foreground ru
 
 [KiCad CLI](https://docs.kicad.org/10.0/en/cli/cli.html) is optional. KiCad 10 is recommended for these files. The server tries `KICAD_CLI`, PATH and conventional Windows and macOS installation paths. Set `KICAD_CLI` to the absolute executable path and restart if detection fails.
 
-**Run checks** compares connector assignments and can run ERC or DRC on demand. DRC uses the saved zones and includes unrouted items. With KiCad 10, schematic parity is requested and reported separately when available. Expand a category for messages and coordinates in millimeters. Excluded findings are omitted. Library configuration and stale fills can affect the results. ERC and DRC results live in this browser tab. In **Schematic**, **PDF** opens a native KiCad plot with the complete hierarchy.
+**Run checks** compares connector assignments and can run ERC or DRC on demand. DRC uses the saved zones and includes unrouted items. With KiCad 10, schematic parity is requested and reported separately when available. Expand a category for messages and coordinates in millimeters. Excluded findings are omitted. Library configuration and stale fills can affect the results. The latest successful runs are saved by commit, project and CLI version. In **Schematic**, **PDF** opens a native KiCad plot with the complete hierarchy.
 
 The server binds to IPv4 loopback and accepts only selected project snapshots. It stages the selected project inputs and shared KiCad libraries in a fresh temporary directory for each external command, sets `KICAD_LHRE_LIB_DIR` there and removes the copy afterward. Run external checks only on trusted sources. Only one external job runs at a time. These results do not grant approval. See [the review process](../docs/review-process.md) and [release policy](../docs/release-process.md). Only tagged [GitHub Releases](https://github.com/LonghornRacingElectric/lhre-hardware/releases) are official fabrication outputs.
 
@@ -44,10 +60,10 @@ For a quick check, try `TV-001 IC10` on PDU Rev B at `42fe690` and PDU Rev A at 
 
 #### Set up a new machine
 
-The rest of the site works without this tool. On the pilot machine, the settings and scripts already live under `%USERPROFILE%\AppData\Local\LHRE Hardware`. The default on other platforms is `~/.local/share/lhre-hardware`. Set `LHRE_HARDWARE_HOME` to use a different directory.
+The rest of the site works without KiCad Happy. Use the same local data directory described above.
 
 1. Download the [KiCad Happy v3.0.2 release](https://github.com/aklofas/kicad-happy/releases/tag/v3.0.2) from the [upstream source ZIP](https://codeload.github.com/aklofas/kicad-happy/zip/refs/tags/v3.0.2). The pilot used commit `6b9767e19979cdef91631573753b1547efdbeab9`. The ZIP SHA-256 was `fdb47c07bf1f943dde57ecf85f5ada13999aa039bcc9ef9078e465ba247b4bbc`. Verify the source before running it.
-2. Extract the scripts tree and license outside this repository. Use Python 3.10 or newer. The pilot uses KiCad 10's bundled Python 3.11.5. Save `settings.json` in the local directory above, substituting the two absolute paths. Restart the server.
+2. Extract the scripts tree and license outside this repository. Use Python 3.10 or newer. This setup was tested with KiCad 10's bundled Python 3.11.5. Save `settings.json` in the local directory above, substituting the two absolute paths. Restart the server.
 
 ```json
 {
@@ -62,7 +78,7 @@ Alternatively, `KICAD_HAPPY_PYTHON`, `KICAD_HAPPY_SCRIPTS` and `KICAD_HAPPY_VERS
 
 #### How a report is built
 
-The server runs `analyze_schematic.py <root.kicad_sch> --output sch.json` followed by `analyze_pcb.py <board.kicad_pcb> --schematic sch.json --output pcb.json` on a temporary Git snapshot. The analyzers run locally with lifecycle lookups disabled. No downloads, provider tokens or MCP services are needed at runtime. Keep the reports private because they contain design data. **Run checks** offers both original JSON files for download.
+The server runs `analyze_schematic.py <root.kicad_sch> --output sch.json` followed by `analyze_pcb.py <board.kicad_pcb> --schematic sch.json --output pcb.json` on a temporary Git snapshot. The analyzers run locally with lifecycle lookups disabled. The analyzers require no downloads, provider tokens or MCP services. Keep the reports private because they contain design data. **Run checks** offers both original JSON files for download.
 
 The `reports` directory beside the settings holds successful pairs, keyed by full Git SHA, project paths, tool identity, version and options. A failed run preserves the last valid pair. Changing the connector baseline has no effect on the analyzed design. A history entry without a matching report shows an explicit empty state. A matching saved report remains readable if the configured executable goes missing.
 

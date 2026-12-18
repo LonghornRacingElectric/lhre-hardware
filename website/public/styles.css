@@ -362,3 +362,31 @@ dialog::backdrop { background: #141b2259 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important }
 }
+
+/* Branch sync and review history */
+.local-dot.paused { background: #bd6713 }
+#auto .ico { color: var(--muted) }
+#sync-info, .sync-actions, .review-outcome { display: flex; align-items: center; gap: 12px; flex-wrap: wrap }
+#sync-info { padding: 17px 20px; margin-bottom: 19px; justify-content: space-between }
+#sync-info p, .sync-actions, .review-outcome, .pending { color: var(--muted); font-size: 13px }
+#sync-info p { margin-top: 5px }
+#sync-info .sync-error, .review-outcome .sync-error, .pending { color: #9b440f }
+.review-outcome, .pending { margin-top: 9px }
+.review-outcome { gap: 6px 12px; font-size: 12px }
+.review-outcome:empty { display: none }
+.pending { display: block }
+.delta { border-radius: 5px; padding: 3px 7px; font-size: 12px; font-weight: 620 }
+.delta.new { color: #a13d0a; background: #fff1e6 }
+.delta.resolved { color: #116447; background: #e8f7ed }
+button.delta:hover { text-decoration: underline }
+[data-act=back-review] .ico { transform: rotate(180deg) }
+.event-ref { flex-wrap: wrap }
+.event-ref .ref, .meta .ref { overflow-wrap: anywhere; min-width: 0 }
+.review-diff { margin-top: 8px; color: var(--muted); font-size: 13px }
+.review-diff > summary { cursor: pointer; color: #146549; margin-block: 7px }
+.issue > .delta.new { display: inline-block; margin: 0 6px 4px 0 }
+@media (max-width: 760px) {
+  #sync-info { padding: 14px 16px }
+  #sync-info .sync-actions { width: 100%; justify-content: space-between }
+  .review-outcome { gap: 6px 9px }
+}

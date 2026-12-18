@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { getIndex, getSnapshot, readFileAt } from '../lib/repository.mjs';
+import { getIndex, getSnapshot, readFileAt, rankRefs, projectGroups } from '../lib/repository.mjs';
 
 const { boards } = await getIndex();
 const pdu = boards.find(b => b.id === 'pdu');
@@ -59,4 +59,48 @@ test('separate PDU revisions stay isolated across the Rev A directory rename', a
 test('blob reads require a full commit ID and a relative Git path', async () => {
   await assert.rejects(readFileAt('HEAD', 'README.md'), /full Git commit ID/);
   await assert.rejects(readFileAt(pdu.revisions[0].sha, '../README.md'), /repository-relative/);
+});
+
+function source(full, sha) {
+  return {full, ref: full.replace(/^refs\/(heads|remotes|tags)\//, ''), sha, tag: full.startsWith('refs/tags/')};
+}
+
+test('remote main advances while arbitrary local and remote branches remain discoverable', () => {
+  const graph = new Map([
+    ['remote',['old']], ['docs',['remote']], ['edit',['old']],
+    ['revert',['edit']], ['same-tree',['old']], ['local-tip',['remote']],
+  ]);
+  const refs = [source('refs/heads/main','old'), source('refs/remotes/origin/main','remote'),
+    source('refs/remotes/origin/lighting','docs'), source('refs/heads/misc','revert'),
+    source('refs/remotes/origin/unrelated-name','same-tree'), source('refs/heads/copied','revert')];
+  const ranked = rankRefs(refs,graph);
+  assert.equal(ranked[0].kind,'main');
+  assert.equal(ranked[0].ref,'origin/main');
+  const changes = ['revert','same-tree','remote','edit','old'].map(sha => ({sha}));
+  const groups = projectGroups(ranked,changes,'bevo');
+  const current = groups.find(g => g.kind === 'main');
+  assert.deepEqual(current.aliases,['origin/lighting']);
+  assert.deepEqual(current.history.map(c => c.sha),['remote','old']);
+  assert.deepEqual(groups.find(g => g.ref === 'misc').history.map(c => c.sha), ['revert','edit','old']);
+  assert.deepEqual(groups.find(g => g.ref === 'misc').aliases,['copied']);
+  assert.ok(groups.some(g => g.ref === 'origin/unrelated-name'));
+  const ahead = rankRefs([source('refs/heads/main','local-tip'), refs[1]],graph);
+  assert.equal(ahead[0].ref,'main');
+});
+
+test('project identity, unique IDs and child-before-parent order', () => {
+  assert.equal(pdu.revisions.find(r => r.id === 'pdu-main')?.project, 'reva');
+  assert.equal(bevo.revisions.find(r => r.id === 'bevo-main')?.project, 'bevo');
+  const revB = pdu.revisions.find(r => r.id === 'pdu-revb');
+  if (revB) assert.equal(revB.project,'revb');
+  for (const board of boards) {
+    assert.equal(new Set(board.revisions.map(r => r.id)).size, board.revisions.length);
+    for (const {history} of board.revisions) {
+      const positions = new Map(history.map((c,i) => [c.sha,i]));
+      assert.equal(positions.size, history.length);
+      history.forEach(({parent},i) => {
+        if (positions.has(parent)) assert.ok(positions.get(parent) > i);
+      });
+    }
+  }
 });

@@ -10,14 +10,24 @@ let index, board, rev, change, layout, snapshot, review, connector, selection, v
 let page = ['history', 'requirements', 'activity'].includes(initial.get('page')) ? initial.get('page') : 'review';
 let mode = 'pcb', file, instance, expanded = false;
 let epoch = 0, drawing = 0, comparison = 0, refreshing = false;
-let watching = false;
+let backToReview;
+let initialFilters = page === 'review' && ['new', 'resolved'].includes(initial.get('change'))
+  ? { change: initial.get('change') } : null;
 let noticeTimeout, pane, issue, activeTarget, pendingTarget, focusing = false;
 let panelToOpen = initial.get('panel') === 'connectors' ? 'connectors' : 'findings';
 let issueToOpen = initial.get('issue');
 const ids = () => ({ board: board.id, rev: rev.id, sha: change.sha });
 const revisions = () => index.boards.flatMap(b => b.revisions.map(r => ({ b, r })));
-const activity = () => revisions().flatMap(({ b, r }) => r.history.map(c => ({ b, r, c })))
-  .sort((a, b) => new Date(b.c.date) - new Date(a.c.date));
+const activity = () => {
+  const unique = new Map();
+  for (const { b, r } of revisions()) {
+    for (const c of r.history) {
+      const key = r.project + ':' + c.sha;
+      if (!unique.has(key)) unique.set(key, { b, r, c });
+    }
+  }
+  return [...unique.values()].sort((a, b) => new Date(b.c.date) - new Date(a.c.date));
+};
 const badge = id => id.toUpperCase();
 const name = r => r.ref.replace(/^origin\//, '');
 const linkRef = r => ext(github + '/tree/' + name(r).split('/').map(encodeURIComponent).join('/'),
@@ -39,10 +49,63 @@ function select(boardId, revId, sha) {
   change = rev.history.find(c => c.sha === sha) || rev.history[0] || { sha: rev.sha, subject: 'Ref tip' };
 }
 
+const outcome = (r, c) => index.monitor.results[r.project + ':' + c.sha];
+const matches = (job, r, c) => job?.project === r.project && job.sha === c.sha;
+
+function syncButton() {
+  const m = index.monitor;
+  const label = m.error ? 'Sync issue' : m.active ? 'Reviewing ' + short(m.active.sha)
+    : m.enabled ? 'Auto review' : 'Local reviews';
+  return `<span class="local-dot${m.error || !m.enabled ? ' paused' : ''}"></span>${h(label)}${icon('right',14)}`;
+}
+
+function syncInfo() {
+  const m = index.monitor;
+  const last = m.lastFetch ? 'Last fetch at ' + time(m.lastFetch) + '.' : '';
+  const info = !m.enabled ? 'Automatic review is off. Refresh reads local branches.'
+    : m.remote ? 'Fetching origin every ' + (m.interval / 1000) + ' seconds. ' + last
+    : 'Reviewing local branches only. Remote fetching is off.';
+  const job = m.active ? 'Reviewing ' + badge(m.active.board) + ' ' + short(m.active.sha) +
+    ' · ' + m.queued.length + ' queued' : m.scanning ? 'Checking branches…' :
+    m.queued.length ? m.queued.length + ' queued' : 'No reviews queued';
+  return `<div><h3>${m.enabled ? 'Automatic review' : 'Local reviews'}</h3><p>${h(info)}</p>
+    ${m.error ? `<p class="sync-error">${h(m.error)}</p>` : ''}</div>
+    <div class="sync-actions">${m.enabled ? `<span>${h(job)}</span>` : ''}
+    <button class="btn" data-act="refresh" ${refreshing || m.scanning ? 'disabled' : ''}>${icon('refresh',14)}${m.remote ? 'Fetch now' : 'Refresh'}</button></div>`;
+}
+
 function gitStatus() {
-  $('status').innerHTML = `<span class="local-dot"></span>Local Git`;
-  $('status').title = 'Local refs read at ' + time(index.checked) + '. No network fetch.';
-  if ($('checked')) $('checked').textContent = time(index.checked);
+  const m = index.monitor;
+  const text = m.error ? 'Sync issue' : m.scanning ? 'Checking refs…'
+    : m.lastFetch ? 'Fetched ' + time(m.lastFetch) : 'Local Git';
+  $('status').innerHTML = `<span class="local-dot${m.error ? ' paused' : ''}"></span>${h(text)}`;
+  $('status').title = m.error || 'Local refs read at ' + time(index.checked);
+  $('refresh').title = m.remote ? 'Fetch origin and review new commits' : 'Refresh local Git refs';
+  $('refresh').setAttribute('aria-label', $('refresh').title);
+  if ($('auto')) $('auto').innerHTML = syncButton();
+  if ($('sync-info')) $('sync-info').innerHTML = syncInfo();
+}
+
+function reviewStatus(b, r, c) {
+  const m = index.monitor;
+  if (matches(m.active, r, c)) return '<span class="pending">Reviewing…</span>';
+  if (m.queued.some(job => matches(job, r, c))) return '<span class="pending">Queued</span>';
+  const result = outcome(r, c);
+  if (!result) return '';
+  const a = result.advisory;
+  const link = (filter, text) => `<button class="delta ${filter}" ${openAttrs(b,r,c)} data-delta="${filter}">${h(text)}</button>`;
+  return `<div class="review-outcome">
+    ${a?.base ? `${link('new',a.newCount + ' new')} ${link('resolved',a.resolvedCount + ' resolved')}
+      <span>KiCad Happy vs ${short(a.base)}</span>`
+     : a ? `<span>KiCad Happy · ${a.count} findings · ${a.diagnostics ? 'Incomplete report' : 'Baseline'}</span>` : ''}
+    ${result.connectors?.changed ? `<span>${result.connectors.changed} changed pads</span>` : ''}
+    ${['erc','drc','parity'].filter(key => result[key]).map(key => {
+      const x = result[key];
+      return `<span title="${x.base ? 'Since ' + short(x.base) + ' · ' + x.newCount + ' new · ' + x.resolvedCount + ' resolved' : 'First report'}">${key === 'parity' ? 'Parity' : key.toUpperCase()} ${x.error + x.warning}</span>`;
+    }).join('')}
+    ${result.skipped ? `<span>${h(result.skipped)}</span>` : ''}
+    ${result.error ? `<span class="sync-error">${h(result.error)} Retrying.</span>` : ''}
+  </div>`;
 }
 
 function chrome() {
@@ -82,12 +145,13 @@ function heading() {
           `<select id="revision" aria-label="Board revision">${options(choices, rev.id)}</select>` : ''}</span>
       </div>
       <div class="meta">${linkRef(rev)}<i></i>${commit(change.sha)}
-        ${older ? `<button class="inline" data-act="latest">Back to latest</button>` :
+        ${backToReview ? `<button class="inline" data-act="back-review">${icon('arrow', 14)}Back to resolved · ${short(backToReview.sha)}</button>` :
+          older ? `<button class="inline" data-act="latest">Back to latest</button>` :
           change.date ? `<span class="updated">${date(change.date)}</span>` : ''}
       </div>
     </div>
     <div class="actions">
-      <button class="btn" data-act="watch" id="watch" aria-pressed="${watching}" title="Poll local Git refs for these boards every 45 seconds while this tab is open">${icon('watch', 17)}${watching ? 'Watching' : 'Watch'}</button>
+      <button class="btn" data-act="page" data-page="activity" id="auto" title="See review activity and sync status">${syncButton()}</button>
       <button class="btn primary" data-act="checks">${icon('checks', 17)}Run checks</button>
     </div>
   </div>
@@ -107,6 +171,7 @@ function timeline(items, all) {
         ${all ? `<div class="event-ref"><b>${h(badge(b.id))} · ${h(r.label)}</b>${linkRef(r)}</div>` : ''}
         <button class="subject" ${openAttrs(b, r, c)}>${h(c.subject)}</button>
         <div class="byline">${h(c.author)} <i>·</i> ${date(c.date)} at ${time(c.date)} ${commit(c.sha)}</div>
+        ${reviewStatus(b, r, c)}
       </div>
       <button class="btn" ${openAttrs(b, r, c)}>${!all && c === change ? 'Selected' : 'Review'} ${icon('right', 14)}</button>
     </article>`).join('')}
@@ -157,12 +222,13 @@ function render() {
   chrome();
   if (page === 'activity') {
     $('main').innerHTML = `<div class="heading"><div><h1>Activity</h1>
-      <p class="subtext">Commits from local board refs · Checked at <span id="checked">${time(index.checked)}</span></p></div>
+      <p class="subtext">Design changes across branches · Shared commits appear once per project</p></div>
       <select class="field" aria-label="Filter activity" id="filter">${options([['all', 'All boards'], ...index.boards.map(b => [b.id, badge(b.id)])], 'all')}</select></div>
+      <section class="panel" id="sync-info">${syncInfo()}</section>
       <div id="events">${timeline(activity(), true)}</div>`;
     return;
   }
-  $('main').innerHTML = heading() + (page === 'history' ? timeline(rev.history.map(c => ({ b: board, r: rev, c })), false)
+  $('main').innerHTML = heading() + (page === 'history' ? '<div id="events">' + timeline(rev.history.map(c => ({ b: board, r: rev, c })), false) + '</div>'
     : page === 'requirements' ? requirements() : `<div class="review-grid">
     <section class="panel design" id="design" aria-label="Design viewer">
       <div id="bar"></div><div id="drawing">${blank('Loading design…')}</div><div id="selection"></div>
@@ -173,10 +239,10 @@ function render() {
     loadDesign();
     pane = reviewPane($('review-side'), ids(), {
       initialPanel: panelToOpen, initialIssue: issueToOpen,
-      onLocation: jumpToFinding, onSelect: selectFinding, notify
+      initialFilters, onPrevious: previousFinding, onLocation: jumpToFinding, onSelect: selectFinding, notify
     });
     panelToOpen = 'findings';
-    issueToOpen = null;
+    initialFilters = issueToOpen = null;
   }
 }
 
@@ -436,35 +502,73 @@ function expand() {
   bar();
 }
 
-async function refresh(manual) {
+async function refresh(manual = false) {
   if (refreshing) return;
   refreshing = true;
+  let failed = false;
   $('refresh').disabled = true;
   try {
-    const next = await api('index', { refresh: 1 });
-    const same = index && JSON.stringify(next.boards) === JSON.stringify(index.boards);
+    const next = manual && index?.monitor.enabled ? await api('sync', {}, true)
+      : await api('index', manual ? { refresh: 1 } : {});
     const first = !index;
+    const same = index && JSON.stringify(next.boards) === JSON.stringify(index.boards);
+    const oldResult = rev && outcome(rev, change);
+    const monitorChanged = JSON.stringify(index?.monitor) !== JSON.stringify(next.monitor);
     const current = board?.id || initial.get('board');
     const revision = rev?.id || initial.get('rev');
-    const pinned = change && change !== rev.history[0] ? change.sha : null;
+    const pinned = change && (change !== rev.history[0] || issue || backToReview) ? change.sha : null;
+    const previous = change?.sha;
     index = next;
     select(current, revision, first ? initial.get('sha') : pinned);
-    if (first && issueToOpen && ((initial.get('sha') && change.sha !== initial.get('sha')) ||
+    if (first && (issueToOpen || initialFilters) && ((initial.get('sha') && change.sha !== initial.get('sha')) ||
       board.id !== initial.get('board') || rev.id !== initial.get('rev'))) {
-      issueToOpen = null;
+      issueToOpen = initialFilters = null;
       notify('The linked snapshot is unavailable. Showing the latest design.');
     }
-    if (first || !same) render();
-    else gitStatus();
-    if (!first && (!same || manual)) notify(same ? 'Local refs refreshed. No changes.' : 'Local refs changed. Board history updated.');
+    if (first || change.sha !== previous || rev.id !== revision || (!same && page === 'requirements')) {
+      backToReview = null;
+      render();
+    } else {
+      if (!same) {
+        chrome();
+        if (page !== 'activity') {
+          $('main').querySelector('.heading').remove();
+          $('main').querySelector('.tabs').remove();
+          $('main').insertAdjacentHTML('afterbegin', heading());
+        }
+      }
+      if (!same || monitorChanged) {
+        if (page === 'activity') {
+          const filter = $('filter').value;
+          $('events').innerHTML = timeline(activity().filter(({b}) => filter === 'all' || b.id === filter), true);
+        }
+        if (page === 'history') $('events').innerHTML = timeline(rev.history.map(c => ({ b: board, r: rev, c })), false);
+        const result = outcome(rev, change);
+        if (result?.when && result.when !== oldResult?.when) pane?.refresh();
+      }
+    }
+    if (!first && (!same || manual)) notify(next.monitor.error || (same ? 'Branches checked. No new designs.' : 'Branch history updated.'));
   } catch (err) {
     if (!board) $('main').innerHTML = blank(err.message + ' Use Refresh to retry.');
+    failed = true;
     $('status').textContent = 'Refresh failed';
     notify(err.message);
   } finally {
-    $('refresh').disabled = false;
     refreshing = false;
+    $('refresh').disabled = false;
+    if (index && !failed) gitStatus();
   }
+}
+
+function previousFinding(sha, id) {
+  if (!rev.history.some(c => c.sha === sha)) {
+    notify('The earlier commit is no longer available.');
+    return;
+  }
+  backToReview = { ...ids(), filters: pane.getFilters() };
+  issueToOpen = id;
+  select(board.id, rev.id, sha);
+  navigate('review', true);
 }
 
 function openFindings() {
@@ -473,7 +577,8 @@ function openFindings() {
   $('review-side')?.scrollIntoView({ block: 'nearest' });
 }
 
-function navigate(next) {
+function navigate(next, keepReturn = false) {
+  if (!keepReturn) backToReview = null;
   page = next;
   render();
   window.scrollTo(0, 0);
@@ -488,12 +593,15 @@ document.addEventListener('click', event => {
     case 'page': navigate(d.page); break;
     case 'latest': select(board.id, rev.id); navigate('review'); break;
     case 'board':
-    case 'snapshot': select(d.board, d.rev, d.sha); navigate('review'); break;
-    case 'watch':
-      watching = !watching;
-      button.setAttribute('aria-pressed', String(watching));
-      button.innerHTML = icon('watch', 17) + (watching ? 'Watching' : 'Watch');
-      notify(watching ? 'Checking local refs every 45 seconds in this tab.' : 'Stopped watching local refs.');
+    case 'snapshot':
+      initialFilters = d.delta ? { change: d.delta } : null;
+      select(d.board, d.rev, d.sha);
+      navigate('review');
+      break;
+    case 'back-review':
+      initialFilters = backToReview.filters;
+      select(backToReview.board, backToReview.rev, backToReview.sha);
+      navigate('review');
       break;
     case 'return-finding':
       if (expanded) expand();
@@ -540,5 +648,6 @@ document.addEventListener('change', ({ target }) => {
 document.addEventListener('keydown', e => { if (expanded && e.key === 'Escape') expand(); });
 $('refresh').innerHTML = icon('refresh', 16);
 $('repo').innerHTML = icon('github', 21);
-setInterval(() => { if (watching) refresh(false); }, 45000);
+setInterval(() => { if (!document.hidden) refresh(); }, 6000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
 refresh(false);

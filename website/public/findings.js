@@ -1,4 +1,4 @@
-import { h, icon, options, time } from './ui.js';
+import { date, h, icon, options, short, time } from './ui.js';
 
 const sources = {pcb: 'PCB', schematic: 'Schematic'};
 const levels = {all: 'All', error: 'Errors', warning: 'Warnings', info: 'Info'};
@@ -45,21 +45,40 @@ function empty(title, detail, action = '') {
   return `<div class="kh-empty" role="status"><b>${h(title)}</b><p>${h(detail)}</p>${action}</div>`;
 }
 
-function row(item, index) {
+function changes(report) {
+  const previous = report.comparison;
+  if (!previous) return '';
+  return `<div class="kh-changes" role="group" aria-label="Compare with previous review">
+    <button data-change="all" title="${count(previous.unchangedCount)} unchanged">All current <b>${count(report.findings.length)}</b></button>
+    <button data-change="new">New <b>${count(previous.newCount)}</b></button>
+    <button data-change="resolved" title="Present in the previous report and absent now">Resolved <b>${count(previous.resolvedCount)}</b></button>
+  </div>`;
+}
+
+function baseline(previous, resolved, incomplete) {
+  if (!previous) return incomplete ? '<span>Incomplete report</span>' : '<span>No earlier review found</span>';
+  const stamp = previous.when ? ' · ' + date(previous.when) + ', ' + time(previous.when) : '';
+  return `<span title="${h('Previous review ' + previous.sha + stamp)}">
+    ${resolved ? 'Open at' : 'Previous review'} <code>${h(short(previous.sha))}</code></span>`;
+}
+
+function row(item, index, previousSha) {
   const primary = item.targets[0];
   const lead = primary && primary.view !== item.source
     ? sources[primary.view] + ' · ' + primary.label : primary?.label;
-  return `<li><button class="kh-row" data-index="${index}" title="${h(item.severity + ' · ' + item.title)}">
+  const prefix = previousSha ? 'Open at ' + short(previousSha) : item.severity;
+  return `<li><button class="kh-row" data-index="${index}" title="${h(prefix + ' · ' + item.title)}">
     ${badge(item)}
     <span class="kh-text">
       <b>${h(item.title || item.rule)}</b>
       <span class="kh-meta">${source(item.source)}<code>${h(item.rule)}</code>
+        ${!previousSha && item.change === 'new' ? '<span class="kh-new">New</span>' : ''}
         ${item.occurrences > 1 ? `<span class="kh-times" title="${occurrences(item.occurrences)}">×${count(item.occurrences)}</span>` : ''}
       </span>
       ${lead && !(item.title || '').includes(lead) ? `<span class="kh-place">${icon('target',12)}<span>${h(lead)}</span>
         ${item.targets.length > 1 ? `<span>+${item.targets.length-1}</span>` : ''}</span>` : ''}
     </span>
-    ${icon('right',15)}
+    ${icon(previousSha ? 'history' : 'right',15)}
   </button></li>`;
 }
 
@@ -86,17 +105,18 @@ function destinations(targets) {
     </div>`;
 }
 
-export function mountFindings(container, report, {onJump, onSelect, onRun, selectedId, filters}) {
+export function mountFindings(container, report, {onJump, onSelect, onPrevious, onFilter, onRun, selectedId, filters}) {
   const shell = document.createElement('section');
   shell.className = 'kh';
   shell.setAttribute('aria-label','KiCad Happy advisories');
   container.replaceChildren(shell);
   const result = report.findings || [];
+  const previous = report.comparison;
   const destroy = () => shell.remove();
   shell.innerHTML = status(report);
   const run = shell.querySelector('[data-kh="run"]');
   if (run) run.onclick = () => onRun();
-  if (report.state !== 'ready' || !result.length) {
+  if (report.state !== 'ready' || (!result.length && !previous)) {
     const [heading, explanation] = report.state === 'running'
       ? ['Analyzing this commit…', 'Checking the schematic and PCB locally.']
       : report.state === 'ready'
@@ -109,14 +129,15 @@ export function mountFindings(container, report, {onJump, onSelect, onRun, selec
     return {destroy};
   }
 
+  const groups = {all: result, new: result.filter(item => item.change === 'new'), resolved: previous?.resolved || []};
   const bySeverity = Object.keys(levels).map(level => {
-    const n = level === 'all' ? result.length : result.filter(item => item.severity === level).length;
     return `<button data-level="${level}" aria-pressed="${level === 'all'}" class="kh-${level}" title="${levels[level]}">
-      ${level !== 'all' ? mark(level) : ''}<span>${levels[level]}</span><b>${count(n)}</b></button>`;
+      ${level !== 'all' ? mark(level) : ''}<span>${levels[level]}</span><b></b></button>`;
   });
   shell.insertAdjacentHTML('beforeend', `
     <div class="kh-index">
       <div class="kh-filters">
+        ${changes(report)}
         <div class="kh-levels" role="group" aria-label="Filter by severity">${bySeverity.join('')}</div>
         <div class="kh-fields">
           <label>${mark('search')}<input type="search" placeholder="Find ref, net or rule" aria-label="Search findings"></label>
@@ -137,35 +158,55 @@ export function mountFindings(container, report, {onJump, onSelect, onRun, selec
   const input = list.querySelector('input');
   const sourceFilter = list.querySelector('select');
   const levelsBar = list.querySelector('.kh-levels');
-  const texts = new Map(result.map(item => [item, [
+  const changeBar = list.querySelector('.kh-changes');
+  const texts = new Map([...result, ...groups.resolved].map(item => [item, [
     item.source, item.severity, item.rule, item.title, item.detail,
     ...item.targets.flatMap(t => [t.label, t.ref, t.net, t.number, t.file, t.instanceName]),
   ].join(' ').toLowerCase()]));
   let severity = filters?.severity || 'all', filtered, current, savedTop = 0;
+  let change = previous && Object.hasOwn(groups, filters?.change) ? filters.change : 'all';
   input.value = filters?.query || '';
   sourceFilter.value = filters?.source || 'all';
 
   function refresh() {
+    const scope = groups[change];
+    const resolved = change === 'resolved';
     const terms = input.value.toLowerCase().trim().split(/\s+/);
-    filtered = result.filter(item =>
+    filtered = scope.filter(item =>
       (severity === 'all' || item.severity === severity) &&
       (sourceFilter.value === 'all' || sourceFilter.value === item.source) &&
       terms.every(term => texts.get(item).includes(term)));
-    const all = filtered.length === result.length;
-    const n = all && Number.isInteger(report.rawCount)
+    const all = filtered.length === scope.length;
+    const n = change === 'all' && all && Number.isInteger(report.rawCount)
       ? report.rawCount : filtered.reduce((sum,item) => sum + (item.occurrences || 1), 0);
-    summary.textContent = `${count(filtered.length)}${all ? '' : ' of ' + count(result.length)} finding${(all ? filtered.length : result.length) === 1 ? '' : 's'}`
-      + (n > filtered.length ? ' · ' + occurrences(n) : '');
-    for (const button of levelsBar.children) button.setAttribute('aria-pressed', String(severity === button.dataset.level));
-    rows.innerHTML = filtered.length ? filtered.map(row).join('') :
-      `<li>${empty('No matching findings','Try another search or clear your filters.',
+    const label = change === 'all' ? 'finding' + (scope.length === 1 ? '' : 's') : change;
+    summary.innerHTML = `<span>${count(filtered.length)}${all ? '' : ' of ' + count(scope.length)} ${label}` +
+      (n > filtered.length ? ' · ' + occurrences(n) : '') + '</span>' + baseline(previous, resolved, report.diagnostics?.length);
+    for (const button of changeBar?.children || []) {
+      button.setAttribute('aria-pressed', String(change === button.dataset.change));
+    }
+    for (const button of levelsBar.children) {
+      const level = button.dataset.level;
+      button.setAttribute('aria-pressed', String(severity === level));
+      button.querySelector('b').textContent = count(level === 'all' ? scope.length : scope.filter(f => f.severity === level).length);
+    }
+    if (!scope.length) {
+      const title = change === 'all' ? 'No current findings' : 'No ' + change + ' findings';
+      rows.innerHTML = `<li>${empty(title, 'Compared with the review at ' + short(previous.sha) + '.')}</li>`;
+    } else if (!filtered.length) {
+      rows.innerHTML = `<li>${empty('No matching findings','Try another search or clear your filters.',
         '<button class="inline" data-kh="reset">Clear filters</button>')}</li>`;
+    } else {
+      rows.innerHTML = filtered.map((item, i) => row(item, i, resolved ? previous.sha : null)).join('');
+    }
     scroll.scrollTop = 0;
   }
 
   function open(index, focus = 'back') {
     const item = filtered[index];
     if (!item) return;
+    // Resolved locations belong to the previous design.
+    if (change === 'resolved') return onPrevious(previous.sha, item.id);
     if (!list.hidden) savedTop = scroll.scrollTop;
     current = index;
     list.hidden = true;
@@ -179,6 +220,7 @@ export function mountFindings(container, report, {onJump, onSelect, onRun, selec
       </div>
       <div class="kh-scroll kh-body" tabindex="0" aria-label="Finding details">
         <div class="kh-meta">${badge(item)}${source(item.source)}
+          ${item.change === 'new' ? '<span class="kh-new">New</span>' : ''}
           ${item.confidence ? `<span class="kh-method">${h(item.confidence)}</span>` : ''}
           ${item.occurrences > 1 ? `<span>${occurrences(item.occurrences)}</span>` : ''}
         </div>
@@ -222,6 +264,10 @@ export function mountFindings(container, report, {onJump, onSelect, onRun, selec
   }
 
   input.oninput = sourceFilter.onchange = refresh;
+  if (changeBar) changeBar.onclick = event => {
+    const button = event.target.closest('[data-change]');
+    if (button) { change = button.dataset.change; refresh(); onFilter?.(); }
+  };
   levelsBar.onclick = event => {
     const button = event.target.closest('[data-level]');
     if (button) { severity = button.dataset.level; refresh(); }
@@ -257,9 +303,11 @@ export function mountFindings(container, report, {onJump, onSelect, onRun, selec
     }
   };
   refresh();
-  if (selectedId != null) {
-    let index = filtered.findIndex(item => item.id === selectedId);
-    if (index < 0 && result.some(item => item.id === selectedId)) {
+  if (filters?.scrollTop > 0) scroll.scrollTop = filters.scrollTop;
+  if (selectedId != null && result.some(item => item.id === selectedId)) {
+    let index = change === 'resolved' ? -1 : filtered.findIndex(item => item.id === selectedId);
+    if (index < 0) {
+      change = 'all';
       severity = sourceFilter.value = 'all';
       input.value = '';
       refresh();
@@ -267,5 +315,8 @@ export function mountFindings(container, report, {onJump, onSelect, onRun, selec
     }
     if (index >= 0) open(index, false);
   }
-  return {destroy, markTarget, getFilters: () => ({ severity, query: input.value, source: sourceFilter.value })};
+  return {destroy, markTarget, getFilters: () => ({
+    severity, query: input.value, source: sourceFilter.value, change,
+    scrollTop: list.hidden ? savedTop : scroll.scrollTop
+  })};
 }

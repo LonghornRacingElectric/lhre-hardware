@@ -104,3 +104,23 @@
   .kh-levels { gap: 4px }
   .kh-row { gap: 6px }
 }
+
+.kh-changes {
+  display: flex; align-items: stretch; gap: 2px; padding: 3px; margin-bottom: 9px;
+  border-radius: 8px; background: #eff1f1
+}
+.kh-changes button {
+  flex: 1 1 auto; min-width: 0; padding: 6px 4px; border-radius: 6px;
+  color: #50585e; font-size: 12px; font-weight: 550; line-height: 1.35
+}
+.kh-changes button:hover { color: var(--ink); background: #f8f9f9 }
+.kh-changes button[aria-pressed=true] { background: white; color: var(--burnt); box-shadow: 0 1px 3px #141e2b20 }
+.kh-changes b { margin-left: 2px }
+.kh-new { font-size: 11px; font-weight: 620; border-radius: 4px; background: var(--tint); color: var(--burnt); padding: 1px 5px }
+.kh-summary { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2px 8px }
+.kh-summary > span:last-child { font-size: 11.5px; font-weight: 450 }
+.kh-summary code { color: var(--ink) }
+@container (max-width: 340px) {
+  .kh-changes button { padding-inline: 2px; font-size: 11.5px }
+  .kh-changes b { margin-left: 0 }
+}
