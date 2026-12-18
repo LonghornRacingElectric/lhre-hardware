@@ -5,6 +5,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getIndex } from '../lib/repository.mjs';
 import { plan } from '../lib/monitor.mjs';
+import { NO_PROJECT } from '../lib/reviews.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const repo = 'https://github.com/LonghornRacingElectric/lhre-hardware';
@@ -66,9 +67,12 @@ export async function reviewBranches(boards, previous, review, log = summary) {
     const result = await review(job);
     const a = result.advisory;
     state.results[key] = { ...result, when: new Date().toISOString() };
-    if (result.error || !result.erc || (!result.skipped && (!result.drc || !a))) failed.push(key);
+    // A deletion has no schematic to check. An empty PCB still requires ERC.
+    const missingErc = !result.erc && result.skipped !== NO_PROJECT;
+    const missingLayoutChecks = !result.skipped && (!result.drc || !a);
+    if (result.error || missingErc || missingLayoutChecks) failed.push(key);
     const label = { bevo: 'BEVO', reva: 'PDU A', revb: 'PDU B' }[project];
-    const values = [label, `[${sha.slice(0,7)}](${repo}/commit/${sha})`, a?.count, a?.newCount,
+    const values = [label, `[${sha.slice(0,7)}](${repo}/commit/${sha})`, a?.count ?? result.skipped, a?.newCount,
       a?.resolvedCount, result.erc?.error, result.drc?.error, result.parity?.error];
     await log('| ' + values.map(v => v ?? '—').join(' | ') + ' |');
   }

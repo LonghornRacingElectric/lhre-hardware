@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { publishedState, reviewBranches } from '../ci/pages.mjs';
+import { createReviews } from '../lib/reviews.mjs';
 
 const sha = digit => digit.repeat(40);
 const boards = digits => [{ id: 'bevo', revisions: [
@@ -33,6 +34,22 @@ test('a fresh Pages runner catches intermediate commits after the first review e
   const second = await reviewBranches(boards('54321'), { deferred: initial.deferred }, review, quiet);
   assert.deepEqual(seen, ['2', '3', '4', '5']);
   assert.equal(Object.keys(second.results).length, 4);
+});
+
+test('a deleted or incomplete design does not prevent the next commit from publishing', async () => {
+  const { review } = createReviews({ snapshotAt: async () => null });
+  const run = job => job.change.sha === sha('1') ? review(job) : reviewed;
+  const state = await reviewBranches(boards('21'), null, run, quiet);
+  assert.equal(state.results['bevo:' + sha('1')].skipped, 'No matching KiCad project.');
+  assert.equal(state.results['bevo:' + sha('2')].advisory.count, 1);
+});
+
+test('only a missing project can skip ERC and an explicit failure still blocks publishing', async () => {
+  const run = result => reviewBranches(boards('1'), null, async () => result, quiet);
+  const empty = { skipped: 'Empty layout. Only schematic ERC applies.' };
+  await run({ ...empty, erc: { error: 0 } });
+  await assert.rejects(run(empty), /Incomplete/);
+  await assert.rejects(run({ skipped: 'No matching KiCad project.', error: 'failed' }), /Incomplete/);
 });
 
 test('Pages blocks incomplete tool runs while actual rule violations remain publishable', async () => {

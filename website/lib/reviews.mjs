@@ -10,6 +10,8 @@ import { writeJson } from './monitor.mjs';
 import { analyze, configuration, readReport } from './report-store.mjs';
 import { runCheck } from './checks.mjs';
 
+export const NO_PROJECT = 'No matching KiCad project.';
+
 const run = promisify(execFile);
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
@@ -113,7 +115,7 @@ export function createReviews({ snapshotAt, pcb, findingsFor, connectors, cli })
     const { sha, parent } = change;
     const config = await configuration();
     const snapshot = await snapshotAt(rev.pcb, sha);
-    if (!snapshot) return { skipped: 'No matching KiCad project.' };
+    if (!snapshot) return { skipped: NO_PROJECT };
     const result = {};
     const failed = [];
     async function attempt(name, task) {
