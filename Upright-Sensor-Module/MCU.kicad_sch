@@ -7233,10 +7233,6 @@
 		(uuid "40f19a3e-e6a2-4b22-b010-34d76310220e")
 	)
 	(no_connect
-		(at 214.63 152.4)
-		(uuid "b35f8837-eca2-43e7-ab4c-c8005bbf7205")
-	)
-	(no_connect
 		(at 139.7 110.49)
 		(uuid "c2c6722a-f3b3-4aad-ad78-496f9907314b")
 	)
@@ -11687,7 +11683,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+		(property "Value" "USB4145-03-0230-C"
 			(at 222.25 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11697,7 +11693,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lhre_connectors:USB-C_2.0_Receptacle"
+		(property "Footprint" "lhre_connectors:USB-C-SMD_USB4145-03-0230-C"
 			(at 226.06 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11708,7 +11704,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/837/Global_Connector_Technology_usb4105-3106202.pdf"
+		(property "Datasheet" "https://gct.co/connector/usb4145?utm_source=chatgpt.com"
 			(at 226.06 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11719,7 +11715,7 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+		(property "Description" "USB 2.0-only 16P Vertical Type-C Receptacle, SMT, 7.46mm Height"
 			(at 222.25 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11730,7 +11726,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C2982555"
+		(property "JLCPCB #" "C5291559"
 			(at 222.25 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11741,7 +11737,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "640-USB4105-GF-A"
+		(property "Mouser #" "640-USB4145-03-0230-C"
 			(at 222.25 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -15387,6 +15383,84 @@
 			(project "UprightSensorModule"
 				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff/4f7e48db-ee79-4a2b-a7a6-0083c649d881"
 					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 214.63 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b0002e5a-1aad-4583-b87b-1eda4adb9323")
+		(property "Reference" "#PWR067"
+			(at 214.63 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 214.63 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 214.63 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b36893ba-b6fa-4238-a56b-57d4bc779bb8")
+		)
+		(instances
+			(project "UprightSensorModule"
+				(path "/7569ff83-f7b5-4f08-8326-47c6bb0555ff/4f7e48db-ee79-4a2b-a7a6-0083c649d881"
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)

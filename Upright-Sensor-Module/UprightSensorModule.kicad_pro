@@ -39,8 +39,8 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 0.95,
+          "drill": 0.5,
+          "height": 0.8,
           "width": 0.8
         },
         "silk_line_width": 0.1,
@@ -511,6 +511,19 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.2,
+        "name": "can_diff",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -518,7 +531,12 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "can_diff",
+        "pattern": "*CAN_data_?"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -817,7 +835,7 @@
         "uuid": "7569ff83-f7b5-4f08-8326-47c6bb0555ff"
       }
     ],
-    "used_designators": "D9-22,D24-26,D42,#PWR1-64,#PWR70-78,#PWR156,C1-9,C13-29,C31-35,FB2-3,R1,R15-44,J1,J3-4,SW3-4,JP2-4,U1-5,U23,Y2,F1-3,F6,IC1-7,L1,PS1,TP1-6,CCL10B474KA8NNNC1,R0603WAF0000T5E1",
+    "used_designators": "D9-22,D24-26,D42,#PWR1-64,#PWR67,#PWR70-78,#PWR156,C1-9,C13-29,C31-35,FB2-3,R1,R15-44,J1,J3-4,SW3-4,JP2-4,U1-5,U23,Y2,F1-3,F6,IC1-7,L1,PS1,TP1-6,CCL10B474KA8NNNC1,R0603WAF0000T5E1",
     "variants": []
   },
   "sheets": [
