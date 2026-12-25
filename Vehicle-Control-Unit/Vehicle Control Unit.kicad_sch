@@ -179,7 +179,7 @@
 	)
 	(text "DAC\n"
 		(exclude_from_sim no)
-		(at 45.847 74.422 0)
+		(at 45.72 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -372,7 +372,7 @@
 		(uuid "868cc6bb-71c6-4336-9cf8-e22eb2f89579")
 	)
 	(label "Shutdown_Out"
-		(at 144.78 99.06 180)
+		(at 144.78 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -442,7 +442,7 @@
 		(uuid "0ac2626f-a505-4988-aded-a388ee57bf59")
 	)
 	(label "Audio_DAC"
-		(at 35.56 74.93 180)
+		(at 35.56 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -530,6 +530,16 @@
 			(justify left bottom)
 		)
 		(uuid "193ed493-23bd-4077-87fa-db2793220217")
+	)
+	(label "Shutdown_Mid_S"
+		(at 144.78 107.315 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1b6fc4fb-1681-48f0-9960-c7be71dcf2f3")
 	)
 	(label "Steering_Filtered"
 		(at 144.78 140.97 180)
@@ -861,6 +871,16 @@
 		)
 		(uuid "5ac84f6c-09d0-4c3b-9a2b-f2b7c5ab21ea")
 	)
+	(label "Shutdown_Mid"
+		(at 85.09 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d584257-1614-43b3-8938-e20d68622097")
+	)
 	(label "Speaker+"
 		(at 173.99 73.66 0)
 		(effects
@@ -932,7 +952,7 @@
 		(uuid "6f255c61-7bb5-4f44-8fbf-f51e1ffad218")
 	)
 	(label "Shutdown_In"
-		(at 144.78 110.49 180)
+		(at 144.78 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1092,7 +1112,7 @@
 		(uuid "9cacab94-f5cf-43b2-8ca7-5be7c9c5f90b")
 	)
 	(label "Shutdown_in_S"
-		(at 144.78 106.68 180)
+		(at 144.78 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1160,6 +1180,16 @@
 			(justify right bottom)
 		)
 		(uuid "a673217c-bc78-4140-a144-008f4c102cc8")
+	)
+	(label "Shutdown_Mid_S"
+		(at 35.56 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "af892177-c7f7-4a26-adc9-0412fcf0ae0f")
 	)
 	(label "Speaker-"
 		(at 173.99 76.2 0)
@@ -1422,7 +1452,7 @@
 		(uuid "e1f06efd-cfe2-478e-a852-d8661cd39270")
 	)
 	(label "Shutdown_out_S"
-		(at 144.78 102.87 180)
+		(at 144.78 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1480,6 +1510,16 @@
 			(justify right bottom)
 		)
 		(uuid "f942d391-4ee3-421d-a288-ca45bca46c18")
+	)
+	(label "Shutdown_Mid"
+		(at 144.78 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fd0dbe6b-50b1-4402-af5e-e42887296421")
 	)
 	(label "USB_5V"
 		(at 269.24 59.055 0)
@@ -1934,6 +1974,16 @@
 				(justify left)
 			)
 		)
+		(pin "Shutdown_Mid" input
+			(at 85.09 182.88 0)
+			(uuid "296d9887-7ba9-4469-a0f1-3774210bee2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233"
@@ -2061,7 +2111,7 @@
 			)
 		)
 		(pin "PA4" bidirectional
-			(at 35.56 74.93 180)
+			(at 35.56 78.74 180)
 			(uuid "6c98bf15-8cb5-41d0-9c24-57bd4c88b287")
 			(effects
 				(font
@@ -2561,13 +2611,13 @@
 			)
 		)
 		(pin "PB0" bidirectional
-			(at 82.55 59.69 0)
+			(at 35.56 71.12 180)
 			(uuid "a82c54d5-4285-4303-a3c1-003c275c42f0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "PA9" bidirectional
@@ -2935,8 +2985,8 @@
 		)
 	)
 	(sheet
-		(at 144.78 95.25)
-		(size 21.59 20.32)
+		(at 144.78 88.9)
+		(size 21.59 27.305)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2951,7 +3001,7 @@
 		)
 		(uuid "66b6b3d8-e533-4bc6-9bc3-92dca92d57f3")
 		(property "Sheetname" "Shutdown"
-			(at 144.78 94.5384 0)
+			(at 144.78 88.1884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2962,7 +3012,7 @@
 			)
 		)
 		(property "Sheetfile" "shutdown.kicad_sch"
-			(at 144.78 116.1546 0)
+			(at 144.78 116.7896 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2973,7 +3023,7 @@
 			)
 		)
 		(pin "Shutdown_legOut" input
-			(at 144.78 99.06 180)
+			(at 144.78 92.71 180)
 			(uuid "824baf1b-9c97-4549-8fc1-0e5acf6ac6ca")
 			(effects
 				(font
@@ -2983,7 +3033,7 @@
 			)
 		)
 		(pin "Shutdown_outScaled" output
-			(at 144.78 102.87 180)
+			(at 144.78 96.52 180)
 			(uuid "871f92fc-b091-49e3-a72f-e749ccb79003")
 			(effects
 				(font
@@ -2993,7 +3043,7 @@
 			)
 		)
 		(pin "Shutdown_inScaled" output
-			(at 144.78 106.68 180)
+			(at 144.78 100.33 180)
 			(uuid "26bad7be-7366-4649-84e2-fe618c7b8c34")
 			(effects
 				(font
@@ -3003,8 +3053,28 @@
 			)
 		)
 		(pin "Shutdown_legIn" input
-			(at 144.78 110.49 180)
+			(at 144.78 104.14 180)
 			(uuid "74c1165f-b5c1-4fc8-a9dd-b04f6227af86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Shutdown_legMid" input
+			(at 144.78 110.49 180)
+			(uuid "528e6229-fb7a-4a90-a03e-c9d3bf5add5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Shutdown_midScaled" output
+			(at 144.78 107.315 180)
+			(uuid "6064d857-0aa1-4d6e-a218-367f4b48b094")
 			(effects
 				(font
 					(size 1.27 1.27)
