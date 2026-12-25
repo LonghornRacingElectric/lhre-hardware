@@ -155,16 +155,6 @@
 		)
 		(uuid "ece0c106-f0c1-485c-b769-097d2a2010a1")
 	)
-	(label "combined_condition"
-		(at 217.17 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "01b192c0-7dfd-481b-a32a-0e86870136cf")
-	)
 	(label "linelock_out"
 		(at 217.17 87.63 0)
 		(effects
@@ -175,18 +165,8 @@
 		)
 		(uuid "0602b12c-1e73-411c-85a1-cd855987a82b")
 	)
-	(label "combined_condition"
-		(at 62.23 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "09a967a7-221f-4f9f-9511-1eba74c100e5")
-	)
 	(label "B2_HardBrake"
-		(at 62.23 121.92 0)
+		(at 62.23 112.395 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -216,7 +196,7 @@
 		(uuid "4bccb158-697f-490c-ac1e-8408ed8c27b4")
 	)
 	(label "B1_HardBrake"
-		(at 62.23 127 0)
+		(at 62.23 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -244,6 +224,16 @@
 			(justify left bottom)
 		)
 		(uuid "689a6010-2537-48cc-8e20-c12803d984f7")
+	)
+	(label "any_fault"
+		(at 217.17 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "934ae31b-14cf-4260-99dd-1f673c175736")
 	)
 	(label "B2_HardBrake"
 		(at 146.05 53.34 0)
@@ -325,6 +315,16 @@
 		)
 		(uuid "d304b2a4-ace5-43cd-bc13-4028da31402a")
 	)
+	(label "any_fault"
+		(at 62.23 89.535 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5771a4e-be54-468c-9c35-4ed66c6ad8bb")
+	)
 	(label "fault_confirmed"
 		(at 217.17 72.39 0)
 		(effects
@@ -335,16 +335,27 @@
 		)
 		(uuid "d6793f2a-2bd0-4470-8f8e-67f7a4deb196")
 	)
-	(hierarchical_label "combined_condition_mcu"
-		(shape output)
-		(at 217.17 67.31 0)
+	(hierarchical_label "B1_Overvoltage"
+		(shape input)
+		(at 62.23 123.825 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "0e6f4eb5-a06d-4db6-8d78-11b41e0aeaa4")
+		(uuid "01805f25-d5a6-4148-9142-52d1f138bd52")
+	)
+	(hierarchical_label "B1_Disconnect"
+		(shape input)
+		(at 62.23 121.285 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1079e6b3-ecec-4cdc-9fab-3dfe9ad19482")
 	)
 	(hierarchical_label "motor_disconnect"
 		(shape output)
@@ -359,7 +370,7 @@
 	)
 	(hierarchical_label "motor_power_raw"
 		(shape input)
-		(at 62.23 132.08 0)
+		(at 62.23 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -369,7 +380,7 @@
 		(uuid "1a7d993d-f019-44e4-94ed-40083e9afcdd")
 	)
 	(hierarchical_label "B2_Overvoltage"
-		(shape output)
+		(shape input)
 		(at 146.05 43.18 0)
 		(effects
 			(font
@@ -457,7 +468,18 @@
 		(uuid "64fc365f-8ff2-40a0-a5b4-bbe257d1df1f")
 	)
 	(hierarchical_label "B2_Disconnect"
-		(shape output)
+		(shape input)
+		(at 62.23 126.365 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71f4a8eb-02ec-42ee-9d8a-62bed1f0e09b")
+	)
+	(hierarchical_label "B2_Disconnect"
+		(shape input)
 		(at 146.05 48.26 0)
 		(effects
 			(font
@@ -468,7 +490,7 @@
 		(uuid "798bf825-7187-4da9-9b42-f0f148ad68f9")
 	)
 	(hierarchical_label "B1_Overvoltage"
-		(shape output)
+		(shape input)
 		(at 146.05 38.1 0)
 		(effects
 			(font
@@ -478,8 +500,19 @@
 		)
 		(uuid "836ab263-7c44-4977-8a9e-113aa3795c97")
 	)
-	(hierarchical_label "B1_Disconnect"
+	(hierarchical_label "any_fault_mcu"
 		(shape output)
+		(at 217.17 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96cd0932-4864-417e-a17e-15ff1db51fb6")
+	)
+	(hierarchical_label "B1_Disconnect"
+		(shape input)
 		(at 146.05 33.02 0)
 		(effects
 			(font
@@ -499,6 +532,17 @@
 			(justify right)
 		)
 		(uuid "a1ee8531-a519-4196-9c97-bdd11ee706f3")
+	)
+	(hierarchical_label "B2_Overvoltage"
+		(shape input)
+		(at 62.23 128.905 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcc6bc47-522b-4600-a4f7-cd0bc892b401")
 	)
 	(hierarchical_label "linelock_out"
 		(shape output)
@@ -824,7 +868,7 @@
 			)
 		)
 		(pin "B2_HardBrake" input
-			(at 62.23 121.92 0)
+			(at 62.23 112.395 0)
 			(uuid "46085886-7f05-4110-a42a-0a8de8cc15ed")
 			(effects
 				(font
@@ -844,7 +888,7 @@
 			)
 		)
 		(pin "B1_HardBrake" input
-			(at 62.23 127 0)
+			(at 62.23 115.57 0)
 			(uuid "f87541c5-6c85-46d9-a3ba-83aea328c076")
 			(effects
 				(font
@@ -854,18 +898,8 @@
 			)
 		)
 		(pin "motor_power_raw" input
-			(at 62.23 132.08 0)
+			(at 62.23 118.11 0)
 			(uuid "a568ef64-c851-4c4f-af62-f37f261e625a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "combined_condition" output
-			(at 62.23 88.9 0)
-			(uuid "914c205f-a599-47ca-abc6-15c4d3ea4899")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -896,6 +930,56 @@
 		(pin "motor_disconnect" output
 			(at 62.23 107.95 0)
 			(uuid "800d59bd-ca56-4c15-88d6-475e4e7a47a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B1_Disconnect" input
+			(at 62.23 121.285 0)
+			(uuid "1dd13719-4038-4998-96b9-0be670a8a7a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B2_Overvoltage" input
+			(at 62.23 128.905 0)
+			(uuid "054a1472-6b15-4af4-ab9f-1ed510aac150")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B1_Overvoltage" input
+			(at 62.23 123.825 0)
+			(uuid "7fbe5d55-77b1-4d56-ac33-444c075f0238")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B2_Disconnect" input
+			(at 62.23 126.365 0)
+			(uuid "e4b291f4-3d9c-4f07-bfd1-d4ace043a287")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "any_fault" output
+			(at 62.23 89.535 0)
+			(uuid "fef8fcd8-446a-4228-a4e6-876338f6078d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -969,16 +1053,6 @@
 				(justify right)
 			)
 		)
-		(pin "combined_condition_mcu" output
-			(at 217.17 67.31 0)
-			(uuid "4c43dc72-d7f2-491e-ab11-af9a8a9c12c4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "fault_confirmed" input
 			(at 217.17 72.39 0)
 			(uuid "66fd3015-0aad-46dd-bb7d-e4ef2278b09e")
@@ -992,16 +1066,6 @@
 		(pin "Hard_braking_mcu" output
 			(at 217.17 77.47 0)
 			(uuid "b61c7a52-682d-47e3-8309-d61680a0d5d3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "combined_condition" input
-			(at 217.17 82.55 0)
-			(uuid "5339d077-0502-4c5f-8943-b871579faea5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1042,6 +1106,26 @@
 		(pin "latch_state" input
 			(at 217.17 92.71 0)
 			(uuid "0aca5912-f04a-4635-b568-4bc4bc779851")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "any_fault_mcu" output
+			(at 217.17 67.31 0)
+			(uuid "cfe897ad-08a2-43cb-b9b3-21177db4ba2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "any_fault" input
+			(at 217.17 82.55 0)
+			(uuid "04cc2742-f5f2-43e7-9758-beac39f81979")
 			(effects
 				(font
 					(size 1.27 1.27)
