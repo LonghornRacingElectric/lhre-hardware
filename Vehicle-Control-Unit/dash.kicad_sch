@@ -2700,6 +2700,16 @@
 		)
 		(uuid "0bdb8ac3-0203-495e-b0d2-f90e0cbeb2a0")
 	)
+	(wire
+		(pts
+			(xy 34.29 124.46) (xy 44.45 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f0d6b3b-35f2-4ecb-89af-94da0e875abc")
+	)
 	(polyline
 		(pts
 			(xy 144.78 88.265) (xy 203.835 88.265)
@@ -3019,6 +3029,16 @@
 			(type default)
 		)
 		(uuid "c05186a7-8f6d-4f6c-b3b6-8c785ea24ea3")
+	)
+	(wire
+		(pts
+			(xy 52.07 124.46) (xy 60.96 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b45e92-ae4c-45ab-8110-4b3927e21be2")
 	)
 	(polyline
 		(pts
@@ -3685,7 +3705,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 60.96 124.46 270)
+		(at 34.29 124.46 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3696,7 +3716,7 @@
 		(fields_autoplaced yes)
 		(uuid "173b0213-3d24-47d3-8e6a-569c2c3b0197")
 		(property "Reference" "#PWR02"
-			(at 54.61 124.46 0)
+			(at 27.94 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3707,7 +3727,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 57.15 124.4599 90)
+			(at 30.48 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3718,7 +3738,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 124.46 0)
+			(at 34.29 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3729,7 +3749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 124.46 0)
+			(at 34.29 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3740,7 +3760,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 60.96 124.46 0)
+			(at 34.29 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5418,6 +5438,107 @@
 			(project "Vehicle Control Unit"
 				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/ed874e9b-5426-4bc7-a420-b5c0f31cb76a"
 					(reference "#PWR0157")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lhre_passives:C_1u")
+		(at 48.26 124.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5af4b7bd-7800-4772-94fa-2d2bec8d8a08")
+		(property "Reference" "C11"
+			(at 51.562 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 51.562 125.73 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 52.07 123.4948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 48.26 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB #" "C15849"
+			(at 48.26 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "187-CL10A105KB8NNNC"
+			(at 48.26 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69aab09f-9bcd-4b88-af52-cb304a3e7686")
+		)
+		(pin "2"
+			(uuid "f09b326a-5610-473d-a069-29255dde2b2e")
+		)
+		(instances
+			(project "Vehicle Control Unit"
+				(path "/e1c84744-7d73-417e-a62e-52e8e7571233/ed874e9b-5426-4bc7-a420-b5c0f31cb76a"
+					(reference "C11")
 					(unit 1)
 				)
 			)
