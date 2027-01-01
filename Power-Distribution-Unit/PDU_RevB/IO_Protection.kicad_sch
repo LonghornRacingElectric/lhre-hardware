@@ -1262,121 +1262,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GNDA"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GNDA"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GNDA_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GNDA_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "shuttle_parts:PESD5V0X1BCSFYL"
 			(pin_names
 				(offset 0.762)
@@ -2185,7 +2070,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 278.13) (xy 309.88 279.4)
+			(xy 309.88 278.13) (xy 309.88 280.67)
 		)
 		(stroke
 			(width 0)
@@ -2325,7 +2210,7 @@
 	)
 	(wire
 		(pts
-			(xy 411.48 241.3) (xy 411.48 240.03)
+			(xy 411.48 240.03) (xy 411.48 242.57)
 		)
 		(stroke
 			(width 0)
@@ -3234,7 +3119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "054bbad8-9f26-4343-8664-cdcde37f1864")
-		(property "Reference" "R216"
+		(property "Reference" "R62"
 			(at 275.844 272.034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3289,7 +3174,7 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Vishay-Dale/CRCW06031K00FKEA?qs=CToX950LohJasujQx7GY3g%3D%3D"
+		(property "Mouser Link" "https://www.mouser.com/en/ProductDetail/71-CRCW0603-10K-E3"
 			(at 274.32 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -3300,7 +3185,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "71-CRCW0603-1.0K-E3"
+		(property "Mouser #" "71-CRCW0603-10K-E3"
 			(at 274.32 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -3410,6 +3295,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 274.32 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 274.32 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6226b268-8203-4d7c-a0ba-3bf31801d230")
 		)
@@ -3419,7 +3326,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "R216")
+					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -3437,7 +3344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16bcf9c1-4c83-4f82-a4a0-8b50ae9d32c2")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR0129"
 			(at 265.43 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -3497,7 +3404,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "#PWR065")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -3514,7 +3421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1cec5da8-7002-49b4-8811-02717f66196f")
-		(property "Reference" "R231"
+		(property "Reference" "R61"
 			(at 269.494 262.636 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3569,7 +3476,7 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Vishay-Dale/CRCW06031K00FKEA?qs=CToX950LohJasujQx7GY3g%3D%3D"
+		(property "Mouser Link" "https://www.mouser.com/en/ProductDetail/71-CRCW0603-10K-E3"
 			(at 265.43 264.16 90)
 			(hide yes)
 			(show_name no)
@@ -3580,7 +3487,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "71-CRCW0603-1.0K-E3"
+		(property "Mouser #" "71-CRCW0603-10K-E3"
 			(at 265.43 264.16 90)
 			(hide yes)
 			(show_name no)
@@ -3690,6 +3597,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 265.43 264.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 265.43 264.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "917a1fda-cd98-4964-9ccd-bc7ff6d0d8ac")
 		)
@@ -3699,7 +3628,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "R231")
+					(reference "R61")
 					(unit 1)
 				)
 			)
@@ -3717,7 +3646,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2011f983-73be-4579-8655-6514a7499841")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR0133"
 			(at 375.92 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -3778,7 +3707,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "#PWR081")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -3796,7 +3725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "253706e7-07d7-4704-8d1e-dc351e249f2f")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR0130"
 			(at 298.45 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -3856,7 +3785,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "#PWR077")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -3873,7 +3802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c48f539-0976-4897-ac28-843d6cf8fcfb")
-		(property "Reference" "R40"
+		(property "Reference" "R64"
 			(at 397.51 227.838 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3948,6 +3877,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 397.51 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 397.51 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d2feb63b-fcf0-4b9f-8d7d-443b1ca239af")
 		)
@@ -3957,7 +3908,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "R40")
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -3974,7 +3925,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e7bb2f2-7762-4fc1-93d9-2590ec2a0391")
-		(property "Reference" "R217"
+		(property "Reference" "R63"
 			(at 286.004 272.034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4029,7 +3980,7 @@
 				)
 			)
 		)
-		(property "Mouser Link" "https://www.mouser.com/ProductDetail/Vishay-Dale/CRCW06031K00FKEA?qs=CToX950LohJasujQx7GY3g%3D%3D"
+		(property "Mouser Link" "https://www.mouser.com/en/ProductDetail/71-CRCW0603-10K-E3"
 			(at 284.48 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -4040,7 +3991,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "71-CRCW0603-1.0K-E3"
+		(property "Mouser #" "71-CRCW0603-10K-E3"
 			(at 284.48 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -4150,6 +4101,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 284.48 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 284.48 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1d2243d-6341-4004-b341-5b0bab73c4e8")
 		)
@@ -4159,7 +4132,85 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "R217")
+					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 411.48 242.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3524fcff-f407-4e2f-8eb5-52bfd47399f6")
+		(property "Reference" "#PWR0134"
+			(at 411.48 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 411.48 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 411.48 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 411.48 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e00eee28-8c64-4aa6-9d20-6315db50b550")
+		)
+		(instances
+			(project "PDU_RevB"
+				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -4177,7 +4228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "540053d5-567c-43bc-88ad-665c022f0eb3")
-		(property "Reference" "C36"
+		(property "Reference" "C33"
 			(at 415.29 233.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4331,6 +4382,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 411.48 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 411.48 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d3a4a15e-2619-4fca-9599-0a083d94d3c3")
 		)
@@ -4340,7 +4413,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "C36")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -4358,7 +4431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a6256fb-c0ed-42d9-9b60-3be2bc3e8f48")
-		(property "Reference" "C116"
+		(property "Reference" "C32"
 			(at 312.42 274.3262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4534,6 +4607,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 309.88 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 309.88 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "128b628e-3025-4dc2-9e48-d2d93b9fbc9c")
 		)
@@ -4543,7 +4638,85 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "C116")
+					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 309.88 280.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89d3b97f-de95-463b-ade1-584e4a81a5da")
+		(property "Reference" "#PWR0132"
+			(at 309.88 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 309.88 285.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 309.88 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 309.88 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba917739-ac7d-4f98-8287-5ecbcfb461b8")
+		)
+		(instances
+			(project "PDU_RevB"
+				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -4560,7 +4733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89f9b07f-02a9-48d6-96b0-c0b1d3cf2344")
-		(property "Reference" "#PWR0229"
+		(property "Reference" "#PWR0131"
 			(at 298.45 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -4621,163 +4794,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "#PWR0229")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 309.88 279.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8c6e3508-1a98-4111-a162-8ba578a737d5")
-		(property "Reference" "#PWR0157"
-			(at 309.88 285.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 309.88 284.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 309.88 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 309.88 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6dcaf037-ca71-4c60-9ec5-ac2a39cde651")
-		)
-		(instances
-			(project "PDU_RevB"
-				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "#PWR0157")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 411.48 241.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b3ca228d-687b-4cda-a312-4fec2ef81271")
-		(property "Reference" "#PWR097"
-			(at 411.48 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 411.48 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 411.48 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 411.48 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 411.48 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "49e28583-c0e7-4d94-907e-9a13cb84c727")
-		)
-		(instances
-			(project "PDU_RevB"
-				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "#PWR097")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -4795,7 +4812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb25d61a-9b03-442d-9ffd-cc32d0517eb1")
-		(property "Reference" "D76"
+		(property "Reference" "D25"
 			(at 372.11 236.2199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4951,6 +4968,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 375.92 247.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 375.92 247.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "27682eb3-0d2b-4ac6-ad02-c3067c0343dc")
 		)
@@ -4960,7 +4999,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "D76")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -4978,7 +5017,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7869444-a50d-49b0-bb45-ea7058ccf74e")
-		(property "Reference" "D12"
+		(property "Reference" "D24"
 			(at 295.91 266.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5088,6 +5127,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 298.45 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 298.45 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "85165b7c-0c33-4e15-9279-eb1f317bbf65")
 		)
@@ -5100,7 +5161,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "D12")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -5117,7 +5178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8756a1e-5517-49e0-b3ab-7b21946016a4")
-		(property "Reference" "R53"
+		(property "Reference" "R65"
 			(at 400.812 234.188 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5172,7 +5233,7 @@
 				)
 			)
 		)
-		(property "JLCPCB #" "C14675"
+		(property "JLCPCB #" "C25803"
 			(at 402.59 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -5194,6 +5255,39 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 402.59 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 402.59 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25803"
+			(at 402.59 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "68085b09-ff83-404d-b0e7-b33438b7fad1")
 		)
@@ -5203,7 +5297,7 @@
 		(instances
 			(project "PDU_RevB"
 				(path "/52aa6d8c-0eb4-4fe4-8070-7cbc0aac5af8/3200eae3-3d67-4e53-8316-0419165037ad"
-					(reference "R53")
+					(reference "R65")
 					(unit 1)
 				)
 			)
